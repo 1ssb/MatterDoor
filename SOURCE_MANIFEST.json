@@ -1660,8 +1660,8 @@
     },
     {
       "path": "docs/styles.css",
-      "bytes": 26337,
-      "sha256": "2ceece6def2450f040fa539e953173c950ea154d4e30ecf67cbc5e898f83700d",
+      "bytes": 27116,
+      "sha256": "0c11dab3703497d2f951d0bc494d30762d2ce418447c5910b4528e44c9df2906",
       "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
       "component": "Local project presentation and media",
       "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
@@ -1672,7 +1672,8 @@
       ],
       "modifications": [
         "Local review only; original source/grants preserved.",
-        "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained."
+        "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained.",
+        "Local caption typography adjustment from published c5c852e9: readable image/video/figure captions and labels at desktop/mobile widths; wording, media, colors and other design rules unchanged."
       ]
     },
     {
