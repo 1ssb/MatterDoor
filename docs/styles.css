@@ -41,3 +41,6 @@
   .plot-panel figcaption strong { font-size: 16px; }
   .figure-meta { font-size: 13px; }
 }
+
+/* Original supplementary video: visible player with native audio controls. */
+.paper-video{margin-top:32px}.paper-video h3{font:normal 28px/1.25 var(--serif)}.paper-video .summary-video{display:block;width:100%;height:auto;background:#fff;border-radius:6px}

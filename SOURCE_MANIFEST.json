@@ -923,8 +923,8 @@
     },
     {
       "path": "docs/FIGURE_CREDITS.md",
-      "bytes": 6311,
-      "sha256": "92fc0aa010a82653938ed0f49ef7f08913a796cf9ff91d9ca2122c03d18577d3",
+      "bytes": 6747,
+      "sha256": "7f986143b879703963831aaaaea9880f9c17011b8aafc2f44896fd055ca647cc",
       "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
       "component": "Local project presentation and media",
       "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
@@ -935,13 +935,14 @@
       ],
       "modifications": [
         "Local review only; original source/grants preserved.",
-        "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained."
+        "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained.",
+        "2026-12-20 PI correction: original CoRL supplementary video with audio and visible player; remove repeated attribution/source blocks from rendered page while preserving author/citation and repository notice records."
       ]
     },
     {
       "path": "docs/MEDIA_PROVENANCE.json",
-      "bytes": 31007,
-      "sha256": "11d870aaa6e4a171a782a4633f49196039c009a3dbe3bcb9cf2bb69047627258",
+      "bytes": 31995,
+      "sha256": "5769f936d246fe2cc810ec7483510a4053698030a9c31315510a86a4afa60c6b",
       "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
       "component": "Local project presentation and media",
       "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
@@ -952,7 +953,8 @@
       ],
       "modifications": [
         "Local review only; original source/grants preserved.",
-        "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained."
+        "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained.",
+        "2026-12-20 PI correction: original CoRL supplementary video with audio and visible player; remove repeated attribution/source blocks from rendered page while preserving author/citation and repository notice records."
       ]
     },
     {
@@ -1145,6 +1147,38 @@
       ],
       "modifications": [
         "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/matterdoor-corl-video-poster.jpg",
+      "origin": "Author-provided original CoRL supplementary MatterDoor_Supplementary/MatterDoor_video.mp4",
+      "bytes": 25776,
+      "sha256": "9ee9b3dd3e370982296808bbca73ae98149d7c4664c4f9dc6decc8e9b94d9173",
+      "source_sha256": "ef3fb392540cffab475b6aecbb3ac55aa8f447c835ab7261e51bb49fa18a287c",
+      "component": "Author-supplied project video and poster",
+      "existing_grant": "Owner-directed display of author-supplied project media; existing author and upstream terms unchanged; no new license selected",
+      "applicable_notices": [
+        "NOTICE.md",
+        "docs/FIGURE_CREDITS.md"
+      ],
+      "modifications": [
+        "Poster extracted from original supplementary video at 3 seconds with existing ffmpeg."
+      ]
+    },
+    {
+      "path": "docs/assets/matterdoor-corl-video.mp4",
+      "origin": "Author-provided original CoRL supplementary MatterDoor_Supplementary/MatterDoor_video.mp4",
+      "bytes": 19705586,
+      "sha256": "ef3fb392540cffab475b6aecbb3ac55aa8f447c835ab7261e51bb49fa18a287c",
+      "source_sha256": "ef3fb392540cffab475b6aecbb3ac55aa8f447c835ab7261e51bb49fa18a287c",
+      "component": "Author-supplied project video and poster",
+      "existing_grant": "Owner-directed display of author-supplied project media; existing author and upstream terms unchanged; no new license selected",
+      "applicable_notices": [
+        "NOTICE.md",
+        "docs/FIGURE_CREDITS.md"
+      ],
+      "modifications": [
+        "Byte-identical original H.264/AAC supplementary video; no re-encoding or audio changes."
       ]
     },
     {
@@ -1653,11 +1687,12 @@
         "Local presentation-based redesign: reuse original deck robot, wordmark, demos/examples, published pipeline and seven sourced result plots; preserve single citation, workshop attribution, existing grants and public dataset-access scope. No publication performed.",
         "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained.",
         "At user request, remove only the two selected Implementation boundary sentences; preserve the preceding source-scope sentence and existing suite access/validation blocks. No planning/rebuild verification claim added.",
-        "Local wording revision from published 1a533a30: remove release-process, recovery and validation caveat copy from the page; retain research/metric attribution and accurate resource links to unchanged access/provenance/validation destinations. No availability or rebuild-verification claim added."
+        "Local wording revision from published 1a533a30: remove release-process, recovery and validation caveat copy from the page; retain research/metric attribution and accurate resource links to unchanged access/provenance/validation destinations. No availability or rebuild-verification claim added.",
+        "2026-12-20 PI correction: original CoRL supplementary video with audio and visible player; remove repeated attribution/source blocks from rendered page while preserving author/citation and repository notice records."
       ],
       "path": "docs/index.html",
-      "bytes": 28434,
-      "sha256": "2c78ecf20a435017eb958b5a0f4a7c72124af82f5744d9bf89725536a8715e78",
+      "bytes": 27812,
+      "sha256": "5c306c852b7eaf93de522a55142e8ab4f7428b2f4b114a5af7ac45caf2a30c66",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
@@ -1668,25 +1703,8 @@
     },
     {
       "path": "docs/site.js",
-      "bytes": 2801,
-      "sha256": "b4cc050eea73fcaf0e62a428b8dd2b6dc6f2f9664adcd57d587d0542f74921db",
-      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
-      "component": "Local project presentation and media",
-      "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
-      "applicable_notices": [
-        "docs/FIGURE_CREDITS.md",
-        "NOTICE.md",
-        "LICENSES/README.md"
-      ],
-      "modifications": [
-        "Local review only; original source/grants preserved.",
-        "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained."
-      ]
-    },
-    {
-      "path": "docs/styles.css",
-      "bytes": 27116,
-      "sha256": "0c11dab3703497d2f951d0bc494d30762d2ce418447c5910b4528e44c9df2906",
+      "bytes": 2629,
+      "sha256": "c0d0c2c0dc1b3b9d5f28dbfdb86f6413ae2f90f23872d12a1d8c53da9ace4561",
       "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
       "component": "Local project presentation and media",
       "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
@@ -1698,7 +1716,26 @@
       "modifications": [
         "Local review only; original source/grants preserved.",
         "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained.",
-        "Local caption typography adjustment from published c5c852e9: readable image/video/figure captions and labels at desktop/mobile widths; wording, media, colors and other design rules unchanged."
+        "2026-12-20 PI correction: original CoRL supplementary video with audio and visible player; remove repeated attribution/source blocks from rendered page while preserving author/citation and repository notice records."
+      ]
+    },
+    {
+      "path": "docs/styles.css",
+      "bytes": 27376,
+      "sha256": "7d70a9c6cbe06ef57c36df529132dd0834ab077b09d1b0363258bc37a14b152c",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved.",
+        "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained.",
+        "Local caption typography adjustment from published c5c852e9: readable image/video/figure captions and labels at desktop/mobile widths; wording, media, colors and other design rules unchanged.",
+        "2026-12-20 PI correction: original CoRL supplementary video with audio and visible player; remove repeated attribution/source blocks from rendered page while preserving author/citation and repository notice records."
       ]
     },
     {
