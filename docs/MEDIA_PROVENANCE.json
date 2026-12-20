@@ -252,7 +252,7 @@
     "source": "into_the_unknown_paper/CoRL_2026.pptx",
     "source_sha256": "a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65"
   },
-  "scope": "Local review includes the existing presentation visuals/demos and published paper material under authorized local use. It adds no full upstream dataset, scene-specific annotation/index tables, model weights or recovered planner source; no public redistribution action.",
+  "scope": "MatterDoor is one suite in its first public release. Available code, results, demos and access/reconstruction material are presented together; no complete raw dataset, annotation/index payload, weights or recovered planner executor is asserted. This narrative revision remains local.",
   "pipeline_figure": {
     "figure": "3",
     "paper_page": 5,
@@ -323,6 +323,14 @@
           "First video frame rendered by existing ffmpeg"
         ],
         "purpose": "Poster for original robot animation"
+      },
+      {
+        "path": "docs/assets/presentation/object-occupancy-priors.png",
+        "deck_member": "ppt/media/image8.png",
+        "slide": 3,
+        "sha256": "ac6d8967bf63cbfdd19257f9d9d02f2a3c06b793f7a3f9ba45d577917f85d531",
+        "bytes": 1543360,
+        "modifications": []
       }
     ],
     "rights_basis": "Existing authorized local access/use as clarified by the user; source/transform hashes tracked without inventing a new public redistribution grant.",
@@ -575,5 +583,51 @@
         "scope": "Authorized local use of original presentation material; no public redistribution in this turn"
       }
     ]
+  },
+  "narrative_revision": {
+    "base_commit": "d3817e4dfcd996f68de48a4eed1c1a18e6a2714576baff44dc68cf3a259d89fa",
+    "order": [
+      "World variations",
+      "Object/occupancy uses",
+      "World construction",
+      "Generative evaluation",
+      "Suite resources",
+      "Planning application",
+      "Primary citation"
+    ],
+    "workshop_source": {
+      "url": "https://openreview.net/pdf?id=WIfD3UBuWv",
+      "accepted_pdf_sha256": "0acbc6f240d9f339cf76069d44ccf05584a11c7caca1e2280f612b2ba63d404e",
+      "pages_reviewed": 8,
+      "planning_objective": "pp. 2\u20134, Eqs. 3\u20136: collision-free path and reachable terminal target in the same sampled world; minimize union of world failures",
+      "visible_geometry_caveat": "p. 4 explicitly fuses observed ground-truth visible geometry into every sample; do not repeat slide 11 as an absolute all-GT-only-for-evaluation claim"
+    },
+    "planning_table": {
+      "source": "Workshop Table II, p. 5",
+      "tasks": 173,
+      "transform": "Fractions displayed as percentages; no changed values or rerun",
+      "rows": [
+        {
+          "method": "Uniform",
+          "target": 0.069,
+          "collision": 0.815
+        },
+        {
+          "method": "1 sample",
+          "target": 0.041,
+          "collision": 0.971
+        },
+        {
+          "method": "100 worlds",
+          "target": 0.231,
+          "collision": 0.428
+        },
+        {
+          "method": "GT oracle",
+          "target": 1.0,
+          "collision": 0.075
+        }
+      ]
+    }
   }
 }

@@ -40,17 +40,19 @@ if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   for (const video of document.querySelectorAll('video')) video.pause();
 }
 
-const demoVideo = document.querySelector('#presentation-demo');
-for (const tab of document.querySelectorAll('.demo-tab')) {
-  tab.addEventListener('click', () => {
-    for (const other of document.querySelectorAll('.demo-tab')) {
-      const active = other === tab; other.classList.toggle('active', active); other.setAttribute('aria-pressed', String(active));
-    }
-    demoVideo.src = tab.dataset.video; demoVideo.poster = tab.dataset.poster; demoVideo.load();
-    document.querySelector('#demo-caption').textContent = tab.dataset.caption;
-    document.querySelector('#demo-open').href = tab.dataset.video;
-    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) demoVideo.play().catch(() => {});
-  });
+for (const group of document.querySelectorAll('[data-media-group]')) {
+  const video = group.querySelector('.demo-player');
+  for (const tab of group.querySelectorAll('.demo-tab')) {
+    tab.addEventListener('click', () => {
+      for (const other of group.querySelectorAll('.demo-tab')) {
+        const active = other === tab; other.classList.toggle('active', active); other.setAttribute('aria-pressed', String(active));
+      }
+      video.src = tab.dataset.video; video.poster = tab.dataset.poster; video.load();
+      group.querySelector('.demo-caption').textContent = tab.dataset.caption;
+      group.querySelector('.demo-open').href = tab.dataset.video;
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches) video.play().catch(() => {});
+    });
+  }
 }
 const summary = document.querySelector('.presentation-summary');
 summary?.addEventListener('toggle', () => { if (!summary.open) summary.querySelector('video').pause(); });
