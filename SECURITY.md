@@ -73,6 +73,7 @@ The offline checker validates Python 3.11 and overlapping edges among the captur
 selected pins. It is **not a full transitive resolver**: PEFT and other unpinned
 packages, platform wheel tags, glibc, NVIDIA driver/runtime compatibility and all
 indirect vulnerabilities still require a fresh target-environment resolve/audit.
+Merging this maintenance candidate does not establish successful model integration.
 The file remains incomplete (Ollama, timm, requests and pillow-heif are used but not
 all pinned); this change does not invent a tested complete environment lock.
 
@@ -138,7 +139,7 @@ The host's installed Pillow is 12.3, not the proposed 13; these results do not c
 new-version behavior. No dependency installation, GPU inference, checkpoint load,
 cluster job, push, alert dismissal or security-setting change was performed.
 
-Before merging/deploying: resolve the whole environment in a fresh Python 3.11
+Before deployment or claiming a validated runtime: resolve the whole environment in a fresh Python 3.11
 Linux environment without `--no-deps`; audit the resolved transitive graph; check
 binary imports and target driver/glibc; exercise Pillow 13 crop/geometry behavior;
 then run one authorized sample through generation, segmentation, depth and export

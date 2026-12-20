@@ -15,3 +15,29 @@
 .suite-intro{border-block:1px solid var(--line);padding-block:20px;font-size:13px;color:var(--muted)}.suite-intro strong{color:var(--ink);font-weight:650}.worlds-section{padding-bottom:70px}.example-heading{margin-top:35px}.example-heading h3,.world-video-heading h3{font:normal 25px var(--serif);letter-spacing:-.4px}.example-heading p,.world-video-heading p{font-size:12px;color:var(--muted);margin-top:7px}.world-video-heading{margin:35px 0 18px}.media-group .overview-video{background:#fff;object-fit:contain;max-height:650px;min-height:230px}.uses-section{background:#edf0e7;border-block:1px solid var(--line);padding-block:70px}.uses-layout{display:grid;grid-template-columns:1fr 1fr;gap:75px;align-items:center}.uses-layout h2{font:normal 44px/1.2 var(--serif);letter-spacing:-1px;margin:15px 0 24px}.uses-layout p{font-size:14px;color:var(--muted)}.uses-layout figure img{width:100%;height:auto;max-height:590px;object-fit:contain}.uses-layout figcaption{font-size:10px;color:var(--muted);margin-top:12px}.prior-questions{margin:25px 0 0}.prior-questions dt{font-size:14px;font-weight:650;color:var(--ink);margin-top:18px}.prior-questions dd{font-size:12px;line-height:1.8;color:var(--muted);margin:6px 0 0}.planning-explanation{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin:36px 0}.planning-explanation article{border-top:1px solid var(--line);padding-top:17px}.planning-explanation span{font-size:10px;color:var(--accent)}.planning-explanation h3{font-size:18px;margin:13px 0 10px}.planning-explanation p{font-size:12px;color:var(--muted)}.paper-connection{display:grid;grid-template-columns:1.4fr 1fr;gap:45px;padding:28px;background:#f0f2e9;border:1px solid var(--line);border-radius:7px;margin-bottom:35px}.paper-connection h3{font:normal 27px var(--serif);margin:10px 0 14px}.paper-connection p{font-size:13px;line-height:1.85}.paper-connection .workshop-authors{font-size:10px;margin:15px 0;color:var(--muted)}.paper-connection .connection-note{font-size:12px;color:var(--muted);align-self:center}.planning-demo-heading h3{font:normal 27px var(--serif)}.planning-demo-heading p{font-size:12px;color:var(--muted);margin:7px 0 20px}.planning-results{display:grid;grid-template-columns:285px 1fr;gap:38px;margin-top:40px}.planning-results h3{font:normal 28px/1.25 var(--serif);margin:12px 0}.planning-results p{font-size:11px;color:var(--muted);line-height:1.9}.planning-results .fine-print{margin-top:13px;font-size:10px}.planning-section{padding-bottom:55px}.planning-section+.citation-section{border-top:1px solid var(--line)}.section-nav{gap:23px}@media(max-width:760px){.suite-intro{font-size:11px;padding-block:16px}.example-heading h3,.world-video-heading h3{font-size:23px}.example-heading p,.world-video-heading p{font-size:11px}.worlds-section{padding-bottom:45px}.uses-section{padding-block:45px}.uses-layout{grid-template-columns:1fr;gap:28px}.uses-layout h2{font-size:34px}.uses-layout p{font-size:12px}.prior-questions dt{font-size:13px}.prior-questions dd{font-size:11px}.planning-explanation{grid-template-columns:1fr;gap:22px;margin-block:25px}.paper-connection{grid-template-columns:1fr;gap:20px;padding:22px}.paper-connection p{font-size:12px}.paper-connection .connection-note{font-size:11px}.planning-results{grid-template-columns:1fr;gap:20px}.planning-results h3{font-size:26px}.planning-table thead th{font-size:8px}.planning-table th,.planning-table td{padding:12px 7px}.planning-demo-heading h3{font-size:25px}.media-group .overview-video{min-height:220px}.planning-section{padding-bottom:40px}}
 
 [data-media-group="worlds"] .overview-video{aspect-ratio:1280/300;min-height:0}@media(max-width:760px){[data-media-group="worlds"] .overview-video{min-height:150px}}
+
+/* Readable media captions and labels; preserve the existing design. */
+.hero-figure figcaption,
+.overview-caption,
+.published-pipeline figcaption,
+.uses-layout figcaption,
+.plot-panel figcaption {
+  font-size: 15px;
+  line-height: 1.6;
+}
+.plot-panel figcaption strong { font-size: 17px; }
+.example-label,
+.demo-tab,
+.presentation-summary { font-size: 14px; line-height: 1.5; }
+.figure-meta { font-size: 14px; line-height: 1.5; }
+.plot-source-note,
+.figure-license { font-size: 13px; line-height: 1.6; }
+@media (max-width: 760px) {
+  .hero-figure figcaption,
+  .overview-caption,
+  .published-pipeline figcaption,
+  .uses-layout figcaption,
+  .plot-panel figcaption { font-size: 14px; }
+  .plot-panel figcaption strong { font-size: 16px; }
+  .figure-meta { font-size: 13px; }
+}

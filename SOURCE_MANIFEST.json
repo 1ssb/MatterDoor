@@ -274,11 +274,12 @@
     {
       "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
       "modifications": [
-        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
+        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction.",
+        "2026-12-20 publication: distinguish maintenance merge from pending target-runtime deployment acceptance gates."
       ],
       "path": "SECURITY.md",
-      "bytes": 9902,
-      "sha256": "d530b08c4835b4c521d500b4703da3e569390f616b4ce9b9a78bb0a08d4a0772",
+      "bytes": 10011,
+      "sha256": "31ef9f41ff622e5405cc05ee33c8c05b64dc787aca0f4f4afd96b5c867869893",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
@@ -1681,8 +1682,8 @@
     },
     {
       "path": "docs/styles.css",
-      "bytes": 26337,
-      "sha256": "2ceece6def2450f040fa539e953173c950ea154d4e30ecf67cbc5e898f83700d",
+      "bytes": 27116,
+      "sha256": "0c11dab3703497d2f951d0bc494d30762d2ce418447c5910b4528e44c9df2906",
       "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
       "component": "Local project presentation and media",
       "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
@@ -1693,7 +1694,8 @@
       ],
       "modifications": [
         "Local review only; original source/grants preserved.",
-        "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained."
+        "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained.",
+        "Local caption typography adjustment from published c5c852e9: readable image/video/figure captions and labels at desktop/mobile widths; wording, media, colors and other design rules unchanged."
       ]
     },
     {
