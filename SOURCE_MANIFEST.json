@@ -4026,6 +4026,22 @@
       ]
     },
     {
+      "origin": "2026-12-20 defensive runtime-validation authoring",
+      "modifications": [
+        "Add no-install, no-model CPU diagnostic and synthetic fixture checks for existing runtimes."
+      ],
+      "path": "tools/validate_existing_runtime.py",
+      "bytes": 4458,
+      "sha256": "96066173b08124697b0e50649c34482d7b9780c4939265c8033daa9b5f799092",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
       "origin": "release-preparation authoring, 2026-12-20",
       "modifications": [],
       "path": "tools/verify_local_dataset.py",
