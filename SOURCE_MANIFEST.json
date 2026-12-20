@@ -942,8 +942,8 @@
     },
     {
       "path": "docs/MEDIA_PROVENANCE.json",
-      "bytes": 32581,
-      "sha256": "6567f6bf87d9380268dbad6af06e38bdb0baa9f06eec2ec8002f1df41d191daa",
+      "bytes": 32898,
+      "sha256": "00a89634968135b25da8958521caccd84f9f7137a70dcf45e249191b49669ac7",
       "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
       "component": "Local project presentation and media",
       "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
@@ -1202,8 +1202,8 @@
     {
       "path": "docs/assets/matterdoor-video.mp4",
       "origin": "Author-provided original CoRL supplementary MatterDoor_Supplementary/MatterDoor_video.mp4",
-      "bytes": 19890050,
-      "sha256": "5cd9a5e47d8ed3e7588c434c3153b3fefdb5a9feed4a3a4b9ab3a998e960b879",
+      "bytes": 20433888,
+      "sha256": "0a8e9cb2a5d7cb16aa762554e98ce963dce05d11a72e6932acfc60a918c7614b",
       "source_sha256": "ef3fb392540cffab475b6aecbb3ac55aa8f447c835ab7261e51bb49fa18a287c",
       "component": "Author-supplied project video and poster",
       "existing_grant": "Owner-directed display of author-supplied project media; existing author and upstream terms unchanged; no new license selected",
@@ -1212,7 +1212,8 @@
         "docs/FIGURE_CREDITS.md"
       ],
       "modifications": [
-        "2026-12-20 owner instruction: remove only the opening CoRL-submission line with a white mask at x190/y548/w960/h64 for t<10s; re-encode H264 CRF22 medium; original AAC copied with matching stream hash; original source retained unchanged."
+        "2026-12-20 owner instruction: remove only the opening CoRL-submission line with a white mask at x190/y548/w960/h64 for t<10s; re-encode H264 CRF22 medium; original AAC copied with matching stream hash; original source retained unchanged.",
+        "Follow-up full-fade correction: replace the title-line band with same-frame blank background through frames 0\u2013405 (end exclusive 13.4058799675588 s). Opening prefix re-encoded as H.264 High/QP1; later 9,960 decoded frames/timestamps and all original AAC packets/timing identical. Original source and prior edit history preserved."
       ]
     },
     {
