@@ -153,3 +153,8 @@ not a clean scan. The secret-scanning open-alert query returned an empty list wi
 a scope warning; this does not certify an exhaustive credential audit. Access scopes
 were not changed. This task covers the reported dependency inventory, plus the
 related checkpoint-safety bypass found during source review.
+
+
+## Later bounded validation
+
+The [20 December follow-up](security/VALIDATION_FOLLOWUP.md) records actual selected-version Mac CPU checks, a completed bounded Linux CPU job, allocation/cleanup, a source-level Transformers candidate, and the exact next CPU-package proposal. It supersedes the earlier host-version validation limit only for the named Mac CPU checks; Linux/CUDA acceptance remains open. No dependency pins changed.

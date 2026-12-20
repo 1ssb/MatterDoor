@@ -275,11 +275,12 @@
       "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
       "modifications": [
         "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction.",
-        "2026-12-20 publication: distinguish maintenance merge from pending target-runtime deployment acceptance gates."
+        "2026-12-20 publication: distinguish maintenance merge from pending target-runtime deployment acceptance gates.",
+        "2026-12-20 bounded validation: report approved Mac CPU checks, existing Linux runtime checks, source-only consent ordering, allocation/lease cleanup and held package proposal."
       ],
       "path": "SECURITY.md",
-      "bytes": 10011,
-      "sha256": "31ef9f41ff622e5405cc05ee33c8c05b64dc787aca0f4f4afd96b5c867869893",
+      "bytes": 10441,
+      "sha256": "fb13d6225abfbf8f6fce8456d4f3239818e9f7b14cdeb2ec9344f666c3bc8dc8",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
@@ -3856,6 +3857,22 @@
       ]
     },
     {
+      "origin": "2026-12-20 bounded defensive validation and sanitized receipt",
+      "modifications": [
+        "Record observed CPU/runtime/source-check evidence and remaining Linux/CUDA acceptance gates."
+      ],
+      "path": "security/VALIDATION_FOLLOWUP.md",
+      "bytes": 5260,
+      "sha256": "ba9b542ce88573b9f121a5ed3411b842cffabeec2260d0ead53e652a3ec69cfb",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
       "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
       "modifications": [
         "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
@@ -3943,6 +3960,22 @@
       "path": "security/upstream-source-checks.json",
       "bytes": 1708,
       "sha256": "0168fa37ffbb9670cd7a74091e87bbf256999ea9609f46ad4fa9d2fc240b1f1b",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "2026-12-20 bounded defensive validation and sanitized receipt",
+      "modifications": [
+        "Record observed CPU/runtime/source-check evidence and remaining Linux/CUDA acceptance gates."
+      ],
+      "path": "security/validation-followup-20261220.json",
+      "bytes": 4599,
+      "sha256": "e093709d39389b7add113e2fbdb100f7d722ed9fe7dfa1159c4f738ce3b008b2",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
