@@ -1,0 +1,38 @@
+{
+  "checks": [
+    {
+      "url": "https://github.com/huggingface/accelerate/blob/v1.16.0/src/accelerate/utils/modeling.py#L1910-L1913",
+      "finding": "weight_map values are joined to checkpoint_folder without path/regular-file checks in this sequence; no confirmed patch; retain alert #22"
+    },
+    {
+      "url": "https://github.com/huggingface/transformers/blob/v5.10.1/src/transformers/generation/utils.py#L463-L486",
+      "finding": "load_custom_generate calls get_cached_module_file before resolve_trust_remote_code; outside advisory range is not proof of repair; retain #23 as unresolved"
+    },
+    {
+      "url": "https://github.com/nunchaku-ai/nunchaku/blob/v1.2.1/pyproject.toml",
+      "finding": "Source distribution named nunchaku; PyPI nunchaku metadata belongs to an unrelated project and is not used to substitute the binary. Runtime metadata has accelerate>=1.9, diffusers>=0.36, huggingface-hub>=0.34, peft>=0.17, torchvision>=0.20, transformers>=4.54, plus einops/protobuf/sentencepiece."
+    }
+  ],
+  "source_hashes": [
+    {
+      "file": "accelerate-1.16-modeling.py",
+      "sha256": "491625278b3147233a22d5bfc7168824cfbc56e6e64134b994ac7826c4dda29c",
+      "bytes": 95204
+    },
+    {
+      "file": "nunchaku-1.2.1-pyproject.toml",
+      "sha256": "e5ef20f8c77482089cad9ddeab82683b2d064144460b03df387c32aa40a6e4a7",
+      "bytes": 2556
+    },
+    {
+      "file": "transformers-5.10.1-generation.py",
+      "sha256": "a60af7100139ce49c4bc1b1b429f35bc1f2716f25aa2fe854de3102bd7e94fc5",
+      "bytes": 215339
+    },
+    {
+      "file": "nunchaku-1.2.1-setup.py",
+      "sha256": "7911cbd48cca3f0a2e65e089083567b04f8b6b564adcea66b31c553bbc9372f9",
+      "bytes": 7890
+    }
+  ]
+}

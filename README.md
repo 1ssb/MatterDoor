@@ -18,6 +18,8 @@ This release includes:
 - `results/`: publicly published paper-result sources and plots with their original license/attribution.
 - `docs/`: a static project page with no build or external font dependency.
 
+Review [dependency security and unresolved advisories](SECURITY.md) before loading images or models.
+
 Start with [inference instructions](INFERENCE.md), [dataset access](dataset/README.md), [dataset redistribution assessment](dataset/RIGHTS.md), [model requirements](MODELS.md), and [validation limits](VALIDATION.md). Per-file source versions and modifications are in `SOURCE_MANIFEST.json`.
 
 No pretrained weights, source images, scene meshes, depth maps, point clouds, private ground truth, infrastructure configuration or private Git history are included. The workshop planner implementation has not been recovered; this is an inference/data-tool release, not a complete reproduction of its planning experiment.

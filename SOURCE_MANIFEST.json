@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
-  "candidate": "full supported inference and published results; no data/annotation payload",
+  "candidate": "security remediation candidate; unresolved advisories and GPU validation limits in SECURITY.md",
   "files": [
     {
       "origin": "release-preparation authoring, 2026-12-20",
@@ -69,11 +69,12 @@
       "origin": "release-preparation authoring, 2026-12-20",
       "modifications": [
         "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
-        "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included."
+        "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included.",
+        "2026-12-20 security remediation: document maintained dependency candidate, unresolved advisories and validation limits."
       ],
       "path": "INFERENCE.md",
-      "bytes": 4854,
-      "sha256": "ef396cd1fcc5ba98596c6ec15e2889ac172a89e7f71be6e8c59e2599e3f95a9d",
+      "bytes": 5646,
+      "sha256": "170ac3f3df1a6205c872a82bfd346f1ca1d1b7fb8d719cbf45aaf5d3ae47e031",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
@@ -239,11 +240,12 @@
       "modifications": [
         "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
         "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included.",
-        "Citation wrapper: retain only main MatterDoor article/preprint, omit archive fields and distinguish the separately linked workshop paper; grants/exclusions unchanged."
+        "Citation wrapper: retain only main MatterDoor article/preprint, omit archive fields and distinguish the separately linked workshop paper; grants/exclusions unchanged.",
+        "2026-12-20 security remediation: document maintained dependency candidate, unresolved advisories and validation limits."
       ],
       "path": "README.md",
-      "bytes": 3592,
-      "sha256": "64366eb70d639d2d8362d556792986d5d0823ebec650fc1bbd2e4a3526c5fbf8",
+      "bytes": 3694,
+      "sha256": "fca7abc643c161882354b4a746062e0a5071c92ca1727207e0c8061d8b65d438",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
@@ -270,13 +272,31 @@
       ]
     },
     {
+      "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
+      "modifications": [
+        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction.",
+        "2026-12-20 publication: distinguish maintenance merge from pending target-runtime deployment acceptance gates."
+      ],
+      "path": "SECURITY.md",
+      "bytes": 10011,
+      "sha256": "31ef9f41ff622e5405cc05ee33c8c05b64dc787aca0f4f4afd96b5c867869893",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
       "origin": "release-preparation authoring, 2026-12-20",
       "modifications": [
-        "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change."
+        "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
+        "2026-12-20 security remediation: document maintained dependency candidate, unresolved advisories and validation limits."
       ],
       "path": "VALIDATION.md",
-      "bytes": 1719,
-      "sha256": "90b93e28828ddfe62dd28303665bd275954a08deff9e7bd7d383ece5e2670024",
+      "bytes": 3181,
+      "sha256": "39758b2d597ccc3e7c898a414694bef3da5c4e639ddb80f458f6a93a8ec6c5dd",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
@@ -551,10 +571,12 @@
       "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
       "source_path": "dataset_utils/pyproject.toml",
       "source_sha256": "ab9225bb8997a4a7968387b1defa1cdfd85bf5d9f5dc866d510d894ac49e807f",
-      "modifications": [],
+      "modifications": [
+        "2026-12-20 security remediation: coordinated dependency/Python floors; original source hashes retained."
+      ],
       "path": "dataset_utils/pyproject.toml",
-      "bytes": 800,
-      "sha256": "ab9225bb8997a4a7968387b1defa1cdfd85bf5d9f5dc866d510d894ac49e807f",
+      "bytes": 848,
+      "sha256": "cfbb22f46c5e8c1a069f1dc020224fde8f9c65174bc76b65f886f8d1bada8208",
       "component": "Dataset curation and annotation tools",
       "existing_grant": "Existing scoped MIT grant",
       "applicable_notices": [
@@ -1681,10 +1703,12 @@
       "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
       "source_path": "doorway_miner/pyproject.toml",
       "source_sha256": "ea5c22b59dcec235a11002bd0fd027a64d0b76a79fcf8e090ee9781522a6771c",
-      "modifications": [],
+      "modifications": [
+        "2026-12-20 security remediation: coordinated dependency/Python floors; original source hashes retained."
+      ],
       "path": "doorway_miner/pyproject.toml",
-      "bytes": 400,
-      "sha256": "ea5c22b59dcec235a11002bd0fd027a64d0b76a79fcf8e090ee9781522a6771c",
+      "bytes": 403,
+      "sha256": "14dea2ddcf9546d10ba8418162623f89ade965776cdd86581e8f393a3e6e44a2",
       "component": "Separate later dataset-construction source",
       "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
       "applicable_notices": [
@@ -2079,10 +2103,12 @@
       "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
       "source_path": "cluster/requirements.txt",
       "source_sha256": "b68d8b07a7d7e1d08051e63074415a28af01ed63a657ba7de54f1fc5ecc2644f",
-      "modifications": [],
+      "modifications": [
+        "2026-12-20 security remediation: coordinated dependency/Python floors; original source hashes retained."
+      ],
       "path": "environments/requirements-historical.txt",
-      "bytes": 2174,
-      "sha256": "b68d8b07a7d7e1d08051e63074415a28af01ed63a657ba7de54f1fc5ecc2644f",
+      "bytes": 2609,
+      "sha256": "1b7ce863249f8c5c321be153d7b4a0b28241bd811518e37aafa223d5c204a141",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
@@ -2150,10 +2176,12 @@
       "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
       "source_path": "pipeline/internal/flux_runtime.py",
       "source_sha256": "ac29c2a86f3d910f181eaa38febc48035cdf31ecc568712365af67a7f7c41ee3",
-      "modifications": [],
+      "modifications": [
+        "2026-12-20 security remediation: preserve upstream checkpoint checks and propagate loading errors."
+      ],
       "path": "pipeline/internal/flux_runtime.py",
-      "bytes": 26576,
-      "sha256": "ac29c2a86f3d910f181eaa38febc48035cdf31ecc568712365af67a7f7c41ee3",
+      "bytes": 26282,
+      "sha256": "78e1f3002e8fabe86b87b14918c0d1e8d738f316bef2621694e90dfb435b6c49",
       "component": "Generation, segmentation and depth orchestration",
       "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
       "applicable_notices": [
@@ -2174,10 +2202,12 @@
       "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
       "source_path": "pipeline/internal/generate_samples.py",
       "source_sha256": "b750ebad76844c503630e877fe600d4b1af99a6a4a41666ee1a1f21ff757e636",
-      "modifications": [],
+      "modifications": [
+        "2026-12-20 security remediation: preserve upstream checkpoint checks and propagate loading errors."
+      ],
       "path": "pipeline/internal/generate_samples.py",
-      "bytes": 37008,
-      "sha256": "b750ebad76844c503630e877fe600d4b1af99a6a4a41666ee1a1f21ff757e636",
+      "bytes": 36714,
+      "sha256": "b39d2af62b4366fb0e8f0f083305a14fea1165b8eea1efd5066719fed55b3cf1",
       "component": "Generation, segmentation and depth orchestration",
       "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
       "applicable_notices": [
@@ -3006,10 +3036,12 @@
       "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
       "source_path": "pipeline/tools/build_final_validation_packages.py",
       "source_sha256": "d5087ae595d91a8a163e0e3a8667f6f36f4e5543391921ed016aa5fe453dfde2",
-      "modifications": [],
+      "modifications": [
+        "2026-12-20 security remediation: preserve upstream checkpoint checks and propagate loading errors."
+      ],
       "path": "pipeline/tools/build_final_validation_packages.py",
-      "bytes": 24991,
-      "sha256": "d5087ae595d91a8a163e0e3a8667f6f36f4e5543391921ed016aa5fe453dfde2",
+      "bytes": 24697,
+      "sha256": "8470b5d9ee74ee65701d82f0d554da1b0af5872c94ed61f409c438e48563abae",
       "component": "3D lifting, export, metrics, audits and supporting source",
       "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
       "applicable_notices": [
@@ -3824,11 +3856,139 @@
       ]
     },
     {
+      "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
+      "modifications": [
+        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
+      ],
+      "path": "security/alert-assessment.json",
+      "bytes": 73642,
+      "sha256": "a22b9ab3dc17a4f5a39c68b26f296d17d7fd86292de7d07747dfaa6797c6e421",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
+      "modifications": [
+        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
+      ],
+      "path": "security/candidate-metadata.json",
+      "bytes": 10718,
+      "sha256": "38adc504fe3bfdd9497cb5aea2e0e22fbf59a94cdb3fa9a6a213e1a966782c9e",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
+      "modifications": [
+        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
+      ],
+      "path": "security/github-alerts-open.json",
+      "bytes": 62065,
+      "sha256": "88c0868b7a6d09a79b01550ce9c5e71fc04ad9a402bc3bb6a52117ffb7d2c08e",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
+      "modifications": [
+        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
+      ],
+      "path": "security/nunchaku-release.json",
+      "bytes": 13271,
+      "sha256": "5d171ffcb580bc97830d6daedf6ca6b16f8b92237b323a3b359e9b7478e06781",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
+      "modifications": [
+        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
+      ],
+      "path": "security/pypi-metadata.json",
+      "bytes": 924,
+      "sha256": "9fbaa34b6aee90ba6e3dc8ee8a00c1da684ccd930c466132a498a3fff73a360f",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
+      "modifications": [
+        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
+      ],
+      "path": "security/upstream-source-checks.json",
+      "bytes": 1708,
+      "sha256": "0168fa37ffbb9670cd7a74091e87bbf256999ea9609f46ad4fa9d2fc240b1f1b",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
+      "modifications": [
+        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
+      ],
+      "path": "tools/check_checkpoint_loading.py",
+      "bytes": 3101,
+      "sha256": "51096764cc010e7db9452cd9813eee37b7db02aa2eee19c8aae0775575ef107b",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
       "origin": "release-preparation authoring, 2026-12-20",
       "modifications": [],
       "path": "tools/check_release.py",
       "bytes": 3942,
       "sha256": "c1df3ce20a6b323389372102c70fcee6197f9a69aa742795dd60d91a56c730df",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
+      "modifications": [
+        "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
+      ],
+      "path": "tools/check_security_dependencies.py",
+      "bytes": 4709,
+      "sha256": "f61834c31894077274e7b43eafae0d05cdc3a9c35ce01ff420f9b500d57bc09d",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
