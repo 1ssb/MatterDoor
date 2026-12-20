@@ -1,8 +1,8 @@
 # Dependency security status
 
-This is a local remediation candidate, not a validated or security-clean runtime.
-No GitHub alert was dismissed. GitHub will only reassess dependencies after changes
-reach its analyzed branch. The static project page has no Python runtime; the image,
+The remediation was merged in PR #7. The full inference runtime remains unvalidated
+and is not security-clean. No GitHub alert was dismissed. The recorded post-merge
+GitHub snapshot had two open alerts; a third issue remains source-unverified. The static project page has no Python runtime; the image,
 model and dataset tools are the relevant Python exposure.
 
 ## Inventory and proposed changes
@@ -135,8 +135,9 @@ python3 -B tools/smoke_geometry_export.py
 
 These cover snapshot accounting, overlapping pin metadata, failure propagation,
 release integrity, crop behavior and geometry/export. See [validation limits](VALIDATION.md).
-The host's installed Pillow is 12.3, not the proposed 13; these results do not certify
-new-version behavior. No dependency installation, GPU inference, checkpoint load,
+The original host checks used Pillow 12.3. Later bounded checks below exercised
+Pillow 13.0.0 and NumPy 2.0.2 on Mac and Linux Python 3.12; they do not validate
+the full inference dependency set or CUDA. No dependency installation, GPU inference, checkpoint load,
 cluster job, push, alert dismissal or security-setting change was performed.
 
 Before deployment or claiming a validated runtime: resolve the whole environment in a fresh Python 3.11
@@ -157,4 +158,4 @@ related checkpoint-safety bypass found during source review.
 
 ## Later bounded validation
 
-The [20 December follow-up](security/VALIDATION_FOLLOWUP.md) records actual selected-version Mac CPU checks, a completed bounded Linux CPU job, allocation/cleanup, a source-level Transformers candidate, and the exact next CPU-package proposal. It supersedes the earlier host-version validation limit only for the named Mac CPU checks; Linux/CUDA acceptance remains open. No dependency pins changed.
+The [20 December follow-up](security/VALIDATION_FOLLOWUP.md) records actual selected-version Mac CPU checks, a completed bounded Linux CPU job, allocation/cleanup, a source-level Transformers candidate, and the completed specifically approved Linux CPU-package validation. It supersedes the earlier host-version limit for the named Mac/Linux Python 3.12 CPU checks; full Python 3.11/CUDA acceptance remains open. No dependency pins changed.

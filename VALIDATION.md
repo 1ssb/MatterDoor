@@ -16,3 +16,20 @@ The isolated security branch updates dependency declarations and removes the thr
 `tools/check_security_dependencies.py` checks all captured Dependabot records against selected pins, validates recorded Python 3.11 metadata and overlapping direct dependency constraints, and reports unresolved items explicitly. It requires the already installed `packaging` library. This is an offline snapshot check, not a full transitive solver, live vulnerability scan or independent exploitation test. All alert records, package metadata sources and per-alert dispositions are in `security/`; see `SECURITY.md`.
 
 Local checks use Python 3.14, NumPy 2.4.2 and Pillow 12.3.0 already installed on the Mac. They do not validate the candidate Pillow 13 or the target Linux/CUDA binary stack. No packages, models or GPU runtimes were installed. Full dependency resolution, candidate-version CPU regressions, binary imports and one-sample model integration still need a fresh Python 3.11 Linux/CUDA environment. Existing integrity/crop and geometry checks cover packaging behavior only.
+
+
+## Completed selected-version CPU follow-up
+
+The [bounded follow-up](security/VALIDATION_FOLLOWUP.md) and its sanitized JSON
+receipt record the actual Pillow 13.0.0 / NumPy 2.0.2 pair passing CPU fixtures on
+macOS ARM64 Python 3.12.15 and Linux x86_64 Python 3.12.3. The approved Linux run
+used an isolated stdlib venv with only the two hash-verified PyPI wheels. Wheel
+contents were unpacked into that venv; no pip/setuptools tools or console entrypoints
+were installed. This checks imports and the named fixtures, not a complete pip
+installation, all image codecs, a resolved transitive environment or model behavior.
+
+The completed CPU allocations ended, their leases were released and results were
+harvested. Full Python 3.11/CUDA binary and model integration remain pending. The
+unresolved torch/Accelerate issues and the current Transformers source issue remain
+tracked in SECURITY.md. All further downloads, installations and compute jobs are
+paused pending a new instruction.

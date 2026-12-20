@@ -1,79 +1,76 @@
-# Bounded validation follow-up — 20 December 2026
+# Completed bounded validation — 20 December 2026
 
-This is a local follow-up to the merged remediation, not a validated Linux/CUDA environment.
-Evidence: [sanitized runtime receipt](validation-followup-20261220.json). The full
-internal receipt and allocation record are ledgered separately. No dependency pins
-were changed in this follow-up.
+Evidence: [sanitized runtime receipts](validation-followup-20261220.json).
+The selected CPU pair passed the checks below. The full inference environment,
+Python 3.11 target and CUDA/model pipeline remain unvalidated. No dependency pins
+were changed by this follow-up.
 
-## Checks completed
+## Completed checks
 
-- **Mac, actual selected CPU packages:** CPython 3.12.15, ARM64, Pillow 13.0.0 and
-  NumPy 2.0.2 passed synthetic crop reconstruction, overwrite refusal, corruption
-  detection and geometry/export checks. All existing offline release/dependency/
-  checkpoint-loading checks also passed in that isolated environment. This does
-  not test Python 3.11, Linux wheels, torch or CUDA.
-- **Bounded cluster job:** one CPU, 2 GB RAM, five-minute limit, zero GPUs;
-  completed in 12 seconds with exit 0. No installation, download or checkpoint load.
-  System Python 3.12.3 had NumPy 1.26.4 but no Pillow, so image checks were skipped.
-  The existing conda Python 3.13.9 had Pillow 12.0.0 / NumPy 2.3.4 and passed the
-  synthetic CPU checks. Its torch 2.9.1 / torchvision 0.24.1 and other model packages
-  differ from the candidate. Nunchaku and Ollama were absent in the inspected
-  environments; the previously referenced gpu-dev interpreter was unavailable.
-- **Cached Transformers source:** a test of the captured `load_custom_generate`
-  function, with file download and module execution replaced by inert doubles,
-  confirms consent precedes download in 5.20.0 for local and remote repositories.
-  The captured current 5.10.1 source downloads first. No Transformers package was
-  installed. This establishes a source-level candidate, not earliest fixed release,
-  formal advisory resolution, dependency compatibility or full library behavior.
+| Environment | Actual packages | Result |
+| --- | --- | --- |
+| macOS ARM64, CPython 3.12.15 | Pillow 13.0.0, NumPy 2.0.2 | Synthetic crop reconstruction, overwrite refusal, corruption detection and geometry/export passed; existing offline release/dependency/checkpoint-loading checks also passed |
+| Existing Linux conda, CPython 3.13.9 | Pillow 12.0.0, NumPy 2.3.4 | Synthetic CPU checks passed; these versions differ from the candidate |
+| **Approved isolated Linux x86_64, CPython 3.12.3** | **Pillow 13.0.0, NumPy 2.0.2** | **Synthetic crop reconstruction, overwrite refusal, corruption detection and geometry/export passed** |
 
-## Allocation and cleanup
+The initial system Linux Python 3.12.3 had NumPy 1.26.4 but no Pillow, so its image
+checks were skipped. The existing conda runtime had torch 2.9.1 / torchvision 0.24.1,
+not the proposed binary set. Nunchaku and Ollama were absent in the inspected
+runtimes, and the previously referenced gpu-dev interpreter was unavailable. These
+were bounded checks, not an exhaustive machine-wide environment census.
 
-Slurm job 217846 / run `20261220-171747-cluster-security-cpu-validation` completed;
-there is no remaining allocation. The `registry-security-cpu` lease was released
-promptly after completion. Harvest verified 11 files / 159,484 bytes. The remote
-copy is retained and marked prunable, without deletion. Only synthetic temporary
-fixtures were automatically cleaned by their test context. Existing environments,
-models and frozen evidence were not changed.
+## Approved Linux wheel provenance and method
 
-## Package proposal — approval required, no download or install performed
+Only [Pillow 13.0.0](https://pypi.org/project/pillow/13.0.0/) and
+[NumPy 2.0.2](https://pypi.org/project/numpy/2.0.2/) were downloaded from official
+PyPI for this run. The receipt records their exact CPython 3.12 Linux x86_64 wheel
+filenames, source URLs, sizes and published SHA-256 hashes. Both artifacts matched
+those hashes before staging and again on the cluster. Neither distribution declared
+an additional default runtime dependency in the reviewed metadata.
 
-The smallest next package step would validate the selected CPU versions on the
-existing Linux system interpreter; it would not validate the GPU stack:
+The cluster job stayed offline. Existing Python's standard library created an
+isolated venv and unpacked the two verified wheel distributions into its site-packages.
+No pip/setuptools/tool package or extra dependency was installed. Console entrypoints
+were not generated. This validates the named package imports and CPU fixtures; it
+is not a complete installer/entrypoint test or a test of every image codec.
 
-| Package | Exact version | Source | Proposed target | Purpose |
-| --- | --- | --- | --- | --- |
-| Pillow | 13.0.0 | [Official PyPI](https://pypi.org/project/pillow/13.0.0/) | Fresh isolated Linux x86_64 CPython 3.12 environment | Repeat image/crop/overwrite tests with the candidate Linux wheel |
-| NumPy | 2.0.2 | [Official PyPI](https://pypi.org/project/numpy/2.0.2/) | Same environment | Repeat geometry/export tests at the candidate array version |
+## Allocation, leases and cleanup
 
-If specifically approved, select binary wheels matching CPython 3.12 / Linux x86_64
-from official PyPI metadata, verify the published artifact hashes, download on the
-Mac, stage only those artifacts, and install offline into a fresh isolated cluster
-environment using existing Python/pip. No global package changes, source builds,
-extra tools or model downloads are proposed. Exact wheel filenames/hashes still
-need metadata review before execution; no additional package artifacts were fetched after
-the user's hold. Continued use of the already installed Mac pair is approved.
+| Job / run | Allocation | Outcome |
+| --- | --- | --- |
+| 217846 / `20261220-171747-cluster-security-cpu-validation` | 1 CPU, 2 GB, five-minute limit, zero GPUs | Completed in 12 seconds, exit 0; existing-runtime diagnostic; harvest verified 11 files / 159,484 bytes |
+| 217847 / `20261220-173222-cluster-linux-py312-cpu` | 1 CPU, 2 GB, five-minute limit, zero GPUs | Completed in 3 seconds, exit 0; approved selected-version Linux checks passed; harvest verified 6 files / 8,350 bytes |
 
-## Still required for Linux/CUDA validation
+Both allocations ended and their validation leases were released promptly. No
+allocation is held for this work. Synthetic temporary fixtures were cleaned by the
+tests' context managers. Staged wheels, harvested/remote receipt copies and the
+job-created node-local environment were retained without deletion; verified result
+copies are marked prunable. Existing global environments, models and frozen evidence
+were unchanged. No model/checkpoint was loaded and no GPU job was launched.
 
-1. A usable isolated **Linux x86_64 CPython 3.11** environment matching the recorded
-   inference target. Neither inspected Linux interpreter matches that target;
-   this is a bounded check, not an exhaustive machine-wide environment census.
-2. An explicitly reviewed and approved complete artifact/installation plan for
-   the pinned inference requirements plus missing runtime dependencies. The key
-   binary set remains torch 2.10.0+cu128, torchvision 0.25.0+cu128,
-   torchaudio 2.10.0+cu128 and Nunchaku 1.2.1 cu12.8/torch2.10/cp311. No GPU-stack
-   download or installation is approved by the small CPU-package proposal above.
-3. Full target-platform transitive resolution and audit, then selected-version CPU
-   regressions, binary imports and driver/glibc compatibility checks. The current
-   metadata-edge checker does not establish a resolved installation lock.
-4. Existing authorized weights, an Ollama service/model matching the VLM gate, a
-   synthetic or authorized test crop and a fresh output directory. Confirm paths
-   and licensing before loading models; cached files are not automatically trusted.
-5. A separately declared/approved bounded GPU smoke job covering generation,
-   segmentation, depth and export, with schema and baseline comparisons. The CPU
-   authorization did not launch or approve that GPU job.
-6. Retain torch #6 and Accelerate #22 as unresolved; review the Transformers source
-   candidate and its companion dependency constraints before proposing a version
-   change for #23. No unknown-fixed-version upgrade or alert dismissal is justified.
+## Outstanding issues and acceptance gates
 
-The user requires specific approval for any further downloads or installations.
+- **torch #6:** the declared repair needs torch 2.13; a matching Nunchaku binary
+  pairing has not been established. Current torch 2.10 remains affected by this
+  tracked low-severity advisory.
+- **Accelerate #22:** no confirmed patched release was established. Keep the
+  checkpoint-index path traversal/DoS issue open; an out-of-range bump alone would
+  not establish repair.
+- **Transformers #23:** GitHub's version-range matcher closed it, but the current
+  5.10.1 source still fetches custom generation code before consent. Cached 5.20.0
+  source passed a test of that function with inert download/module-loading doubles
+  for local/remote identifiers and trust true/false/none. This is a source-level
+  candidate, not earliest fixed release, formal advisory resolution, full installed
+  library behavior or a compatibility-approved upgrade. No version change was made.
+- **Full runtime:** still requires a usable isolated Linux x86_64 Python 3.11
+  environment, complete transitive dependency resolution/audit, and validation of
+  torch 2.10.0+cu128 / torchvision 0.25.0+cu128 / torchaudio 2.10.0+cu128 /
+  Nunchaku 1.2.1 cu12.8/torch2.10/cp311, including driver/glibc and binary imports.
+- **Model integration:** still requires existing authorized weights, the matching
+  Ollama VLM service/model, authorized input, fresh outputs, adequate storage and a
+  separately declared/approved bounded GPU sample through generation, segmentation,
+  depth and export, with schema and baseline comparisons.
+
+**Stop boundary:** the approved package downloads, isolated installation and bounded
+CPU job are complete. All further downloads, installations and compute jobs are
+paused. This publication records existing results and outstanding issues only.

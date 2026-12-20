@@ -135,5 +135,87 @@
       "https://github.com/huggingface/transformers/blob/v5.20.0/src/transformers/generation/utils.py"
     ]
   },
-  "approval_boundary": "Pillow13/NumPy2 already installed in isolated Mac scratch are approved for use. No further downloads/installations without specific approval. One bounded CPU cluster job was explicitly authorized and completed; no GPU job launched."
+  "approval_boundary": "The two specifically approved Linux PyPI wheels and one bounded CPU job are complete. All further downloads, installations and compute jobs are paused; existing results publication and handoff update alone are authorized.",
+  "approved_linux_py312": {
+    "run_id": "20261220-173222-cluster-linux-py312-cpu",
+    "job_id": "217847",
+    "status": "pass",
+    "allocation": {
+      "cpus": 1,
+      "memory": "2G",
+      "gpu_count": 0,
+      "time_limit": "00:05:00",
+      "actual_wall_time": "00:00:03",
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "diagnostic": {
+      "python": "3.12.3",
+      "system": "Linux",
+      "machine": "x86_64",
+      "packages": {
+        "Pillow": "13.0.0",
+        "accelerate": null,
+        "diffusers": null,
+        "filelock": null,
+        "fsspec": null,
+        "huggingface-hub": null,
+        "numpy": "2.0.2",
+        "nunchaku": null,
+        "ollama": null,
+        "onnx": null,
+        "pillow-heif": null,
+        "requests": null,
+        "safetensors": null,
+        "timm": null,
+        "torch": null,
+        "torchaudio": null,
+        "torchvision": null,
+        "transformers": null
+      },
+      "checks": {
+        "crop_overwrite_corruption": "pass",
+        "geometry_export": "pass"
+      },
+      "cpu_versions_match_selected_pins": true,
+      "cuda_binary_validation": "not attempted; CPU allocation only",
+      "full_transitive_resolution": "not attempted; no downloads or installation permitted",
+      "no_model_loading": true
+    },
+    "wheels": [
+      {
+        "package": "pillow",
+        "version": "13.0.0",
+        "metadata_source": "https://pypi.org/pypi/pillow/13.0.0/json",
+        "url": "https://files.pythonhosted.org/packages/e6/99/fdf65cc539e266ab93546c261bdf98411fe165c6e4e13f9dbf597097192b/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "filename": "pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "sha256": "42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca",
+        "bytes": 7144542,
+        "requires_python": ">=3.11",
+        "default_runtime_dependencies": []
+      },
+      {
+        "package": "numpy",
+        "version": "2.0.2",
+        "metadata_source": "https://pypi.org/pypi/numpy/2.0.2/json",
+        "url": "https://files.pythonhosted.org/packages/39/68/e9f1126d757653496dbc096cb429014347a36b228f5a991dae2c6b6cfd40/numpy-2.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "filename": "numpy-2.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "sha256": "0123ffdaa88fa4ab64835dcbde75dcdf89c453c922f18dced6e27c90d1d0ec5a",
+        "bytes": 19236173,
+        "requires_python": ">=3.9",
+        "default_runtime_dependencies": []
+      }
+    ],
+    "installation_method": "Verified wheel contents unpacked by stdlib into isolated venv; no pip/setuptools/tool installation and no generated console entrypoints.",
+    "harvest": {
+      "verified": true,
+      "files": 6,
+      "bytes": 8350
+    },
+    "cleanup": "Allocation ended and validation lease released immediately; staged artifacts, receipt copy and job-created node-local environment retained without deletion.",
+    "no_other_package_installs": true,
+    "no_gpu_compute": true,
+    "no_network_downloads_in_job": true
+  },
+  "full_inference_environment_validated": false
 }
