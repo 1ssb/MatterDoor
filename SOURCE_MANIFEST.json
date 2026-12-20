@@ -1627,11 +1627,12 @@
         "Project-page buttons: arXiv, GitHub and Dataset; remove duplicate Paper DOI button and update the adjacent paper-link sentence. Workshop links, citation metadata and dataset/reproducibility disclosures unchanged.",
         "Local presentation-based redesign: reuse original deck robot, wordmark, demos/examples, published pipeline and seven sourced result plots; preserve single citation, workshop attribution, existing grants and public dataset-access scope. No publication performed.",
         "One-suite narrative revision from published d3817e4d: world variations and uses first, planning last with source-checked workshop connection and selected Table II metrics; existing citation, visuals, grants and dataset boundary retained.",
-        "At user request, remove only the two selected Implementation boundary sentences; preserve the preceding source-scope sentence and existing suite access/validation blocks. No planning/rebuild verification claim added."
+        "At user request, remove only the two selected Implementation boundary sentences; preserve the preceding source-scope sentence and existing suite access/validation blocks. No planning/rebuild verification claim added.",
+        "Local wording revision from published 1a533a30: remove release-process, recovery and validation caveat copy from the page; retain research/metric attribution and accurate resource links to unchanged access/provenance/validation destinations. No availability or rebuild-verification claim added."
       ],
       "path": "docs/index.html",
-      "bytes": 30497,
-      "sha256": "a8a82c0c591f6a89a87b30504f6087f872cd828b9ec0552b1fbff744aa9fddfd",
+      "bytes": 28434,
+      "sha256": "2c78ecf20a435017eb958b5a0f4a7c72124af82f5744d9bf89725536a8715e78",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
