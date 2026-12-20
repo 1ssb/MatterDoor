@@ -902,11 +902,12 @@
         "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
         "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included.",
         "Citation wrapper: retain only main MatterDoor article/preprint, omit archive fields and distinguish the separately linked workshop paper; grants/exclusions unchanged.",
-        "Project-page buttons: arXiv, GitHub and Dataset; remove duplicate Paper DOI button and update the adjacent paper-link sentence. Workshop links, citation metadata and dataset/reproducibility disclosures unchanged."
+        "Project-page buttons: arXiv, GitHub and Dataset; remove duplicate Paper DOI button and update the adjacent paper-link sentence. Workshop links, citation metadata and dataset/reproducibility disclosures unchanged.",
+        "Local presentation-based redesign: reuse original deck robot, wordmark, demos/examples, published pipeline and seven sourced result plots; preserve single citation, workshop attribution, existing grants and public dataset-access scope. No publication performed."
       ],
       "path": "docs/index.html",
-      "bytes": 6406,
-      "sha256": "92f55c29f5bdaf2242fc6aefa1df596541b704cc75f1f69bb48d6c2166fc7698",
+      "bytes": 28235,
+      "sha256": "f64b9c6f666e212d80e3b9d237848f16dad6b101424a65c18bf1b32fe1db5031",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
@@ -3116,6 +3117,742 @@
         "LICENSE",
         "LICENSES/README.md",
         "NOTICE.md"
+      ]
+    },
+    {
+      "path": "docs/FIGURE_CREDITS.md",
+      "bytes": 4992,
+      "sha256": "ab56a29890b3364fb82245979edfe64dcac5847ae7444b21e8e56172878d783f",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/MEDIA_PROVENANCE.json",
+      "bytes": 29154,
+      "sha256": "7b1cfc975c47acfd4be42742ca44cbd419493a309da96dea7a287adbf51d7fa4",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/brands/OpenReview-AGPL-3.0.txt",
+      "bytes": 34272,
+      "sha256": "a637c155682158c3b553f822e79eba1b3d9a7104ebc9bdacca6bef0d6b172390",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Official service-mark use conditions; OpenReview repository AGPL notice separately retained; no project ownership or blanket relicensing.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/brands/arxiv.svg",
+      "bytes": 2091,
+      "sha256": "ce0353650c0d4c1af4e2a777dfd0b64e7079a42d16dbb2aa4fe3d924975d9000",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Official service-mark use conditions; OpenReview repository AGPL notice separately retained; no project ownership or blanket relicensing.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/brands/github.png",
+      "bytes": 7249,
+      "sha256": "6d6ef7bede0416b6ebee2014be5852576dbce89235fe16ea5c44ed01bd522132",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Official service-mark use conditions; OpenReview repository AGPL notice separately retained; no project ownership or blanket relicensing.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/brands/huggingface.svg",
+      "bytes": 35286,
+      "sha256": "942cad1ccda905ac5a659dfd2d78b344fccfb84a8a3ac3721e08f488205638a0",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Official service-mark use conditions; OpenReview repository AGPL notice separately retained; no project ownership or blanket relicensing.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/brands/openreview.png",
+      "bytes": 28457,
+      "sha256": "03670510db59b06524e1376054b2cbdb9cd705007099c3d21bcee164ba2957ec",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Official service-mark use conditions; OpenReview repository AGPL notice separately retained; no project ownership or blanket relicensing.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/figure-s3-sample-budget.svg",
+      "bytes": 77091,
+      "sha256": "aaf969697428f82e33102f0a5e76634e3eaefaaa89b53bb562baf49c890c3822",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "CC-BY-4.0 published MatterDoor arXiv v2 result figure; underlying data terms remain separate.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/figure-s4-baselines.svg",
+      "bytes": 94496,
+      "sha256": "6b9b67077b4757e07d858d7c523bfaca4683b117ce835871741b6802a8f31b5d",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "CC-BY-4.0 published MatterDoor arXiv v2 result figure; underlying data terms remain separate.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/figure-s5-distance.svg",
+      "bytes": 152375,
+      "sha256": "52db2fe41c3b996466c832f5b727458a8d9f045c340f5ff9a3c33f219bcf5c2e",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "CC-BY-4.0 published MatterDoor arXiv v2 result figure; underlying data terms remain separate.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/figure-s6-semantic-calibration.svg",
+      "bytes": 73325,
+      "sha256": "f7218b5a34afeb1184362dd5ed0224510897a6e2626af13505549679e6c5be72",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "CC-BY-4.0 published MatterDoor arXiv v2 result figure; underlying data terms remain separate.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/figure-s7-rooms.svg",
+      "bytes": 93762,
+      "sha256": "0645bcd850054260d658c3146ab883672f309d33e30802a2f557b467a2007a2d",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "CC-BY-4.0 published MatterDoor arXiv v2 result figure; underlying data terms remain separate.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/figure-s8-object-categories.svg",
+      "bytes": 102001,
+      "sha256": "f0300d1e1750b13e199150c34707981bdd62edae5ca39a2e8c50ee13fcdf1a3e",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "CC-BY-4.0 published MatterDoor arXiv v2 result figure; underlying data terms remain separate.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/figure-s9-hidden-targets.svg",
+      "bytes": 65677,
+      "sha256": "55de68f3864f206af860520f2bdbed93b7614c5cc897036df7d037c14e6b7347",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "CC-BY-4.0 published MatterDoor arXiv v2 result figure; underlying data terms remain separate.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/matterdoor-overview-poster.png",
+      "bytes": 315784,
+      "sha256": "5be95ba84261a0276411cfcbbd5991122238a65363ab49bf45e5d3472b732e86",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/matterdoor-overview.mp4",
+      "bytes": 578312,
+      "sha256": "0aa359c2fa9c9b63f14315f50b3c1809e260f143655f62b15330872ae8febf24",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/cabinet-replay-poster.jpg",
+      "bytes": 75421,
+      "sha256": "b3bac13f7058cb9da44316c564e2f2fdfc1d62257914873c41b5ccec356ec47c",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/cabinet-replay.mp4",
+      "bytes": 11196119,
+      "sha256": "47e4df297fa53f2300d9816a26c8fa4f2f4f32b5d48a9bd8d170cd5389f500d5",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/case-a-0.png",
+      "bytes": 1536493,
+      "sha256": "60bafe6df26befc6f5e0b6160f4a68a64a525851d9e9a7461e6644c2b6f55888",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/case-a-1.png",
+      "bytes": 1425724,
+      "sha256": "cfe590ceaf6981b643afd42160a5d1bff33530889ef12821a26a7fe81b695cb7",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/case-a-2.png",
+      "bytes": 1174239,
+      "sha256": "7cd881f77623aab2e2478f4616ab639940db918e3684560f679bf86f3d9df3a0",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/case-a-3.png",
+      "bytes": 1303306,
+      "sha256": "72b79db616c4fb0435ebb916deac9dedeebec7c6036a7329e1d4b79c5472f90a",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/case-b-0.png",
+      "bytes": 484109,
+      "sha256": "b953375d01dc7cefd651f30e5d4dec91352dec3501a39910e7bf05d2c8a29eb4",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/case-b-1.png",
+      "bytes": 1326515,
+      "sha256": "2aa051bc952bab9089718de6a23a1cbff63cf5051f42ee2c078b6d5ec92d2675",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/case-b-2.png",
+      "bytes": 1278756,
+      "sha256": "f8ee19f7c4c447853e03aee846c343c7c6147bc25633197f6e1c68aaac1152fc",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/case-b-3.png",
+      "bytes": 1397218,
+      "sha256": "1bf528494c33fc815ca674591409fcd22c31b79eb652e0bb4c4821166aa8cf7a",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/chair-replay-poster.jpg",
+      "bytes": 105998,
+      "sha256": "887ee92383a0d9d3a312960d3626be6bead8c469dff3e58f6bf58696f090660f",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/chair-replay.mp4",
+      "bytes": 12433038,
+      "sha256": "1de69cdc74d557796ea69dc59cb9e94f4f98b80b7224266f20c9e738a867fda3",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/doorway-replay-poster.jpg",
+      "bytes": 47646,
+      "sha256": "485774fcb60890f2f84bdb69ddf2fd16c1af3f2e6b38a607ac09f9cdd600313b",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/doorway-replay.mp4",
+      "bytes": 2396498,
+      "sha256": "bee365c0070c2e0a7e6ffd3db8febb7b2d693b5738816b3450666d69266ea7d7",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/generation-example-a-poster.jpg",
+      "bytes": 35611,
+      "sha256": "f88498901f1bcaa483807f721c7d6bbd95bcbed2ce0a3fb4c80dfd6e077618e3",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/generation-example-a.mp4",
+      "bytes": 2025759,
+      "sha256": "f0561f038b3ba0d600794ab419f3a1c6533c7e7a8179cafbf365ced76c42e8a9",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/generation-example-b-poster.jpg",
+      "bytes": 36775,
+      "sha256": "c3d192f2ba4e5ca546c82bbed7acc5174f53bed0c2f03fa72143778b2af14adb",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/generation-example-b.mp4",
+      "bytes": 2139005,
+      "sha256": "5d4b905a4e5e4dcce2bf9872b015af66ffce6409020811b3cd1196dbc9c65a07",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/matterdoor-wordmark.png",
+      "bytes": 623731,
+      "sha256": "e8a86a4f06df10ce0fa32728518a9ef3e5e51daf6b4ff039c815bb64596c13bc",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/prior-questions.png",
+      "bytes": 1222197,
+      "sha256": "0366338efc606ddacdd22cd8999335f5e5fdd33a8d76bf0071c7931eee9f6520",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/published-pipeline.svg",
+      "bytes": 1902040,
+      "sha256": "7203eff30ce5c28e9faf0ce2c0c6549a90097739ee09871247874dbd48bc58e1",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/robot-door.png",
+      "bytes": 1314349,
+      "sha256": "26b32ff3383ff2da59c9b7eb1113607d289452d94866d55213a9c5e74b591a64",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/robot-wave-poster.png",
+      "bytes": 710083,
+      "sha256": "880f779931e9eacc5ad929a4ab8946ca14b9fc05579b23fe22e35bf2d0a8cefe",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/robot-wave.mp4",
+      "bytes": 4153729,
+      "sha256": "869f247416838875f16872e1005c95400928ff983ff81314064db98f3545c41d",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/sample-world-a-poster.jpg",
+      "bytes": 78826,
+      "sha256": "3cf3bc25f6d73197c8862811d7fb86d05eca1f70f2e894f74cb4c062294c63e9",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/sample-world-a.mp4",
+      "bytes": 11127286,
+      "sha256": "ca023753b2d374c2b6cb61c3aa521ea51f8dcff57289155198adb8a11692e9de",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/sample-world-b-poster.jpg",
+      "bytes": 99879,
+      "sha256": "8655b8b08cf82cda37e9108b1170172a9518aec11e0159b2d73aba8304a2dfe2",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/assets/presentation/sample-world-b.mp4",
+      "bytes": 10231898,
+      "sha256": "63c5dd22f5cee587721c1134d0b364c321562885cb66b570473c93cabe6d662d",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Authorized existing-project presentation material for local use/review; underlying source terms retained. No new public redistribution grant asserted.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/site.js",
+      "bytes": 2745,
+      "sha256": "457d89795e0dad8c71b82be9923b245ca68ce0f53ef582af1748d594990c1a07",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
+      ]
+    },
+    {
+      "path": "docs/styles.css",
+      "bytes": 22616,
+      "sha256": "0f36dc29d64bb09fd6de1137547990a1a8f521fd37d97044475c5392ef135289",
+      "origin": "Local presentation redesign based on verified code 7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e and CoRL_2026.pptx (a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65); see docs/MEDIA_PROVENANCE.json for exact source members and transformations.",
+      "component": "Local project presentation and media",
+      "existing_grant": "Existing authorized project-authored release/site work; quoted media/grants retain their own terms.",
+      "applicable_notices": [
+        "docs/FIGURE_CREDITS.md",
+        "NOTICE.md",
+        "LICENSES/README.md"
+      ],
+      "modifications": [
+        "Local review only; original source/grants preserved."
       ]
     }
   ],

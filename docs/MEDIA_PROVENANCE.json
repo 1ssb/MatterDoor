@@ -1,0 +1,579 @@
+{
+  "base_commit": "7c078f74c7f45c02f90057468fc73a3689848cf387c2256af0917133314f9f4e",
+  "paper": "https://arxiv.org/abs/2510.11014v2",
+  "paper_source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+  "paper_authors": [
+    "Subhransu S. Bhattacharjee",
+    "Hao Lu",
+    "Dylan Campbell",
+    "Rahul Shome"
+  ],
+  "figures": [
+    {
+      "figure": "S3",
+      "paper_page": 14,
+      "source_path": "results/arxiv-v2/images/ablations/opr_budget_thresholds.pdf",
+      "source_sha256": "6b2a6d30e68f87af04ab7fef1b0208f35fae6f28c74b32e86200ea78f28adc44",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "asset_path": "docs/assets/figure-s3-sample-budget.svg",
+      "asset_sha256": "aaf969697428f82e33102f0a5e76634e3eaefaaa89b53bb562baf49c890c3822",
+      "bytes": 77091,
+      "transform": "pdftocairo -svg: vector rendering of the published figure PDF; no data, curve, axis or label edits",
+      "license": "CC-BY-4.0 published paper; no underlying scene assets included",
+      "attribution": "Subhransu S. Bhattacharjee, Hao Lu, Dylan Campbell, Rahul Shome, MatterDoor, arXiv:2510.11014v2",
+      "paper_url": "https://arxiv.org/abs/2510.11014v2"
+    },
+    {
+      "figure": "S9",
+      "paper_page": 16,
+      "source_path": "results/arxiv-v2/images/ablations/opr_budget_by_task.pdf",
+      "source_sha256": "8e0c900510dc92df56e84f61cb5d042bb82ef768e3e5df9d55d696ca6c50d5b8",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "asset_path": "docs/assets/figure-s9-hidden-targets.svg",
+      "asset_sha256": "55de68f3864f206af860520f2bdbed93b7614c5cc897036df7d037c14e6b7347",
+      "bytes": 65677,
+      "transform": "pdftocairo -svg: vector rendering of the published figure PDF; no data, curve, axis or label edits",
+      "license": "CC-BY-4.0 published paper; no underlying scene assets included",
+      "attribution": "Subhransu S. Bhattacharjee, Hao Lu, Dylan Campbell, Rahul Shome, MatterDoor, arXiv:2510.11014v2",
+      "paper_url": "https://arxiv.org/abs/2510.11014v2"
+    },
+    {
+      "figure": "S8",
+      "paper_page": 16,
+      "source_path": "results/arxiv-v2/images/ablations/opr_budget_by_object_heatmap.pdf",
+      "source_sha256": "437f487c85f597877f842cf096a64e9cea3ff555565b6b2eb186683dbc519792",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "asset_path": "docs/assets/figure-s8-object-categories.svg",
+      "asset_sha256": "f0300d1e1750b13e199150c34707981bdd62edae5ca39a2e8c50ee13fcdf1a3e",
+      "bytes": 102001,
+      "transform": "pdftocairo -svg: vector rendering of the published figure PDF; no data, curve, axis or label edits",
+      "license": "CC-BY-4.0 published paper; no underlying scene assets included",
+      "attribution": "Subhransu S. Bhattacharjee, Hao Lu, Dylan Campbell, Rahul Shome, MatterDoor, arXiv:2510.11014v2",
+      "paper_url": "https://arxiv.org/abs/2510.11014v2"
+    },
+    {
+      "figure": "S6",
+      "paper_page": 15,
+      "source_path": "results/arxiv-v2/images/ablations/semantic_kl_by_room.pdf",
+      "source_sha256": "ed7ea2da6d2ea9fb8aed808185828a1d48bab28ac830bc0a1b89c0cd76186e45",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "asset_path": "docs/assets/figure-s6-semantic-calibration.svg",
+      "asset_sha256": "f7218b5a34afeb1184362dd5ed0224510897a6e2626af13505549679e6c5be72",
+      "bytes": 73325,
+      "transform": "pdftocairo -svg: vector rendering of the published figure PDF; no data, curve, axis or label edits",
+      "license": "CC-BY-4.0 published paper; no underlying scene assets included",
+      "attribution": "Subhransu S. Bhattacharjee, Hao Lu, Dylan Campbell, Rahul Shome, MatterDoor, arXiv:2510.11014v2",
+      "paper_url": "https://arxiv.org/abs/2510.11014v2"
+    },
+    {
+      "figure": "S4",
+      "paper_page": 14,
+      "source_path": "results/arxiv-v2/images/ablations/opr_budget_baselines.pdf",
+      "source_sha256": "63e602a5560aaa2c2a2e256ae02a74f007b7a052fc6e96ca64d38eb736e5afd5",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "asset_path": "docs/assets/figure-s4-baselines.svg",
+      "asset_sha256": "6b9b67077b4757e07d858d7c523bfaca4683b117ce835871741b6802a8f31b5d",
+      "bytes": 94496,
+      "transform": "Unmodified published PDF rendered to vector SVG by Poppler",
+      "license": "CC-BY-4.0 published paper; underlying data retains its terms",
+      "paper_url": "https://arxiv.org/abs/2510.11014v2"
+    },
+    {
+      "figure": "S5",
+      "paper_page": 15,
+      "source_path": "results/arxiv-v2/images/ablations/distance_budget_curve.pdf",
+      "source_sha256": "91ff896975d0b8aa06efc904641a59c35480b22c01c095bf7d603c28bfdc8367",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "asset_path": "docs/assets/figure-s5-distance.svg",
+      "asset_sha256": "52db2fe41c3b996466c832f5b727458a8d9f045c340f5ff9a3c33f219bcf5c2e",
+      "bytes": 152375,
+      "transform": "Unmodified published PDF rendered to vector SVG by Poppler",
+      "license": "CC-BY-4.0 published paper; underlying data retains its terms",
+      "paper_url": "https://arxiv.org/abs/2510.11014v2"
+    },
+    {
+      "figure": "S7",
+      "paper_page": 15,
+      "source_path": "results/arxiv-v2/images/ablations/opr_budget_by_scene.pdf",
+      "source_sha256": "7d64e2e9339a293ea6ed32d2db05951dce205bbfe20da2f26e9459329591cca2",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "asset_path": "docs/assets/figure-s7-rooms.svg",
+      "asset_sha256": "0645bcd850054260d658c3146ab883672f309d33e30802a2f557b467a2007a2d",
+      "bytes": 93762,
+      "transform": "Unmodified published PDF rendered to vector SVG by Poppler",
+      "license": "CC-BY-4.0 published paper; underlying data retains its terms",
+      "paper_url": "https://arxiv.org/abs/2510.11014v2"
+    }
+  ],
+  "brands": [
+    {
+      "path": "docs/assets/brands/arxiv.svg",
+      "source_url": "https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg",
+      "resolved_url": "https://static.arxiv.org/static/design-system/latest/logos/arxiv-logo.svg",
+      "policy_or_license_url": "https://info.arxiv.org/brand/brand-guidelines.html",
+      "bytes": 2091,
+      "sha256": "ce0353650c0d4c1af4e2a777dfd0b64e7079a42d16dbb2aa4fe3d924975d9000",
+      "modifications": [],
+      "rationale": "Unmodified arXiv mark, acknowledging and linking the arXiv corpus source used for this page; trademark, no endorsement.",
+      "retrieved_utc": "2026-12-20T03:32:07.459745+00:00"
+    },
+    {
+      "path": "docs/assets/brands/github.png",
+      "source_url": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+      "resolved_url": "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png",
+      "policy_or_license_url": "https://brand.github.com/foundations/logo",
+      "bytes": 7249,
+      "sha256": "6d6ef7bede0416b6ebee2014be5852576dbce89235fe16ea5c44ed01bd522132",
+      "modifications": [],
+      "rationale": "Unmodified permitted GitHub link/social mark; secondary to MatterDoor, no endorsement.",
+      "retrieved_utc": "2026-12-20T03:32:07.797005+00:00"
+    },
+    {
+      "path": "docs/assets/brands/huggingface.svg",
+      "source_url": "https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.svg",
+      "resolved_url": "https://us.aws.cdn.hf.co/xet-bridge-us/63d3eec885118edc0439bd98/b5b6c9df87c8c406e1f861d53537050e7f0ed7aaee4f7768fe9087ee7db54992",
+      "policy_or_license_url": "https://huggingface.co/brand",
+      "bytes": 35286,
+      "sha256": "942cad1ccda905ac5a659dfd2d78b344fccfb84a8a3ac3721e08f488205638a0",
+      "modifications": [],
+      "rationale": "Official brand asset supplied for use in projects; used unmodified to identify the linked HF resource.",
+      "retrieved_utc": "2026-12-20T03:32:08.843769+00:00",
+      "redirect_note": "Public CDN query parameters omitted; canonical source URL and content hash recorded."
+    },
+    {
+      "path": "docs/assets/brands/openreview.png",
+      "source_url": "https://raw.githubusercontent.com/openreview/openreview-web/0a5580a786ac8e8d5dbaa9331f042a133636f062/public/images/openreview_logo_512.png",
+      "resolved_url": "https://raw.githubusercontent.com/openreview/openreview-web/0a5580a786ac8e8d5dbaa9331f042a133636f062/public/images/openreview_logo_512.png",
+      "policy_or_license_url": "https://github.com/openreview/openreview-web/blob/0a5580a786ac8e8d5dbaa9331f042a133636f062/LICENSE.md",
+      "bytes": 28457,
+      "sha256": "03670510db59b06524e1376054b2cbdb9cd705007099c3d21bcee164ba2957ec",
+      "modifications": [],
+      "rationale": "Official OpenReview web-repository identity asset; repository AGPL-3.0 notice retained separately; no new ownership or trademark endorsement claimed.",
+      "retrieved_utc": "2026-12-20T03:32:09.364813+00:00"
+    },
+    {
+      "path": "docs/assets/brands/OpenReview-AGPL-3.0.txt",
+      "source_url": "https://raw.githubusercontent.com/openreview/openreview-web/0a5580a786ac8e8d5dbaa9331f042a133636f062/LICENSE.md",
+      "sha256": "a637c155682158c3b553f822e79eba1b3d9a7104ebc9bdacca6bef0d6b172390",
+      "bytes": 34272,
+      "modifications": [],
+      "rationale": "Verbatim upstream repository license accompanying the unmodified OpenReview image; not a relicensing of MatterDoor."
+    }
+  ],
+  "video": {
+    "video": "docs/assets/matterdoor-overview.mp4",
+    "sha256": "0aa359c2fa9c9b63f14315f50b3c1809e260f143655f62b15330872ae8febf24",
+    "bytes": 578312,
+    "poster_sha256": "5be95ba84261a0276411cfcbbd5991122238a65363ab49bf45e5d3472b732e86",
+    "duration_seconds": 18,
+    "frames": 432,
+    "frame_rate": 24,
+    "size": [
+      1280,
+      720
+    ],
+    "audio": "none",
+    "type": "Presentation-based illustrated overview: original deck robot/wordmark/text and closing robot clip, plus published Figure S3; not a new inference run or workshop recording",
+    "presentation_source": "into_the_unknown_paper/CoRL_2026.pptx",
+    "presentation_sha256": "a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65",
+    "deck_members": [
+      "ppt/media/image1.png",
+      "ppt/media/image2.png",
+      "ppt/media/image4.png",
+      "ppt/media/media6.mov"
+    ],
+    "published_figure": {
+      "figure": "S3",
+      "source": "results/arxiv-v2/images/ablations/opr_budget_thresholds.pdf",
+      "source_sha256": "6b2a6d30e68f87af04ab7fef1b0208f35fae6f28c74b32e86200ea78f28adc44",
+      "license": "CC-BY-4.0 paper figure; author attribution retained"
+    },
+    "rights": "Explicit author/user direction to reuse supplied deck for local review; no separate artwork/animation license statement was embedded or independently established. Published Figure S3 retains CC-BY-4.0. No scene footage or dataset records included.",
+    "ffmpeg_exit": 0,
+    "superseded_animation": "Newly drawn concept animation preserved outside candidate; not used in final page"
+  },
+  "numerical_results": {
+    "source_path": "results/arxiv-v2/sections/result_tables_current.tex",
+    "source_sha256": "c915debda23f8ca0d4acb2df68f1049f44236167a3266f45538c3b69e32fb85c",
+    "table": "Table 1, generative priors evaluation",
+    "columns": "best OPR@1m and placement energy, selected columns only",
+    "transform": "Best OPR fractions converted to percentages with one decimal; energy unchanged; Ours labelled MatterDoor; GT oracle identified as non-deployable",
+    "rows": [
+      {
+        "method": "Uniform random",
+        "paper_best_opr": "0.039",
+        "display_best_opr": "3.9%",
+        "energy_m": "3.42"
+      },
+      {
+        "method": "Centroid",
+        "paper_best_opr": "0.006",
+        "display_best_opr": "0.6%",
+        "energy_m": "5.04"
+      },
+      {
+        "method": "Frontier",
+        "paper_best_opr": "0.003",
+        "display_best_opr": "0.3%",
+        "energy_m": "10.07"
+      },
+      {
+        "method": "MatterDoor",
+        "paper_best_opr": "0.925",
+        "display_best_opr": "92.5%",
+        "energy_m": "2.26"
+      },
+      {
+        "method": "GT oracle (non-deployable)",
+        "paper_best_opr": "1.000",
+        "display_best_opr": "100.0%",
+        "energy_m": "0.00"
+      }
+    ],
+    "status": "as published, no rerun; original side-conditioned protocol; mean-OPR audit caveat retained"
+  },
+  "workshop": {
+    "presentation_statement": "Hao Lu presented this work at RSS 2026 FM4RoboPlan.",
+    "presentation_statement_source": "MatterDoor author attribution",
+    "title": "Zero-Shot Generative World Priors for Planning and Object Reaching in Partially Observed Rooms",
+    "authors": [
+      "Hao Lu",
+      "Subhransu S. Bhattacharjee",
+      "Dylan Campbell",
+      "Rahul Shome"
+    ],
+    "record": "https://openreview.net/forum?id=WIfD3UBuWv",
+    "pdf": "https://openreview.net/pdf?id=WIfD3UBuWv",
+    "identity_source": "Previously verified official OpenReview record and accepted PDF; ATTRIBUTION.md preserved",
+    "relation": "Separately titled workshop paper; MatterDoor is primary."
+  },
+  "recording_search": {
+    "correction": "Filename-only searches missed media embedded inside CoRL_2026.pptx. Package inspection recovered all six videos and two GIFs. The existing guarded cluster route was used without modifications; no remote search or compute beyond bounded metadata.",
+    "source": "into_the_unknown_paper/CoRL_2026.pptx",
+    "source_sha256": "a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65"
+  },
+  "scope": "Local review includes the existing presentation visuals/demos and published paper material under authorized local use. It adds no full upstream dataset, scene-specific annotation/index tables, model weights or recovered planner source; no public redistribution action.",
+  "pipeline_figure": {
+    "figure": "3",
+    "paper_page": 5,
+    "source_path": "images/pipeline.pdf",
+    "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+    "source_sha256": "326c4a679d5ae40b776d64569cce8df6529c36c3d22db63d94954d7d21d69a93",
+    "path": "docs/assets/presentation/published-pipeline.svg",
+    "sha256": "7203eff30ce5c28e9faf0ce2c0c6549a90097739ee09871247874dbd48bc58e1",
+    "bytes": 1902040,
+    "transformation": "Whole published figure rendered to SVG; no label, curve or scene edit",
+    "scope": "Authorized local review of published-paper composite; underlying scene elements retain source-dataset conditions"
+  },
+  "presentation": {
+    "presentation": "into_the_unknown_paper/CoRL_2026.pptx",
+    "presentation_sha256": "a4d2008b7b3f72c039fdd97fc553fcf756233091437a6a69375b7ad2f39cdb65",
+    "presentation_bytes": 187669015,
+    "slides": 15,
+    "assets": [
+      {
+        "asset": "docs/assets/presentation/robot-door.png",
+        "deck_member": "ppt/media/image1.png",
+        "slide": 1,
+        "bytes": 1314349,
+        "source_sha256": "26b32ff3383ff2da59c9b7eb1113607d289452d94866d55213a9c5e74b591a64",
+        "sha256": "26b32ff3383ff2da59c9b7eb1113607d289452d94866d55213a9c5e74b591a64",
+        "modifications": [],
+        "purpose": "Original cute robot and doorway artwork"
+      },
+      {
+        "asset": "docs/assets/presentation/matterdoor-wordmark.png",
+        "deck_member": "ppt/media/image2.png",
+        "slide": 1,
+        "bytes": 623731,
+        "source_sha256": "e8a86a4f06df10ce0fa32728518a9ef3e5e51daf6b4ff039c815bb64596c13bc",
+        "sha256": "e8a86a4f06df10ce0fa32728518a9ef3e5e51daf6b4ff039c815bb64596c13bc",
+        "modifications": [],
+        "purpose": "Original MatterDoor orange wordmark"
+      },
+      {
+        "asset": "docs/assets/presentation/prior-questions.png",
+        "deck_member": "ppt/media/image4.png",
+        "slide": 2,
+        "bytes": 1222197,
+        "source_sha256": "0366338efc606ddacdd22cd8999335f5e5fdd33a8d76bf0071c7931eee9f6520",
+        "sha256": "0366338efc606ddacdd22cd8999335f5e5fdd33a8d76bf0071c7931eee9f6520",
+        "modifications": [],
+        "purpose": "Original presentation question/assumptions graphic; text only"
+      },
+      {
+        "asset": "docs/assets/presentation/robot-wave.mp4",
+        "deck_member": "ppt/media/media6.mov",
+        "slide": 15,
+        "bytes": 4153729,
+        "source_sha256": "b47c7776d214d70955a1616a78abc0a2c7a8251e68685933a78ee88ab8309721",
+        "sha256": "869f247416838875f16872e1005c95400928ff983ff81314064db98f3545c41d",
+        "modifications": [
+          "Lossless H.264 stream copy from MOV to MP4; strip container metadata; faststart"
+        ],
+        "purpose": "Original presentation closing robot animation; no scene reconstruction"
+      },
+      {
+        "asset": "docs/assets/presentation/robot-wave-poster.png",
+        "deck_member": "ppt/media/media6.mov",
+        "slide": 15,
+        "bytes": 710083,
+        "sha256": "880f779931e9eacc5ad929a4ab8946ca14b9fc05579b23fe22e35bf2d0a8cefe",
+        "modifications": [
+          "First video frame rendered by existing ffmpeg"
+        ],
+        "purpose": "Poster for original robot animation"
+      }
+    ],
+    "rights_basis": "Existing authorized local access/use as clarified by the user; source/transform hashes tracked without inventing a new public redistribution grant.",
+    "recording_statement": "All embedded presentation media were located. Their inclusion does not assert that these are a recording of the workshop talk.",
+    "scope": "Author/user-authorized local presentation reuse. Existing public release, HF resource and site unchanged; no public redistribution action in this turn.",
+    "included_demos": [
+      {
+        "label": "Saved planning / replay example",
+        "slug": "doorway-replay",
+        "slides": [
+          9,
+          10
+        ],
+        "source_member": "ppt/media/media1.mp4",
+        "source_sha256": "fa8ba19b3a24e77060e0bbabca338a2d024aa4afa5c8b18a60110f45cc13fed7",
+        "source_bytes": 2396498,
+        "path": "docs/assets/presentation/doorway-replay.mp4",
+        "sha256": "bee365c0070c2e0a7e6ffd3db8febb7b2d693b5738816b3450666d69266ea7d7",
+        "bytes": 2396498,
+        "poster_path": "docs/assets/presentation/doorway-replay-poster.jpg",
+        "poster_sha256": "485774fcb60890f2f84bdb69ddf2fd16c1af3f2e6b38a607ac09f9cdd600313b",
+        "duration": "15.066667",
+        "size": [
+          1280,
+          1540
+        ],
+        "transformation": "H.264 video stream copied without re-encoding; drop audio if present and container metadata; faststart",
+        "scope": "Authorized existing-presentation media for local review; not a new run, public upload or dataset redistribution"
+      },
+      {
+        "label": "Cabinet example",
+        "slug": "cabinet-replay",
+        "slides": [
+          12
+        ],
+        "source_member": "ppt/media/media2.mp4",
+        "source_sha256": "8a1a3920f06700069ba970f5d50b8d03d7d0896978a9a2d02049d8e303cedc87",
+        "source_bytes": 11196141,
+        "path": "docs/assets/presentation/cabinet-replay.mp4",
+        "sha256": "47e4df297fa53f2300d9816a26c8fa4f2f4f32b5d48a9bd8d170cd5389f500d5",
+        "bytes": 11196119,
+        "poster_path": "docs/assets/presentation/cabinet-replay-poster.jpg",
+        "poster_sha256": "b3bac13f7058cb9da44316c564e2f2fdfc1d62257914873c41b5ccec356ec47c",
+        "duration": "35.469000",
+        "size": [
+          3184,
+          1970
+        ],
+        "transformation": "H.264 video stream copied without re-encoding; drop audio if present and container metadata; faststart",
+        "scope": "Authorized existing-presentation media for local review; not a new run, public upload or dataset redistribution"
+      },
+      {
+        "label": "Chair example",
+        "slug": "chair-replay",
+        "slides": [
+          13
+        ],
+        "source_member": "ppt/media/media3.mp4",
+        "source_sha256": "43aeef059aa92c8bd4f0ccf8478950209cac3aa0e29fd916617fbd6adcb732c4",
+        "source_bytes": 12433060,
+        "path": "docs/assets/presentation/chair-replay.mp4",
+        "sha256": "1de69cdc74d557796ea69dc59cb9e94f4f98b80b7224266f20c9e738a867fda3",
+        "bytes": 12433038,
+        "poster_path": "docs/assets/presentation/chair-replay-poster.jpg",
+        "poster_sha256": "887ee92383a0d9d3a312960d3626be6bead8c469dff3e58f6bf58696f090660f",
+        "duration": "30.476000",
+        "size": [
+          3184,
+          1970
+        ],
+        "transformation": "H.264 video stream copied without re-encoding; drop audio if present and container metadata; faststart",
+        "scope": "Authorized existing-presentation media for local review; not a new run, public upload or dataset redistribution"
+      },
+      {
+        "label": "Sampled world A",
+        "slug": "sample-world-a",
+        "slides": [
+          14
+        ],
+        "source_member": "ppt/media/media4.mp4",
+        "source_sha256": "e46f35953257559689c10b516d0b199898c8da6145e189e38a2b0277c646b711",
+        "source_bytes": 11127308,
+        "path": "docs/assets/presentation/sample-world-a.mp4",
+        "sha256": "ca023753b2d374c2b6cb61c3aa521ea51f8dcff57289155198adb8a11692e9de",
+        "bytes": 11127286,
+        "poster_path": "docs/assets/presentation/sample-world-a-poster.jpg",
+        "poster_sha256": "3cf3bc25f6d73197c8862811d7fb86d05eca1f70f2e894f74cb4c062294c63e9",
+        "duration": "35.093000",
+        "size": [
+          3184,
+          1970
+        ],
+        "transformation": "H.264 video stream copied without re-encoding; drop audio if present and container metadata; faststart",
+        "scope": "Authorized existing-presentation media for local review; not a new run, public upload or dataset redistribution"
+      },
+      {
+        "label": "Sampled world B",
+        "slug": "sample-world-b",
+        "slides": [
+          14
+        ],
+        "source_member": "ppt/media/media5.mp4",
+        "source_sha256": "c84cfda1cbdf96e086ddbbbff52e3755f7640e640743c56a915314905f7aa352",
+        "source_bytes": 10231920,
+        "path": "docs/assets/presentation/sample-world-b.mp4",
+        "sha256": "63c5dd22f5cee587721c1134d0b364c321562885cb66b570473c93cabe6d662d",
+        "bytes": 10231898,
+        "poster_path": "docs/assets/presentation/sample-world-b-poster.jpg",
+        "poster_sha256": "8655b8b08cf82cda37e9108b1170172a9518aec11e0159b2d73aba8304a2dfe2",
+        "duration": "30.141000",
+        "size": [
+          3184,
+          1970
+        ],
+        "transformation": "H.264 video stream copied without re-encoding; drop audio if present and container metadata; faststart",
+        "scope": "Authorized existing-presentation media for local review; not a new run, public upload or dataset redistribution"
+      },
+      {
+        "label": "Generated 3D sample views",
+        "slug": "generation-example-a",
+        "slides": [
+          4
+        ],
+        "source_member": "ppt/media/image13.gif",
+        "source_sha256": "40c617e774c055442406bf630e852ec9ce451e61b2a8e5c6c176be7ea70ab0e3",
+        "source_bytes": 34653108,
+        "path": "docs/assets/presentation/generation-example-a.mp4",
+        "sha256": "f0561f038b3ba0d600794ab419f3a1c6533c7e7a8179cafbf365ced76c42e8a9",
+        "bytes": 2025759,
+        "poster_path": "docs/assets/presentation/generation-example-a-poster.jpg",
+        "poster_sha256": "f88498901f1bcaa483807f721c7d6bbd95bcbed2ce0a3fb4c80dfd6e077618e3",
+        "duration": "7.200000",
+        "size": [
+          1280,
+          286
+        ],
+        "transformation": "H.264 video encoding, aspect-preserving width capped at 1280, yuv420p, no audio; original frames/timebase retained where supported",
+        "scope": "Authorized existing-presentation media for local review; not a new run, public upload or dataset redistribution"
+      },
+      {
+        "label": "Diverse object placement",
+        "slug": "generation-example-b",
+        "slides": [
+          5
+        ],
+        "source_member": "ppt/media/image18.gif",
+        "source_sha256": "3627cae56d1064bb68eb03e036558feafdc852b988e1cb699349145176a9c92c",
+        "source_bytes": 42435372,
+        "path": "docs/assets/presentation/generation-example-b.mp4",
+        "sha256": "5d4b905a4e5e4dcce2bf9872b015af66ffce6409020811b3cd1196dbc9c65a07",
+        "bytes": 2139005,
+        "poster_path": "docs/assets/presentation/generation-example-b-poster.jpg",
+        "poster_sha256": "c3d192f2ba4e5ca546c82bbed7acc5174f53bed0c2f03fa72143778b2af14adb",
+        "duration": "7.207200",
+        "size": [
+          1280,
+          236
+        ],
+        "transformation": "H.264 video encoding, aspect-preserving width capped at 1280, yuv420p, no audio; original frames/timebase retained where supported",
+        "scope": "Authorized existing-presentation media for local review; not a new run, public upload or dataset redistribution"
+      }
+    ],
+    "included_examples": [
+      {
+        "case": "a",
+        "label": "Observation",
+        "slide": 4,
+        "source_member": "ppt/media/image9.png",
+        "path": "docs/assets/presentation/case-a-0.png",
+        "sha256": "60bafe6df26befc6f5e0b6160f4a68a64a525851d9e9a7461e6644c2b6f55888",
+        "bytes": 1536493,
+        "transform": "Unmodified embedded original image; full frame displayed without cropping",
+        "scope": "Authorized local use of original presentation material; no public redistribution in this turn"
+      },
+      {
+        "case": "a",
+        "label": "Sample 1",
+        "slide": 4,
+        "source_member": "ppt/media/image10.png",
+        "path": "docs/assets/presentation/case-a-1.png",
+        "sha256": "cfe590ceaf6981b643afd42160a5d1bff33530889ef12821a26a7fe81b695cb7",
+        "bytes": 1425724,
+        "transform": "Unmodified embedded original image; full frame displayed without cropping",
+        "scope": "Authorized local use of original presentation material; no public redistribution in this turn"
+      },
+      {
+        "case": "a",
+        "label": "Sample 2",
+        "slide": 4,
+        "source_member": "ppt/media/image12.png",
+        "path": "docs/assets/presentation/case-a-2.png",
+        "sha256": "7cd881f77623aab2e2478f4616ab639940db918e3684560f679bf86f3d9df3a0",
+        "bytes": 1174239,
+        "transform": "Unmodified embedded original image; full frame displayed without cropping",
+        "scope": "Authorized local use of original presentation material; no public redistribution in this turn"
+      },
+      {
+        "case": "a",
+        "label": "Sample 3",
+        "slide": 4,
+        "source_member": "ppt/media/image11.png",
+        "path": "docs/assets/presentation/case-a-3.png",
+        "sha256": "72b79db616c4fb0435ebb916deac9dedeebec7c6036a7329e1d4b79c5472f90a",
+        "bytes": 1303306,
+        "transform": "Unmodified embedded original image; full frame displayed without cropping",
+        "scope": "Authorized local use of original presentation material; no public redistribution in this turn"
+      },
+      {
+        "case": "b",
+        "label": "Observation",
+        "slide": 5,
+        "source_member": "ppt/media/image17.png",
+        "path": "docs/assets/presentation/case-b-0.png",
+        "sha256": "b953375d01dc7cefd651f30e5d4dec91352dec3501a39910e7bf05d2c8a29eb4",
+        "bytes": 484109,
+        "transform": "Unmodified embedded original image; full frame displayed without cropping",
+        "scope": "Authorized local use of original presentation material; no public redistribution in this turn"
+      },
+      {
+        "case": "b",
+        "label": "Sample 1",
+        "slide": 5,
+        "source_member": "ppt/media/image14.png",
+        "path": "docs/assets/presentation/case-b-1.png",
+        "sha256": "2aa051bc952bab9089718de6a23a1cbff63cf5051f42ee2c078b6d5ec92d2675",
+        "bytes": 1326515,
+        "transform": "Unmodified embedded original image; full frame displayed without cropping",
+        "scope": "Authorized local use of original presentation material; no public redistribution in this turn"
+      },
+      {
+        "case": "b",
+        "label": "Sample 2",
+        "slide": 5,
+        "source_member": "ppt/media/image15.png",
+        "path": "docs/assets/presentation/case-b-2.png",
+        "sha256": "f8ee19f7c4c447853e03aee846c343c7c6147bc25633197f6e1c68aaac1152fc",
+        "bytes": 1278756,
+        "transform": "Unmodified embedded original image; full frame displayed without cropping",
+        "scope": "Authorized local use of original presentation material; no public redistribution in this turn"
+      },
+      {
+        "case": "b",
+        "label": "Sample 3",
+        "slide": 5,
+        "source_member": "ppt/media/image16.png",
+        "path": "docs/assets/presentation/case-b-3.png",
+        "sha256": "1bf528494c33fc815ca674591409fcd22c31b79eb652e0bb4c4821166aa8cf7a",
+        "bytes": 1397218,
+        "transform": "Unmodified embedded original image; full frame displayed without cropping",
+        "scope": "Authorized local use of original presentation material; no public redistribution in this turn"
+      }
+    ]
+  }
+}
