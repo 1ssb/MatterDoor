@@ -50,4 +50,4 @@ bitsandbytes==0.47.0
 pyyaml==6.0.2
 tqdm==4.67.1
 filelock==3.20.3
-fsspec==2025.3.0
+fsspec==2026.6.0
