@@ -18,7 +18,7 @@ torchaudio==2.8.0+cu128
 diffusers==0.38.0
 accelerate==1.10.0
 safetensors==0.6.2
-transformers==5.0.0rc3
+transformers==5.10.1
 huggingface-hub==0.34.4
 
 # ── Nunchaku INT4 quantisation (pre-built wheel, CUDA 12.8 / torch 2.8 / cp311) ──
