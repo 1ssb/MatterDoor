@@ -629,5 +629,19 @@
         }
       ]
     }
+  },
+  "active_project_video": {
+    "source": "Author-supplied CoRL supplementary video, MatterDoor_Supplementary/MatterDoor_video.mp4",
+    "source_sha256": "ef3fb392540cffab475b6aecbb3ac55aa8f447c835ab7261e51bb49fa18a287c",
+    "source_bytes": 19705586,
+    "path": "docs/assets/matterdoor-corl-video.mp4",
+    "sha256": "ef3fb392540cffab475b6aecbb3ac55aa8f447c835ab7261e51bb49fa18a287c",
+    "duration_seconds": 342.279191,
+    "video": "H.264, 1280x720",
+    "audio": "Original AAC audio retained",
+    "transformation": "Byte-identical copy; no editing, re-encoding, audio removal or newly generated footage",
+    "poster": "Original frame at 3 seconds, extracted with existing ffmpeg",
+    "presentation": "Visible native controls, no autoplay/muting/loop; replaces generated illustrated summary on page",
+    "visible_credit_cleanup": "Remove repeated license/source/attribution blocks from page; author list, paper links, repository grants/notices and FIGURE_CREDITS.md remain."
   }
 }

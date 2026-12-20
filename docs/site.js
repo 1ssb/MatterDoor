@@ -54,5 +54,3 @@ for (const group of document.querySelectorAll('[data-media-group]')) {
     });
   }
 }
-const summary = document.querySelector('.presentation-summary');
-summary?.addEventListener('toggle', () => { if (!summary.open) summary.querySelector('video').pause(); });

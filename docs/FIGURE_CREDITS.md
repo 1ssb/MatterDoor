@@ -8,7 +8,7 @@ The original orange MatterDoor wordmark and cute robot are from slide 1 (`ppt/me
 
 The authors supplied these licensed presentation materials. Their use does not license redistribution of raw upstream datasets or change existing source/data terms. Numerical results are sourced separately to the published paper. The supplied clips are existing presentation material, not new runs or a verified recording of the workshop talk. The deck filename/submission text is not a claim of CoRL acceptance or publication.
 
-The optional short illustrated summary is assembled from the existing robot/wordmark/question artwork, original closing clip and published Figure S3. The superseded newly drawn room animation is not part of the final page. No model inference was performed to create the page.
+The page video is now the original author-supplied CoRL supplementary `MatterDoor_video.mp4`, copied byte-for-byte with its AAC audio retained. It replaces the optional short illustrated summary. The original presentation clips remain available elsewhere on the page. No model inference was performed to create these assets.
 
 ## Published paper figures and numerical results
 
@@ -40,3 +40,8 @@ The public v0.1.0/HF source/results/access resources remain unchanged and do not
 World variations and their uses precede the planning application. The object/occupancy conceptual panel is unmodified slide-3 `ppt/media/image8.png`. The workshop paper was read in full from the authors’ accepted eight-page PDF (SHA-256 `0acbc6f240d9f339cf76069d44ccf05584a11c7caca1e2280f612b2ba63d404e`); the current automated OpenReview PDF request is challenged, so no fresh remote byte comparison is claimed. Planning text follows its paired occupancy/target construction and Eqs. 3–6. The selected planning table uses Table II, p. 5, without a rerun. Target success and collision are separate GT replay metrics. The paper’s 0.25 m sampled-target test and 1 m GT evaluation threshold are distinguished. Observed visible GT geometry is explicitly fused into the samples (p. 4), so the page does not assert that every use of GT happens only during replay.
 
 The seven generative plots and selected generative table remain sourced to MatterDoor arXiv v2; planning table values are separately sourced to the workshop paper. The single primary MatterDoor citation and both published author orders are unchanged. The source, image and clip hashes in MEDIA_PROVENANCE.json preserve traceability without repeating provenance labels throughout the narrative. This new page revision has not been committed, pushed or deployed.
+
+
+## Original CoRL video correction
+
+The full original supplementary video is the active page player, with native controls and audio. Its original bytes, duration and poster extraction are recorded in `MEDIA_PROVENANCE.json`. Repeated source/license labels and attribution links were removed from the rendered page; these provenance and grant records remain available in the repository.

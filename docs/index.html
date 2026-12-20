@@ -52,7 +52,7 @@
     </div>
     <figure class="published-pipeline"><img src="assets/presentation/published-pipeline.svg" alt="Original published Figure 3, showing the VLM gate, generative outpainting, segmentation, depth and 3D reconstruction pipeline" loading="lazy"><figcaption>MatterDoor pipeline · Figure 3, arXiv v2, p. 5. <a href="https://arxiv.org/abs/2510.11014v2">Paper ↗</a></figcaption></figure>
     <div class="method-footnote"><span class="small-label">World-package interface</span><p>Occupancy and target point clouds remain associated with the same hypothesis. The reported pipeline aligns predictions with observed geometry and camera calibration.</p><a href="https://github.com/1ssb/MatterDoor/blob/v0.1.0/INFERENCE.md">Inference instructions ↗</a></div>
-    <details class="presentation-summary"><summary>Overview in motion</summary><video class="summary-video" muted loop playsinline controls preload="metadata" poster="assets/matterdoor-overview-poster.png" src="assets/matterdoor-overview.mp4" aria-label="Illustrated MatterDoor overview"></video><p>A short illustrated overview of the problem and published evidence.</p></details>
+    <figure class="paper-video"><h3>Video</h3><video id="corl-video" class="summary-video" controls playsinline preload="metadata" poster="assets/matterdoor-corl-video-poster.jpg" src="assets/matterdoor-corl-video.mp4" aria-label="MatterDoor CoRL supplementary video"></video></figure>
   </section>
 
   <section class="results-section" id="results" aria-labelledby="results-title">
@@ -67,7 +67,6 @@
 <button class="plot-tab" data-panel="baselines" aria-pressed="false"><span class="plot-index">05</span><span><strong>Placement baselines</strong><small>Reference methods at OPR@1m</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
 <button class="plot-tab" data-panel="distance" aria-pressed="false"><span class="plot-index">06</span><span><strong>Target distance</strong><small>Placement-distance sensitivity</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
 <button class="plot-tab" data-panel="rooms" aria-pressed="false"><span class="plot-index">07</span><span><strong>Room categories</strong><small>Sample-budget sensitivity by room</small></span><span class="tab-arrow" aria-hidden="true">↗</span></button>
-          <p class="plot-source-note">Figures S3–S9 · MatterDoor arXiv v2. <a href="FIGURE_CREDITS.md">Sources ↗</a></p>
         </div>
         <div class="plot-stage">
           <figure class="plot-panel" id="panel-budget" data-plot="budget"><div class="figure-meta"><span>Figure S3 · arXiv v2, p. 14</span><a href="https://github.com/1ssb/MatterDoor/blob/v0.1.0/results/arxiv-v2/images/ablations/opr_budget_thresholds.pdf">Figure PDF ↗</a></div><img src="assets/figure-s3-sample-budget.svg" width="540" height="340" alt="Published Figure S3: object placement recall increases with generated-sample budget, with separate curves for placement tolerances of 0.25, 0.5 and 1 metre."><figcaption><strong>More hypotheses, broader target coverage.</strong> Object placement recall is shown against the generated-sample budget K at three placement tolerances, under the paper’s original evaluation protocol.</figcaption></figure>
@@ -84,7 +83,6 @@
         <div class="table-scroll"><table class="result-table"><caption class="sr-only">Selected values from the published MatterDoor arXiv v2 generative priors table.</caption><thead><tr><th scope="col">Method</th><th scope="col">Best OPR@1m <span aria-label="higher is better">↑</span></th><th scope="col">Energy (m) <span aria-label="lower is better">↓</span></th></tr></thead><tbody><tr><th scope="row">Uniform random</th><td>3.9%</td><td>3.42</td></tr><tr><th scope="row">Centroid</th><td>0.6%</td><td>5.04</td></tr><tr><th scope="row">Frontier</th><td>0.3%</td><td>10.07</td></tr><tr class="ours"><th scope="row">MatterDoor</th><td>92.5%</td><td>2.26</td></tr><tr class="oracle"><th scope="row">GT oracle <small>non-deployable</small></th><td>100.0%</td><td>0.00</td></tr></tbody></table></div>
       </div>
       <details class="evaluation-note"><summary>Evaluation protocol</summary><p>Definitions and the original evaluation setup accompany the reported figures and tables. <a href="https://github.com/1ssb/MatterDoor/blob/v0.1.0/results/README.md">Protocol and provenance ↗</a> · <a href="https://github.com/1ssb/MatterDoor/blob/v0.1.0/results/arxiv-v2/sections/metrics.tex">Metric definitions ↗</a></p></details>
-      <p class="figure-license">Published figures and table: Subhransu S. Bhattacharjee, Hao Lu, Dylan Campbell and Rahul Shome · MatterDoor, arXiv v2 · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
     </div>
   </section>
 
@@ -113,6 +111,6 @@
   note = {Version 2, 5 June 2026. Separate RSS 2026 FM4RoboPlan workshop paper by Lu et al.: \url{https://openreview.net/forum?id=WIfD3UBuWv}}
 }</code></pre><p class="copy-status sr-only" role="status" aria-live="polite"></p></div></section>
 </main>
-<footer class="site-footer shell"><a class="wordmark" href="#top"><img class="nav-wordmark" src="assets/presentation/matterdoor-wordmark.png" alt="MatterDoor" width="2170" height="725"></a><p>The Australian National University</p><p><a href="https://github.com/1ssb/MatterDoor/blob/v0.1.0/NOTICE.md">Attribution &amp; notices</a><span><a href="FIGURE_CREDITS.md">Media and result sources</a></span></p></footer>
+<footer class="site-footer shell"><a class="wordmark" href="#top"><img class="nav-wordmark" src="assets/presentation/matterdoor-wordmark.png" alt="MatterDoor" width="2170" height="725"></a><p>The Australian National University</p></footer>
 </body>
 </html>
