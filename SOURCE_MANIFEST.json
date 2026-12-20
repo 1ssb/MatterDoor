@@ -901,11 +901,12 @@
       "modifications": [
         "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
         "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included.",
-        "Citation wrapper: retain only main MatterDoor article/preprint, omit archive fields and distinguish the separately linked workshop paper; grants/exclusions unchanged."
+        "Citation wrapper: retain only main MatterDoor article/preprint, omit archive fields and distinguish the separately linked workshop paper; grants/exclusions unchanged.",
+        "Project-page buttons: arXiv, GitHub and Dataset; remove duplicate Paper DOI button and update the adjacent paper-link sentence. Workshop links, citation metadata and dataset/reproducibility disclosures unchanged."
       ],
       "path": "docs/index.html",
-      "bytes": 6492,
-      "sha256": "3a8f22334ea69fcf115802f7b359bb782cd17d9ecf11b05ed7f83c86533648ad",
+      "bytes": 6406,
+      "sha256": "92f55c29f5bdaf2242fc6aefa1df596541b704cc75f1f69bb48d6c2166fc7698",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
