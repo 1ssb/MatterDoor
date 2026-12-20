@@ -8,7 +8,7 @@ The original orange MatterDoor wordmark and cute robot are from slide 1 (`ppt/me
 
 The authors supplied these licensed presentation materials. Their use does not license redistribution of raw upstream datasets or change existing source/data terms. Numerical results are sourced separately to the published paper. The supplied clips are existing presentation material, not new runs or a verified recording of the workshop talk. The deck filename/submission text is not a claim of CoRL acceptance or publication.
 
-The page video is now the original author-supplied CoRL supplementary `MatterDoor_video.mp4`, copied byte-for-byte with its AAC audio retained. It replaces the optional short illustrated summary. The original presentation clips remain available elsewhere on the page. No model inference was performed to create these assets.
+The page video is now the original author-supplied CoRL supplementary `MatterDoor_video.mp4`, with the opening CoRL-submission line removed and its AAC audio retained. It replaces the optional short illustrated summary. The original presentation clips remain available elsewhere on the page. No model inference was performed to create these assets.
 
 ## Published paper figures and numerical results
 
@@ -44,4 +44,9 @@ The seven generative plots and selected generative table remain sourced to Matte
 
 ## Original CoRL video correction
 
-The full original supplementary video is the active page player, with native controls and audio. Its original bytes, duration and poster extraction are recorded in `MEDIA_PROVENANCE.json`. Repeated source/license labels and attribution links were removed from the rendered page; these provenance and grant records remain available in the repository.
+The full original supplementary video is the active page player, with native controls and audio. The source identity, title-card edit, duration and poster extraction are recorded in `MEDIA_PROVENANCE.json`. Repeated source/license labels and attribution links were removed from the rendered page; these provenance and grant records remain available in the repository.
+
+
+## Venue-neutral opening
+
+At the owner’s instruction, the opening “Submitted to the 10th Conference on Robot Learning, 2026” line is removed from the active page video. The rest of the footage and original AAC audio remain; video frames are re-encoded for this targeted edit. The original source remains unchanged. The current public video uses a new asset URL to avoid serving the prior cached title card.

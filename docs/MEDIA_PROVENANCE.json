@@ -634,14 +634,19 @@
     "source": "Author-supplied CoRL supplementary video, MatterDoor_Supplementary/MatterDoor_video.mp4",
     "source_sha256": "ef3fb392540cffab475b6aecbb3ac55aa8f447c835ab7261e51bb49fa18a287c",
     "source_bytes": 19705586,
-    "path": "docs/assets/matterdoor-corl-video.mp4",
-    "sha256": "ef3fb392540cffab475b6aecbb3ac55aa8f447c835ab7261e51bb49fa18a287c",
+    "path": "docs/assets/matterdoor-video.mp4",
     "duration_seconds": 342.279191,
     "video": "H.264, 1280x720",
-    "audio": "Original AAC audio retained",
-    "transformation": "Byte-identical copy; no editing, re-encoding, audio removal or newly generated footage",
+    "audio": "Original AAC stream copied unchanged; stream hash comparison recorded in verification",
+    "transformation": "Remove only the opening Submitted to the 10th Conference on Robot Learning, 2026 title-card line, using white drawbox x190 y548 width960 height64 during t<10s; re-encode H264 CRF22/medium/yuv420p, preserve original AAC by stream copy, faststart. Original source unchanged.",
     "poster": "Original frame at 3 seconds, extracted with existing ffmpeg",
-    "presentation": "Visible native controls, no autoplay/muting/loop; replaces generated illustrated summary on page",
-    "visible_credit_cleanup": "Remove repeated license/source/attribution blocks from page; author list, paper links, repository grants/notices and FIGURE_CREDITS.md remain."
+    "presentation": "Native visible controls, no autoplay/muting/loop; title card has no conference-submission claim",
+    "visible_credit_cleanup": "Remove repeated license/source/attribution blocks from page; author list, paper links, repository grants/notices and FIGURE_CREDITS.md remain.",
+    "previous_unedited_page_asset": "docs/assets/matterdoor-corl-video.mp4 (removed from current web root; original source and Git history preserved)",
+    "sha256": "5cd9a5e47d8ed3e7588c434c3153b3fefdb5a9feed4a3a4b9ab3a998e960b879",
+    "bytes": 19890050,
+    "audio_stream_sha256": "ae131fb1b3840816c3f24ee407124d43cbe115af2cc23292c4c1a73382d8a970",
+    "audio_stream_hash_matches_source": true,
+    "video_frame_count": 10366
   }
 }
