@@ -1,0 +1,139 @@
+
+\begingroup
+\definecolor{mdHeat}{RGB}{38,103,145}
+\definecolor{mdGrid}{RGB}{226,231,237}
+\definecolor{mdText}{RGB}{35,42,50}
+
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[
+    x=1cm,
+    y=1cm,
+    cell/.style={
+        draw=mdGrid,
+        line width=0.18pt,
+        rounded corners=0.25pt
+    },
+    rowlab/.style={
+        font=\scriptsize,
+        text=mdText,
+        anchor=east
+    },
+    collab/.style={
+        font=\scriptsize,
+        text=mdText,
+        rotate=45,
+        anchor=south west
+    },
+    title/.style={
+        font=\footnotesize\bfseries,
+        text=mdText,
+        anchor=south
+    },
+    tick/.style={
+        font=\scriptsize,
+        text=mdText,
+        anchor=west
+    }
+]
+
+\def\cw{0.42}
+\def\ch{0.30}
+\def\ytop{-0.48}
+\def\nrows{10}
+\def\ncols{5}
+\pgfmathsetmacro{\panelcenter}{2.5*\cw}
+\pgfmathsetmacro{\ybot}{\ytop-\nrows*\ch}
+\pgfmathsetmacro{\ymid}{0.5*(\ytop+\ybot)}
+
+\newcommand{\panelheader}[1]{%
+    \node[title] at (\panelcenter,\ytop+0.76) {#1};
+    \foreach \j/\name in {0/Bath,1/Bed,2/Kit,3/Living,4/Office} {
+        \pgfmathsetmacro{\x}{\j*\cw+0.04}
+        \node[collab] at (\x,\ytop+0.09) {\name};
+    }
+}
+
+\newcommand{\heatrow}[7]{%
+    \pgfmathsetmacro{\yc}{\ytop-(#1+0.5)*\ch}
+    \pgfmathsetmacro{\y}{\ytop-(#1+1)*\ch}
+
+    \node[rowlab] at (-0.12,\yc) {#2};
+
+    \foreach \j/\v in {0/#3,1/#4,2/#5,3/#6,4/#7} {
+        \pgfmathsetmacro{\x}{\j*\cw}
+        \filldraw[
+            cell,
+            fill=mdHeat!\v!white
+        ] (\x,\y) rectangle ++(\cw,\ch);
+    }
+}
+
+\begin{scope}[xshift=1.34cm]
+    \panelheader{{\tiny Matterport prior $\rho_{c,o}$}}
+
+    \heatrow{0}{bed}{0}{93}{0}{0}{0}
+    \heatrow{1}{cabinet}{84}{60}{88}{23}{27}
+    \heatrow{2}{chair}{17}{37}{45}{71}{59}
+    \heatrow{3}{microwave}{0}{0}{38}{0}{0}
+    \heatrow{4}{plant}{15}{25}{35}{42}{20}
+    \heatrow{5}{refrigerator}{0}{0}{52}{0}{0}
+    \heatrow{6}{shelf}{44}{30}{61}{33}{27}
+    \heatrow{7}{sink}{91}{0}{80}{0}{0}
+    \heatrow{8}{table}{13}{45}{59}{68}{59}
+    \heatrow{9}{TV}{0}{11}{7}{49}{24}
+\end{scope}
+
+\begin{scope}[xshift=3.95cm]
+    \panelheader{{\tiny Mean VLM score $s_{c,o}$}}
+
+    \heatrow{0}{}{0}{69}{0}{9}{12}
+    \heatrow{1}{}{69}{52}{88}{33}{31}
+    \heatrow{2}{}{30}{45}{45}{65}{60}
+    \heatrow{3}{}{0}{1}{52}{5}{1}
+    \heatrow{4}{}{22}{29}{35}{39}{28}
+    \heatrow{5}{}{0}{1}{52}{5}{1}
+    \heatrow{6}{}{41}{31}{61}{35}{30}
+    \heatrow{7}{}{68}{1}{80}{7}{2}
+    \heatrow{8}{}{27}{51}{59}{65}{60}
+    \heatrow{9}{}{12}{20}{7}{41}{29}
+\end{scope}
+
+\begin{scope}[xshift=6.56cm]
+    \panelheader{{\tiny Active policy rate, $\gamma=0.40$}}
+
+    \heatrow{0}{}{0}{88}{0}{5}{6}
+    \heatrow{1}{}{75}{80}{100}{27}{19}
+    \heatrow{2}{}{50}{48}{100}{97}{100}
+    \heatrow{3}{}{0}{0}{100}{5}{0}
+    \heatrow{4}{}{25}{36}{11}{65}{19}
+    \heatrow{5}{}{0}{0}{100}{5}{0}
+    \heatrow{6}{}{75}{8}{100}{16}{31}
+    \heatrow{7}{}{100}{0}{100}{5}{0}
+    \heatrow{8}{}{50}{100}{100}{100}{100}
+    \heatrow{9}{}{25}{28}{0}{70}{19}
+\end{scope}
+
+\begin{scope}[xshift=9.10cm]
+    \pgfmathsetmacro{\barw}{0.16}
+    \pgfmathsetmacro{\seg}{(\ytop-\ybot)/20}
+
+    \foreach \k in {0,...,19} {
+        \pgfmathsetmacro{\yy}{\ybot+\k*\seg}
+        \pgfmathtruncatemacro{\pct}{round(100*\k/19)}
+        \fill[fill=mdHeat!\pct!white, draw=none]
+            (0,\yy) rectangle ++(\barw,\seg);
+    }
+
+    \draw[mdGrid, line width=0.25pt]
+        (0,\ybot) rectangle ++(\barw,\ytop-\ybot);
+
+    \draw[mdGrid, line width=0.25pt] (\barw,\ybot) -- ++(0.06,0);
+    \node[tick] at (\barw+0.09,\ybot) {$0$};
+
+    \draw[mdGrid, line width=0.25pt] (\barw,\ytop) -- ++(0.06,0);
+    \node[tick] at (\barw+0.09,\ytop) {$1$};
+\end{scope}
+
+\end{tikzpicture}%
+}
+\endgroup

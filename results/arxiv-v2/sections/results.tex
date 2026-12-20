@@ -1,0 +1,38 @@
+\section{Results \& Discussion}
+\label{subsec:results}
+
+\input{sections/result_tables_current}
+
+\textbf{Generation Results.} \Cref{tab:gen_overall} shows that MatterDoor turns a single doorway crop into a
+useful sampled 3D belief; qualitative results are provided in \cref{app:qualitative_results}. It realizes the queried target in $90.3\%$ of samples,
+achieves $90.1\%$ mean OPR@1m for a single draw, and reaches $92.5\%$ best
+OPR@1m over the sample budget. This is not explained by search-volume size:
+uniform random reaches only $0.1\%$ mean OPR@1m and $3.9\%$ best OPR@1m, with
+higher placement energy ($3.42$\,m vs. $2.26$\,m). MatterDoor also improves the
+room--object semantic score over the uniform object prior ($0.144$ vs. $0.642$),
+while the GT oracle marks the non-deployable ceiling. Undefined baseline metrics
+are left blank rather than counted as zeros. The scene and object breakdowns in
+\cref{tab:gen_breakdown} use the same metrics: scene rows include
+$D_{\mathrm{sem}}$ because semantic KL is room-distribution based, while object
+rows omit it because object-level KL is not defined. \Cref{tab:main_task_averages}
+separates partially visible and out-of-crop targets; the out-of-crop split
+remains strong in $p_{\mathrm{det}}$ and OPR@1m, but has worse $\Chamfer$
+because less room geometry is constrained by the semantics of the input image.
+
+\textbf{Ablations.}
+The main results in~\cref{tab:gen_overall} compare against no-generation, uniform-random, centroid, frontier, and GT-oracle controls.
+These isolate whether
+success comes from target belief rather than box volume or fixed geometric
+heuristics: uniform random reaches only $3.9\%$ best OPR@1m after $100$ draws, whereas MatterDoor reaches $90.1\%$ mean OPR@1m from a single draw and has lower placement energy. Appendix ablations then vary sample budget $K$, OPR tolerance,
+scene, object, task type, and VLM gate threshold. The pattern is stable: additional
+samples mainly help hard out-of-crop targets; visible targets often succeed
+early; and the semantic gate trades coverage against skipped absent queries
+without changing the placement-metric interpretation. Full results are in
+\cref{app:generative_ablations,app:vlm_study}; ablation curves and
+heatmaps are in
+\cref{fig:app_opr_budget_thresholds,fig:app_opr_budget_baselines,fig:app_distance_budget_curve,fig:app_semantic_kl_by_room,fig:app_opr_budget_by_scene,fig:app_opr_budget_by_object,fig:app_opr_budget_by_task},
+the gate-threshold sweep is in \cref{fig:gamma_threshold_study}, and numerical
+details are in
+\cref{tab:app_full_ablation_details,tab:app_bbox_budget_current,tab:app_bbox_scene_current,tab:app_bbox_object_current,tab:app_bbox_task_current,tab:gamma_threshold_breakpoints}.
+
+\input{sections/planning_results}

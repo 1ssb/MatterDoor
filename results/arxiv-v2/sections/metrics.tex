@@ -1,0 +1,49 @@
+
+\textbf{Generative Metrics.}
+\label{subsec:metrics}
+For task $t$, let $\mathcal S_t=\{1,\ldots,N_t\}$ be the generated samples and
+$\mathcal D_t=\{i\in\mathcal S_t:|\hat Y_t^i|>0\}$ the detections.
+We compare smoothed empirical room--object distributions using
+$p^{\rm GT}_{r,\alpha}(o)=(n^{\rm GT}_{r,o}+\alpha)/(\sum_{o_i}n^{\rm GT}_{r,o_i}+\alpha|\mathcal O|)$
+and
+$p^{\rm VLM}_{r,\alpha}(o)=(s_{r,o}+\alpha)/(\sum_{o_i}s_{r,o_i}+\alpha|\mathcal O|)$,
+where $\alpha=1$~\cite{smooth} and $s_{r,o}$ is the crop-conditioned VLM score
+(\cref{app:vlm_study}). We report
+\begin{equation}
+\label{eq:semantic_label_kl_main}
+D_{\rm sem}=
+\frac{1}{|\mathcal R|}
+\sum_{r\in\mathcal R}
+\KL\!\left(p^{\rm GT}_{r,\alpha}\middle\|p^{\rm VLM}_{r,\alpha}\right),
+\end{equation}
+where lower values indicate closer agreement with Matterport3D room--object statistics; a uniform object prior is included as reference.
+We measure object realization by
+$p_{\rm det}(t)=|\mathcal D_t|/|\mathcal S_t|$ and report its benchmark average.
+For localization, let $A_t$ and $\hat A_t^i$ be the GT and generated boxes,
+$d_{ti}=\operatorname{dist}(\hat A_t^i,A_t)$, and assign $d_{ti}=\infty$ for misses.
+For the first $K$ samples $\mathcal S_t^K$ and threshold $\tau$,
+\begin{equation}
+\label{eq:bbox_opr_main}
+\operatorname{mOPR}_{K,\tau}
+=
+\frac{1}{|\mathcal T|K}
+\sum_{t\in\mathcal T}\sum_{i\in\mathcal S_t^K}\ind{d_{ti}\le\tau},
+\qquad
+\operatorname{bOPR}_{K,\tau}
+=
+\frac{1}{|\mathcal T|}
+\sum_{t\in\mathcal T}\ind{\min_{i\in\mathcal S_t^K}d_{ti}\le\tau}.
+\end{equation}
+mOPR estimates single-sample target recall, while bOPR asks whether any sampled hypothesis reaches the target region; they coincide for deterministic one-sample baselines.
+Geometry is evaluated by symmetric Chamfer distance $\Chamfer$~\cite{chamfer}
+between generated and GT point clouds inside the expanded frustum. Target localization uncertainty is summarized by the detected-sample energy score~\cite{gneiting2007strictly,szekely2013energy}:
+\begin{equation}
+\label{eq:placement_energy_main}
+\mathcal E(t)=
+\frac{1}{|\mathcal D_t|}
+\sum_{i\in\mathcal D_t}\|c_t^i-c_t^{\rm GT}\|_2
+-
+\frac{1}{2|\mathcal D_t|^2}
+\sum_{i,j\in\mathcal D_t}\|c_t^i-c_t^j\|_2 .
+\end{equation}
+The first term rewards accurate placement and the second accounts for diversity; for single hypotheses it reduces to center error. Lower Chamfer and energy are better, and the GT oracle scores $0$.

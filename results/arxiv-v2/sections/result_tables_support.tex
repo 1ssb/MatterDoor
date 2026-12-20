@@ -1,0 +1,506 @@
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\renewcommand{\arraystretch}{0.90}
+\caption{\textit{Generative 3D evaluation breakdown.}
+Scene- and object-level results use the same metrics as \cref{tab:gen_overall}.
+The last four columns report OPR@1m for the Uniform-random (U), Centroid (C),
+Frontier (F), and proposed priors. Dashes denote metrics that are not
+applicable.}
+\label{tab:gen_breakdown}
+\begin{tabularx}{\textwidth}{@{}l r *{8}{>{\centering\arraybackslash}X}@{}}
+\toprule
+& & & & & & \multicolumn{4}{c}{OPR@1m~$\uparrow$} \\
+\cmidrule(l){7-10}
+Breakdown & $n$ & $D_s~\downarrow$ & $p_d~\uparrow$ & $CD~\downarrow$ &
+$\mathcal{E}~\downarrow$ & U & C & F & \textbf{Ours} \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{By scene}} \\
+\midrule
+Bathroom & 11  & 0.332 & 0.664 & 2.10 & 1.96 & 0.005 & 0.000 & 0.000 & \textbf{0.909} \\
+Bedroom  & 58  & 0.091 & 0.928 & 1.49 & 1.75 & 0.059 & 0.000 & 0.017 & \textbf{0.948} \\
+Kitchen  & 81  & 0.071 & 0.849 & 1.88 & 2.31 & 0.031 & 0.012 & 0.000 & \textbf{0.889} \\
+Living   & 108 & 0.091 & 0.923 & 2.13 & 2.50 & 0.026 & 0.009 & 0.000 & \textbf{0.954} \\
+Office   & 60  & 0.136 & 0.949 & 1.93 & 2.27 & 0.062 & 0.000 & 0.000 & \textbf{0.900} \\
+\midrule
+\multicolumn{10}{@{}l}{\textit{By object}} \\
+\midrule
+bed     & 14 & --    & 0.976 & 1.13 & 1.70 & 0.125 & 0.000 & 0.071 & \textbf{0.857} \\
+cabinet & 36 & --    & 0.941 & 1.84 & 2.18 & 0.057 & 0.028 & 0.000 & \textbf{1.000} \\
+chair   & 89 & --    & 0.946 & 1.95 & 2.31 & 0.034 & 0.000 & 0.000 & \textbf{0.944} \\
+micro.  & 4  & --    & 0.998 & 1.46 & 1.73 & 0.000 & 0.000 & 0.000 & \textbf{0.750} \\
+plant   & 30 & --    & 1.000 & 2.02 & 2.83 & 0.020 & 0.000 & 0.000 & \textbf{0.900} \\
+fridge  & 4  & --    & 0.835 & 1.71 & 1.45 & 0.075 & 0.000 & 0.000 & \textbf{0.750} \\
+shelf   & 23 & --    & 0.836 & 2.06 & 2.39 & 0.076 & 0.043 & 0.000 & \textbf{0.957} \\
+sink    & 23 & --    & 0.577 & 1.86 & 2.51 & 0.007 & 0.000 & 0.000 & \textbf{0.739} \\
+table   & 78 & --    & 0.922 & 2.02 & 2.18 & 0.036 & 0.000 & 0.000 & \textbf{0.962} \\
+TV      & 17 & --    & 0.765 & 1.74 & 1.65 & 0.006 & 0.000 & 0.000 & \textbf{0.882} \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Additional MatterDoor-1k gate and support counts.  Gate accounting uses
+the 1000 crop-side/object queries; strict 3D metrics use the 184 verified target
+instances with Matterport geometry.}
+\label{tab:app_current_metric_summary}
+\begin{tabularx}{\textwidth}{@{}L{0.21\textwidth}Yrrr@{}}
+\toprule
+Quantity & Definition & Count & Denom. & Rate \\
+\midrule
+Queries & Doorway side paired with one object name & 1000 & -- & -- \\
+Object-present queries & Doorway/object pairs where the object is in the target room & 144 & -- & -- \\
+3D instances & Verified object instances with 3D geometry & 184 & -- & -- \\
+VLM-pass generated & $p_{\mathrm{VLM}}\ge 0.40$ & 398 & 1000 & 0.398 \\
+GT-present fallback & Real targets retained after VLM miss & 37 & 144 & 0.257 \\
+Active generation/fallback & VLM-pass plus GT-present fallback & 435 & 1000 & 0.435 \\
+GT-absent skipped & Absent queries not generated & 565 & 856 & 0.660 \\
+Unlikely generated & Room-prior-zero generated absent queries & 8 & 573 & 0.014 \\
+First joint hit by $K{=}4$ & Object appears and region has free space & 181 & 184 & 0.984 \\
+BBox-local hit by $K{=}16$ & Generated object box within 0.5 m & 141 & 184 & 0.766 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!tp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{MatterDoor-1k VLM/GT groups by target room.  Generated absent means
+GT-absent queries that pass the VLM gate; skipped absent means GT-absent queries
+below the gate; GT fallback means GT-present queries below the gate. Active
+counts all GT-present queries plus generated GT-absent queries.}
+\label{tab:app_room_generation_accounting}
+\begin{tabularx}{\textwidth}{@{}l *{8}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Room & Queries & GT queries & 3D instances & Gen. absent & Skip absent & Active & GT fallb. & Unlikely gen. \\
+\midrule
+Bathroom & 40 & 5 & 6 & 11 & 24 & 16 & 3 & 1 \\
+Bedroom & 250 & 31 & 34 & 66 & 153 & 97 & 16 & 0 \\
+Kitchen & 180 & 41 & 56 & 87 & 52 & 128 & 2 & 0 \\
+Living room & 370 & 43 & 57 & 104 & 223 & 147 & 9 & 6 \\
+Office & 160 & 24 & 31 & 23 & 113 & 47 & 7 & 1 \\
+\midrule
+\textbf{Total} & 1000 & 144 & 184 & 291 & 565 & 435 & 37 & 8 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{MatterDoor-1k VLM/GT groups by queried object.  Each object has 100
+queries before gate and fallback are applied. Active counts all GT-present
+queries plus generated GT-absent queries.}
+\label{tab:app_object_generation_accounting}
+\begin{tabularx}{\textwidth}{@{}l *{8}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Object & Queries & GT queries & 3D instances & Gen. absent & Skip absent & Active & GT fallb. & Unlikely gen. \\
+\midrule
+bed & 100 & 7 & 8 & 18 & 75 & 25 & 3 & 1 \\
+cabinet & 100 & 18 & 26 & 36 & 46 & 54 & 3 & 0 \\
+chair & 100 & 28 & 41 & 56 & 16 & 84 & 7 & 0 \\
+microwave & 100 & 3 & 5 & 17 & 80 & 20 & 0 & 2 \\
+plant & 100 & 14 & 16 & 25 & 61 & 39 & 9 & 0 \\
+refrigerator & 100 & 3 & 3 & 17 & 80 & 20 & 0 & 2 \\
+shelf & 100 & 13 & 14 & 21 & 66 & 34 & 7 & 0 \\
+sink & 100 & 12 & 13 & 12 & 76 & 24 & 1 & 2 \\
+table & 100 & 33 & 45 & 65 & 2 & 98 & 1 & 0 \\
+TV & 100 & 13 & 13 & 24 & 63 & 37 & 6 & 1 \\
+\midrule
+\textbf{Total} & 1000 & 144 & 184 & 291 & 565 & 435 & 37 & 8 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{VLM gate behavior by target room.  GT recall counts real objects found by the gate; plausibility precision also credits absent objects that are reasonable for the room.}
+\label{tab:app_room_gate_accuracy_current}
+\begin{tabularx}{\textwidth}{@{}l *{10}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Room & Queries & GT & Pass & TP & FN & Gen. absent & Unlikely & Mean score & GT recall & Plaus. prec. \\
+\midrule
+Bathroom & 40 & 5 & 13 & 2 & 3 & 11 & 1 & 0.269 & 0.400 & 0.923 \\
+Bedroom & 250 & 31 & 81 & 15 & 16 & 66 & 0 & 0.302 & 0.484 & 1.000 \\
+Kitchen & 180 & 41 & 126 & 39 & 2 & 87 & 0 & 0.480 & 0.951 & 1.000 \\
+Living room & 370 & 43 & 138 & 34 & 9 & 104 & 6 & 0.301 & 0.791 & 0.957 \\
+Office & 160 & 24 & 40 & 17 & 7 & 23 & 1 & 0.253 & 0.708 & 0.975 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[thp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{VLM gate behavior by queried object.  The fallback column in the count tables keeps the missed real objects shown here.}
+\label{tab:app_object_gate_accuracy_current}
+\begin{tabularx}{\textwidth}{@{}l *{10}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Object & Queries & GT & Pass & TP & FN & Gen. absent & Unlikely & Mean score & GT recall & Plaus. prec. \\
+\midrule
+bed & 100 & 7 & 22 & 4 & 3 & 18 & 1 & 0.224 & 0.571 & 0.955 \\
+cabinet & 100 & 18 & 51 & 15 & 3 & 36 & 0 & 0.487 & 0.833 & 1.000 \\
+chair & 100 & 28 & 77 & 21 & 7 & 56 & 0 & 0.542 & 0.750 & 1.000 \\
+microwave & 100 & 3 & 20 & 3 & 0 & 17 & 2 & 0.115 & 1.000 & 0.900 \\
+plant & 100 & 14 & 30 & 5 & 9 & 25 & 0 & 0.334 & 0.357 & 1.000 \\
+refrigerator & 100 & 3 & 20 & 3 & 0 & 17 & 2 & 0.115 & 1.000 & 0.900 \\
+shelf & 100 & 13 & 27 & 6 & 7 & 21 & 0 & 0.381 & 0.462 & 1.000 \\
+sink & 100 & 12 & 23 & 11 & 1 & 12 & 2 & 0.203 & 0.917 & 0.913 \\
+table & 100 & 33 & 97 & 32 & 1 & 65 & 0 & 0.579 & 0.970 & 1.000 \\
+TV & 100 & 13 & 31 & 7 & 6 & 24 & 1 & 0.265 & 0.538 & 0.968 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering
+\tiny
+\setlength{\tabcolsep}{2pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Generation counts for all 50 object-room pairs in the 1000-query table.
+These counts correspond to the active gate/fallback heatmap in
+\cref{fig:object_scene_heatmaps}: generated absent queries are VLM-pass
+GT-absent probes, and GT fallback keeps missed real objects in the evaluation
+denominator.}
+\label{tab:app_object_scene_generation_current}
+\begin{tabularx}{\textwidth}{@{}l l *{7}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Object & Room & Queries & GT queries & 3D inst. & Gen. absent & Skipped absent & GT fallback & Unlikely gen. \\
+\midrule
+bed & Bathroom & 4 & 0 & 0 & 0 & 4 & 0 & 0 \\
+bed & Bedroom & 25 & 7 & 8 & 15 & 3 & 3 & 0 \\
+bed & Kitchen & 18 & 0 & 0 & 0 & 18 & 0 & 0 \\
+bed & Living room & 37 & 0 & 0 & 2 & 35 & 0 & 0 \\
+bed & Office & 16 & 0 & 0 & 1 & 15 & 0 & 1 \\
+cabinet & Bathroom & 4 & 0 & 0 & 3 & 1 & 0 & 0 \\
+cabinet & Bedroom & 25 & 1 & 1 & 19 & 5 & 0 & 0 \\
+cabinet & Kitchen & 18 & 12 & 20 & 6 & 0 & 0 & 0 \\
+cabinet & Living room & 37 & 4 & 4 & 6 & 27 & 2 & 0 \\
+cabinet & Office & 16 & 1 & 1 & 2 & 13 & 1 & 0 \\
+chair & Bathroom & 4 & 1 & 1 & 1 & 2 & 1 & 0 \\
+chair & Bedroom & 25 & 6 & 7 & 6 & 13 & 4 & 0 \\
+chair & Kitchen & 18 & 5 & 8 & 13 & 0 & 0 & 0 \\
+chair & Living room & 37 & 6 & 10 & 30 & 1 & 1 & 0 \\
+chair & Office & 16 & 10 & 15 & 6 & 0 & 1 & 0 \\
+microwave & Bathroom & 4 & 0 & 0 & 0 & 4 & 0 & 0 \\
+microwave & Bedroom & 25 & 0 & 0 & 0 & 25 & 0 & 0 \\
+microwave & Kitchen & 18 & 3 & 5 & 15 & 0 & 0 & 0 \\
+microwave & Living room & 37 & 0 & 0 & 2 & 35 & 0 & 2 \\
+microwave & Office & 16 & 0 & 0 & 0 & 16 & 0 & 0 \\
+plant & Bathroom & 4 & 0 & 0 & 1 & 3 & 0 & 0 \\
+plant & Bedroom & 25 & 5 & 5 & 4 & 16 & 5 & 0 \\
+plant & Kitchen & 18 & 2 & 4 & 0 & 16 & 2 & 0 \\
+plant & Living room & 37 & 6 & 6 & 18 & 13 & 1 & 0 \\
+plant & Office & 16 & 1 & 1 & 2 & 13 & 1 & 0 \\
+refrigerator & Bathroom & 4 & 0 & 0 & 0 & 4 & 0 & 0 \\
+refrigerator & Bedroom & 25 & 0 & 0 & 0 & 25 & 0 & 0 \\
+refrigerator & Kitchen & 18 & 3 & 3 & 15 & 0 & 0 & 0 \\
+refrigerator & Living room & 37 & 0 & 0 & 2 & 35 & 0 & 2 \\
+refrigerator & Office & 16 & 0 & 0 & 0 & 16 & 0 & 0 \\
+shelf & Bathroom & 4 & 0 & 0 & 3 & 1 & 0 & 0 \\
+shelf & Bedroom & 25 & 1 & 1 & 1 & 23 & 1 & 0 \\
+shelf & Kitchen & 18 & 5 & 5 & 13 & 0 & 0 & 0 \\
+shelf & Living room & 37 & 3 & 3 & 3 & 31 & 2 & 0 \\
+shelf & Office & 16 & 4 & 5 & 1 & 11 & 4 & 0 \\
+sink & Bathroom & 4 & 3 & 4 & 1 & 0 & 1 & 0 \\
+sink & Bedroom & 25 & 0 & 0 & 0 & 25 & 0 & 0 \\
+sink & Kitchen & 18 & 9 & 9 & 9 & 0 & 0 & 0 \\
+sink & Living room & 37 & 0 & 0 & 2 & 35 & 0 & 2 \\
+sink & Office & 16 & 0 & 0 & 0 & 16 & 0 & 0 \\
+table & Bathroom & 4 & 1 & 1 & 1 & 2 & 1 & 0 \\
+table & Bedroom & 25 & 5 & 6 & 20 & 0 & 0 & 0 \\
+table & Kitchen & 18 & 2 & 2 & 16 & 0 & 0 & 0 \\
+table & Living room & 37 & 17 & 27 & 20 & 0 & 0 & 0 \\
+table & Office & 16 & 8 & 9 & 8 & 0 & 0 & 0 \\
+TV & Bathroom & 4 & 0 & 0 & 1 & 3 & 0 & 1 \\
+TV & Bedroom & 25 & 6 & 6 & 1 & 18 & 3 & 0 \\
+TV & Kitchen & 18 & 0 & 0 & 0 & 18 & 0 & 0 \\
+TV & Living room & 37 & 7 & 7 & 19 & 11 & 3 & 0 \\
+TV & Office & 16 & 0 & 0 & 3 & 13 & 0 & 0 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[!th]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\renewcommand{\arraystretch}{1.03}
+\caption{Averages by task type.  $\mathcal{E}$ is MatterDoor placement energy
+in meters.  Best OPR@1m baselines use the same task split as MatterDoor, and
+Uniform denotes the $K=100$ random search-volume control.}
+\label{tab:main_task_averages}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Task type & $n$ & $p_{\mathrm{det}}\uparrow$ & $\Chamfer\downarrow$ & $\mathcal{E}\downarrow$ & Uniform & Centroid & Frontier & \textbf{best OPR@1m} & GT \\
+\midrule
+Partially in crop & 135 & 0.895 & 1.70 & 1.91 & 0.049 & 0.015 & 0.007 & \textbf{0.941} & 1.000 \\
+Not in crop & 183 & 0.905 & 2.07 & 2.51 & 0.033 & 0.000 & 0.000 & \textbf{0.913} & 1.000 \\
+
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[thp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Sample-count coverage for planner-facing joint hits on the 184
+GT-present target instances.  A hit requires the generated target to be detected
+and the sample to pass the search-volume occupancy check.}
+\label{tab:app_first_hit_global_current}
+\begin{tabular}{@{}lrrrrrrrrrrr@{}}
+\toprule
+Set & $n$ & $C_1$ & $C_2$ & $C_4$ & $C_8$ & $C_{16}$ & $C_{32}$ & $C_{100}$ & Median first & P90 first & Mean hits \\
+\midrule
+All GT-present instances & 184 & 0.897 & 0.940 & 0.984 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 1.7 & 90.3 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[!th]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Planner-facing first-hit coverage by target room on the 184 GT-present
+target instances.}
+\label{tab:app_first_hit_scene_current}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Room & $n$ & $C_1$ & $C_4$ & $C_8$ & $C_{16}$ & $C_{100}$ & Median first & P90 first & Mean hits \\
+\midrule
+Bathroom & 6 & 0.833 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 2.0 & 71.3 \\
+Bedroom & 34 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 1.0 & 94.8 \\
+Kitchen & 56 & 0.821 & 0.964 & 1.000 & 1.000 & 1.000 & 1.0 & 2.5 & 87.8 \\
+Living room & 57 & 0.877 & 0.982 & 1.000 & 1.000 & 1.000 & 1.0 & 2.0 & 89.8 \\
+Office & 31 & 0.968 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 1.0 & 94.6 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Planner-facing first-hit coverage by queried object on the 184
+GT-present target instances.}
+\label{tab:app_first_hit_object_current}
+\begin{tabular}{@{}lrrrrrrrrr@{}}
+\toprule
+Object & $n$ & $C_1$ & $C_4$ & $C_8$ & $C_{16}$ & $C_{100}$ & Median first & P90 first & Mean hits \\
+\midrule
+bed & 8 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 1.0 & 99.9 \\
+cabinet & 26 & 0.923 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 1.0 & 98.2 \\
+chair & 41 & 0.927 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 1.0 & 94.0 \\
+microwave & 5 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 1.0 & 99.8 \\
+plant & 16 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 1.0 & 100.0 \\
+refrigerator & 3 & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 1.0 & 78.0 \\
+shelf & 14 & 0.714 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 2.7 & 82.1 \\
+sink & 13 & 0.538 & 0.846 & 1.000 & 1.000 & 1.000 & 1.0 & 4.6 & 60.3 \\
+table & 45 & 0.933 & 0.978 & 1.000 & 1.000 & 1.000 & 1.0 & 1.0 & 91.0 \\
+TV & 13 & 0.923 & 1.000 & 1.000 & 1.000 & 1.000 & 1.0 & 1.0 & 80.9 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Full ablation details for the generative metrics.  Mean OPR@1m is the
+expected single-draw target-placement hit rate; best OPR@1m is the best-of-budget
+counterpart.  The uniform random control reports the $K=1$ random sweep for mean
+OPR and 100 independent search-volume draws for best OPR; centroid and frontier
+are deterministic one-hypothesis controls.  $E_{\mathrm{place}}$ is the
+placement energy score in meters, which rewards target agreement while
+penalizing implausible spread; lower is better.  The object-everywhere and
+everything-everywhere controls are sanity checks: they give recall without usable
+localization.}
+\label{tab:app_full_ablation_details}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Method & $D_{\mathrm{sem}}\downarrow$ & $p_{\mathrm{det}}\uparrow$ & mean OPR@1m $\uparrow$ & best OPR@1m $\uparrow$ & $\Chamfer\downarrow$ & $E_{\mathrm{place}}\downarrow$ \\
+\midrule
+Uniform object prior & 0.642 & -- & -- & -- & -- & -- \\
+No generation & -- & 0.000 & 0.000 & 0.000 & -- & -- \\
+Uniform random ($K=100$) & -- & -- & 0.001 & 0.039 & -- & 3.42 \\
+Centroid (1 hyp.) & -- & -- & 0.006 & 0.006 & -- & 5.04 \\
+Frontier (1 hyp.) & -- & -- & 0.003 & 0.003 & -- & 10.07 \\
+Object-everywhere & -- & 1.000 & -- & 1.000 & -- & -- \\
+Everything-everywhere & -- & 1.000 & -- & 1.000 & -- & -- \\
+\textbf{MatterDoor sampled} & \textbf{0.144} & \textbf{0.903} & \textbf{0.901} & \textbf{0.925} & 1.81 & 2.26 \\
+GT oracle & 0.000 & 1.000 & 1.000 & 1.000 & 0.00 & 0.00 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Full sampling-budget ablation for OPR.  MatterDoor settings vary the
+number of generated samples $K$; the uniform random control reports its $K=100$
+seeded draw result, while centroid and frontier are deterministic one-hypothesis
+controls shown only as fixed references.}
+\label{tab:app_bbox_budget_current}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Method / $K$ & $n$ & OPR@0.25m $\uparrow$ & OPR@0.5m $\uparrow$ & OPR@1m $\uparrow$ \\
+\midrule
+$K=1$ & 184 & 0.421 & 0.487 & 0.544 \\
+$K=2$ & 184 & 0.535 & 0.579 & 0.667 \\
+$K=4$ & 184 & 0.597 & 0.651 & 0.733 \\
+$K=8$ & 184 & 0.657 & 0.698 & 0.796 \\
+$K=16$ & 184 & 0.720 & 0.755 & 0.836 \\
+$K=32$ & 184 & 0.783 & 0.814 & 0.871 \\
+$K=64$ & 184 & 0.814 & 0.849 & 0.903 \\
+$K=100$ & 184 & 0.849 & 0.874 & 0.925 \\
+\midrule
+No generation & 184 & 0.000 & 0.000 & 0.000 \\
+Uniform random ($K=100$) & 184 & -- & -- & 0.039 \\
+Centroid (1 hyp.) & 184 & 0.000 & 0.003 & 0.006 \\
+Frontier (1 hyp.) & 184 & 0.000 & 0.000 & 0.003 \\
+GT oracle & 184 & 1.000 & 1.000 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{3D scores by object on the 184 verified target instances.  The split
+columns show how many targets are partially visible in the crop versus outside
+the crop.  $\Chamfer$ compares generated geometry with Matterport3D geometry in
+the scored region.}
+\label{tab:app_object_gt_metrics}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Object & $n$ & Partial & Not in crop & $p_{\mathrm{det}}\uparrow$ & $\Chamfer\downarrow$ & $\Chamfer_{\min}\downarrow$ \\
+\midrule
+bed & 8 & 8 & 0 & 0.999 & 1.00 & 0.69 \\
+cabinet & 26 & 13 & 13 & 0.982 & 1.91 & 1.26 \\
+chair & 41 & 18 & 23 & 0.940 & 1.80 & 0.86 \\
+microwave & 5 & 1 & 4 & 0.998 & 1.40 & 0.81 \\
+plant & 16 & 7 & 9 & 1.000 & 1.75 & 0.89 \\
+refrigerator & 3 & 1 & 2 & 0.780 & 1.71 & 0.45 \\
+shelf & 14 & 7 & 7 & 0.822 & 2.14 & 1.01 \\
+sink & 13 & 8 & 5 & 0.603 & 1.77 & 0.87 \\
+table & 45 & 25 & 20 & 0.910 & 1.99 & 0.85 \\
+TV & 13 & 3 & 10 & 0.809 & 1.54 & 0.50 \\
+\midrule
+\textbf{Total} & 184 & 91 & 93 & 0.903 & 1.81 & 0.89 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Object-box hit rate by target room.  A hit requires a generated object box near the ground-truth object box.}
+\label{tab:app_bbox_scene_current}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Room & $n$ & Median gap & P90 gap & $\leq0.25$m & $\leq0.50$m & $\leq1.00$m & Median first $\leq0.5$m \\
+\midrule
+Bathroom & 6 & 0.000 & 0.031 & 1.000 & 1.000 & 1.000 & 7.5 \\
+Bedroom & 34 & 0.000 & 0.072 & 0.912 & 0.941 & 1.000 & 1.0 \\
+Kitchen & 56 & 0.000 & 0.730 & 0.786 & 0.857 & 0.929 & 2.0 \\
+Living room & 57 & 0.000 & 0.790 & 0.860 & 0.877 & 0.947 & 2.0 \\
+Office & 31 & 0.000 & 0.000 & 0.903 & 0.903 & 0.935 & 1.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Object-box hit rate by queried object on the 184 verified target
+instances.}
+\label{tab:app_bbox_object_current}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Object & $n$ & Median gap & P90 gap & $\leq0.25$m & $\leq0.50$m & $\leq1.00$m & Median first $\leq0.5$m \\
+\midrule
+bed & 8 & 0.000 & 0.247 & 0.875 & 0.875 & 1.000 & 1.0 \\
+cabinet & 26 & 0.000 & 0.337 & 0.846 & 0.923 & 1.000 & 2.0 \\
+chair & 41 & 0.000 & 0.084 & 0.927 & 0.927 & 0.976 & 1.0 \\
+microwave & 5 & 0.829 & 4.751 & 0.400 & 0.400 & 0.600 & 1.0 \\
+plant & 16 & 0.000 & 0.312 & 0.812 & 0.938 & 0.938 & 2.0 \\
+refrigerator & 3 & 0.000 & 0.038 & 1.000 & 1.000 & 1.000 & 1.0 \\
+shelf & 14 & 0.000 & 0.679 & 0.857 & 0.857 & 0.929 & 1.0 \\
+sink & 13 & 0.000 & 1.750 & 0.769 & 0.769 & 0.846 & 4.0 \\
+table & 45 & 0.000 & 0.062 & 0.911 & 0.933 & 0.978 & 1.5 \\
+TV & 13 & 0.000 & 0.660 & 0.769 & 0.846 & 0.923 & 5.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Object-box hit rate by task type on the 184-instance OPR audit.}
+\label{tab:app_bbox_task_current}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Task type & $n$ & Median gap & P90 gap & OPR@0.25m & OPR@0.5m & OPR@1m & Med. first OPR@0.5m \\
+\midrule
+Partially in crop & 135 & 0.000 & 0.717 & 0.881 & 0.889 & 0.941 & 1.0 \\
+Not in crop & 183 & 0.000 & 0.965 & 0.825 & 0.863 & 0.913 & 2.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{3D scores by room on the 184 verified target instances.
+$p_{\mathrm{det}}$ asks whether the queried object appears.  $\Chamfer$
+compares generated geometry with Matterport3D geometry in the scored region.}
+\label{tab:app_scene_gt_metrics}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Scene & $n$ & Partial & Not in crop & $p_{\mathrm{det}}\uparrow$ & $\Chamfer\downarrow$ & $\Chamfer_{\min}\downarrow$ \\
+\midrule
+Bathroom & 6 & 2 & 4 & 0.713 & 2.11 & 0.56 \\
+Bedroom & 34 & 20 & 14 & 0.948 & 1.35 & 0.66 \\
+Kitchen & 56 & 22 & 34 & 0.878 & 1.82 & 1.03 \\
+Living room & 57 & 31 & 26 & 0.898 & 1.96 & 0.89 \\
+Office & 31 & 16 & 15 & 0.947 & 1.99 & 0.95 \\
+\midrule
+\textbf{Total} & 184 & 91 & 93 & 0.903 & 1.81 & 0.89 \\
+\bottomrule
+\end{tabular}
+\end{table*}

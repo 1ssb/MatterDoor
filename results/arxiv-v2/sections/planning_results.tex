@@ -1,0 +1,6 @@
+\textbf{Planning Results.}
+\label{subsec:planning}
+Our sampled-belief planner consistently outperforms the deterministic single-world controls under ground-truth replay. Compared with \emph{Uniform}, it improves target-reaching success from 0.069 to 0.231, reduces collision rate from 0.815 to 0.428, and increases the weighted collision-free and prefix fractions from 0.316/0.291 to 0.884/0.849. It also reduces terminal target distance (2.693 versus 5.050) and produces trajectories closer to those of the GT oracle.
+In contrast, \emph{1-sample} performs worse than \emph{Uniform}, showing that a single inaccurate completion can mislead planning. 
+The GT oracle can still collide because target reachability does not guarantee collision-free reachability through the revealed room geometry.
+Overall, planning over multiple plausible completions yields safer, more goal-directed trajectories than deterministic planning from either an uninformative prior or a single completion.

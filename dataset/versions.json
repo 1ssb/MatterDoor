@@ -1,0 +1,54 @@
+{
+  "final318": {
+    "tasks": 318,
+    "crops": 126,
+    "run_job": "105236",
+    "run_pipeline_commit": "256573710ecae91b23694c15587118b7b510faea"
+  },
+  "workshop173": {
+    "tasks": 173,
+    "archived_packages_bytes": 7184056320,
+    "archived_gt_observed_bytes": 55152110,
+    "archive_checksums_verified": false
+  },
+  "v2": {
+    "schema_version": 2,
+    "slurm_job_id": "132549",
+    "observation_count": 368,
+    "query_count": 975,
+    "primary_cross_domain_query_count": 298,
+    "sample_budget": 16,
+    "dataset_observation_counts": {
+      "Matterport3D": 132,
+      "Structured3D": 236
+    },
+    "dataset_query_counts": {
+      "Matterport3D": 340,
+      "Structured3D": 635
+    },
+    "dataset_scene_counts": {
+      "Matterport3D": 53,
+      "Structured3D": 148
+    },
+    "class_counts": {
+      "bed": 67,
+      "cabinetry": 271,
+      "kitchen_appliance": 61,
+      "plant": 31,
+      "screen": 127,
+      "seating": 131,
+      "shelving": 35,
+      "sink": 21,
+      "table": 231
+    },
+    "visibility_counts": {
+      "partially_visible": 396,
+      "unobserved": 579
+    },
+    "storage_contract": "independent_regular_files_no_source_links",
+    "physical_build": "matterdoor_v2_132549",
+    "checksum_manifest_sha256": "0a0b92fb13fc32b2073126174c2ded1374df153d0fd990b1d9c84e0641079c09",
+    "verification": "saved audit job 133317; manifest digest rechecked 2026-12-20; payload not rehashed",
+    "payload_total_bytes": null
+  }
+}

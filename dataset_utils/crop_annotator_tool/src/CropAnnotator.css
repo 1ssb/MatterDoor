@@ -1,0 +1,348 @@
+/* Crop Annotator — dark theme, full-height layout */
+
+.annotator-root {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  overflow: hidden;
+}
+
+/* ── Top Bar ────────────────────────────── */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 16px;
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+  flex-shrink: 0;
+}
+
+.topbar h1 {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.topbar .info {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* ── Toolbar ────────────────────────────── */
+.toolbar {
+  display: flex;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+  flex-shrink: 0;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.toolbar button {
+  background: #334155;
+  color: #e2e8f0;
+  border: 1px solid #475569;
+  padding: 5px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  transition: background 0.15s;
+}
+
+.toolbar button:hover {
+  background: #475569;
+}
+
+.toolbar button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.toolbar button.accept {
+  background: #16a34a;
+  border-color: #16a34a;
+}
+
+.toolbar button.accept:hover {
+  background: #15803d;
+}
+
+.toolbar button.reject {
+  background: #dc2626;
+  border-color: #dc2626;
+}
+
+.toolbar button.reject:hover {
+  background: #b91c1c;
+}
+
+.toolbar button.reset {
+  background: #d97706;
+  border-color: #d97706;
+}
+
+.toolbar button.reset:hover {
+  background: #b45309;
+}
+
+.toolbar button.export {
+  background: #2563eb;
+  border-color: #2563eb;
+  font-weight: 600;
+}
+
+.toolbar button.export:hover {
+  background: #1d4ed8;
+}
+
+.toolbar .sep {
+  width: 1px;
+  height: 24px;
+  background: #475569;
+}
+
+.toolbar .counter {
+  font-size: 12px;
+  color: #94a3b8;
+  white-space: nowrap;
+}
+
+/* ── Progress Bar ───────────────────────── */
+.progress-bar {
+  height: 3px;
+  background: #1e293b;
+  flex-shrink: 0;
+}
+
+.progress-bar .fill {
+  height: 100%;
+  background: #22c55e;
+  transition: width 0.2s;
+}
+
+/* ── Main Layout ────────────────────────── */
+.main-area {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* ── Sidebar ────────────────────────────── */
+.sidebar-container {
+  width: 240px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  background: #1e293b;
+  border-right: 1px solid #334155;
+}
+
+.sidebar-filters {
+  display: flex;
+  gap: 2px;
+  padding: 4px 4px;
+  flex-shrink: 0;
+  border-bottom: 1px solid #334155;
+}
+
+.sidebar-filters .filter-btn {
+  flex: 1;
+  background: transparent;
+  color: #64748b;
+  border: 1px solid transparent;
+  padding: 3px 2px;
+  font-size: 10px;
+  border-radius: 3px;
+  cursor: pointer;
+  transition: all 0.15s;
+  white-space: nowrap;
+}
+
+.sidebar-filters .filter-btn:hover {
+  background: #334155;
+  color: #e2e8f0;
+}
+
+.sidebar-filters .filter-btn.active {
+  background: #334155;
+  color: #e2e8f0;
+  border-color: #475569;
+}
+
+.sidebar {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.sidebar .thumb {
+  padding: 5px 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #1a2332;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  transition: background 0.1s;
+}
+
+.sidebar .thumb:hover {
+  background: #334155;
+}
+
+.sidebar .thumb.active {
+  background: #1e3a5f;
+  border-left: 3px solid #3b82f6;
+}
+
+.sidebar .thumb.accepted {
+  color: #4ade80;
+}
+
+.sidebar .thumb.rejected {
+  color: #f87171;
+}
+
+.sidebar .thumb.pending {
+  color: #94a3b8;
+}
+
+.sidebar .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.sidebar .dot.none {
+  background: #475569;
+}
+
+.sidebar .dot.accepted {
+  background: #22c55e;
+}
+
+.sidebar .dot.rejected {
+  background: #ef4444;
+}
+
+.sidebar .thumb-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ── Canvas Area ────────────────────────── */
+.canvas-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.canvas-area canvas {
+  max-width: 100%;
+  max-height: 100%;
+  cursor: crosshair;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.canvas-area .placeholder {
+  color: #64748b;
+  font-size: 18px;
+  text-align: center;
+}
+
+.canvas-area .placeholder button {
+  margin-top: 16px;
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.canvas-area .placeholder button:hover {
+  background: #2563eb;
+}
+
+/* ── Crop Info Overlay ──────────────────── */
+.crop-info {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: #1e293bdd;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: 'JetBrains Mono', monospace, monospace;
+  color: #94a3b8;
+}
+
+.crop-info .xyxy {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+/* ── Help Bar ───────────────────────────── */
+.help-bar {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: #1e293bdd;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 11px;
+  color: #64748b;
+  max-width: 500px;
+}
+
+.help-bar kbd {
+  background: #334155;
+  padding: 1px 5px;
+  border-radius: 3px;
+  font-size: 10px;
+  color: #e2e8f0;
+}
+
+/* ── Status Badge ───────────────────────── */
+.status-badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-badge.accepted {
+  background: #16a34a;
+  color: #fff;
+}
+
+.status-badge.rejected {
+  background: #dc2626;
+  color: #fff;
+}
+
+.status-badge.pending {
+  background: #475569;
+  color: #cbd5e1;
+}

@@ -1,0 +1,15 @@
+benchmark:
+  tasks_jsonl: "pipeline/benchmark/data/tasks/robotics_tasks.jsonl"
+  crops_dir: "pipeline/benchmark/data/crops"
+  task_packages_dir: "pipeline/benchmark/data/task_packages"
+  vlm_prompts_json: "pipeline/benchmark/data/vlm_prompts.json"
+  vlm_gating_json: "pipeline/benchmark/data/vlm_gating_decisions.json"
+  exclusions_json: "pipeline/config/benchmark_exclusions.json"
+
+output:
+  root: "outputs/pipeline_benchmark"
+  segmentation_dirname: "seg"
+  depth_dirname: "depth"
+  manifest_name: "manifest.json"
+  summary_name: "run_summary.json"
+

@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crop-selector"
+version = "0.1.0"
+description = "Frontier-conditioned crop candidate selection pipeline for generative outpainting benchmarks"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.13",
+    "opencv-python>=4.9",
+    "Pillow>=10.3.0",
+    "scikit-learn>=1.4",
+    "PyYAML>=6.0.1",
+    "jsonschema>=4.21",
+    "openai>=1.57.0",
+    "torch>=2.8.0",
+    "torchvision>=0.23.0",
+    "open-clip-torch>=2.26",
+    "tqdm>=4.66",
+    "pydantic>=2.7",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

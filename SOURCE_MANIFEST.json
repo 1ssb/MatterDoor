@@ -1,0 +1,3122 @@
+{
+  "schema_version": 2,
+  "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+  "candidate": "full supported inference and published results; no data/annotation payload",
+  "files": [
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Exclude Finder, OS, editor, backup/reject and cache artifacts from release staging."
+      ],
+      "path": ".gitignore",
+      "bytes": 346,
+      "sha256": "02f502fedf15f5236a9c599b8c53da7e178d0381791986e0aac848d2294346b9",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [],
+      "path": ".nojekyll",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Citation wrapper: retain only main MatterDoor article/preprint, omit archive fields and distinguish the separately linked workshop paper; grants/exclusions unchanged."
+      ],
+      "path": "ATTRIBUTION.md",
+      "bytes": 2021,
+      "sha256": "5bd25d2bf95800da9d60d752ffd1d3456b55037e6616e7c0af40c125f3e9e67d",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Citation wrapper: retain only main MatterDoor article/preprint, omit archive fields and distinguish the separately linked workshop paper; grants/exclusions unchanged."
+      ],
+      "path": "CITATION.bib",
+      "bytes": 512,
+      "sha256": "b55f0cd233fffae0444fe5980c214e0f1fe9d081782a66b7ca096b050065d539",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
+        "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included."
+      ],
+      "path": "INFERENCE.md",
+      "bytes": 4854,
+      "sha256": "ef396cd1fcc5ba98596c6ec15e2889ac172a89e7f71be6e8c59e2599e3f95a9d",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "authorized release documentation/notice packaging",
+      "modifications": [],
+      "path": "LICENSE",
+      "bytes": 8965,
+      "sha256": "40dbec3baa43e4c3c0cf7708b1f11ed6d83ae80cd08e93acb08b553c8eb05c40",
+      "component": "Verbatim existing grant, vendor notice or license-scope documentation",
+      "existing_grant": "Evidence/notice retained under its own terms; no new grant over third-party code",
+      "applicable_notices": [
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "authorized release documentation/notice packaging",
+      "modifications": [],
+      "path": "LICENSES/Apache-2.0-historical-complete.txt",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "component": "Verbatim existing grant, vendor notice or license-scope documentation",
+      "existing_grant": "Evidence/notice retained under its own terms; no new grant over third-party code",
+      "applicable_notices": [
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "authorized release documentation/notice packaging",
+      "modifications": [],
+      "path": "LICENSES/Apache-historical-joint-attribution.txt",
+      "bytes": 10233,
+      "sha256": "41ffb0c56d570c643b3a96465fde21a605ab5edd40095c020d94108b326f78a6",
+      "component": "Verbatim existing grant, vendor notice or license-scope documentation",
+      "existing_grant": "Evidence/notice retained under its own terms; no new grant over third-party code",
+      "applicable_notices": [
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "source_url": "https://raw.githubusercontent.com/apple/ml-depth-pro/main/ACKNOWLEDGEMENTS.md",
+      "source_sha256": "8fc30655b0ed667e4b55d41b5122effedc51deb736901d91aae748061044bea4",
+      "modifications": [],
+      "path": "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+      "bytes": 23096,
+      "sha256": "8fc30655b0ed667e4b55d41b5122effedc51deb736901d91aae748061044bea4",
+      "component": "Verbatim existing grant, vendor notice or license-scope documentation",
+      "existing_grant": "Evidence/notice retained under its own terms; no new grant over third-party code",
+      "applicable_notices": [
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "source_url": "https://raw.githubusercontent.com/apple/ml-depth-pro/main/LICENSE",
+      "source_sha256": "21a6551d1f8f851d2d10b5c6cc56535956b983c3cb997d25f3db4dd6f59ef99f",
+      "modifications": [],
+      "path": "LICENSES/Apple-DepthPro-LICENSE.txt",
+      "bytes": 2672,
+      "sha256": "21a6551d1f8f851d2d10b5c6cc56535956b983c3cb997d25f3db4dd6f59ef99f",
+      "component": "Verbatim existing grant, vendor notice or license-scope documentation",
+      "existing_grant": "Evidence/notice retained under its own terms; no new grant over third-party code",
+      "applicable_notices": [
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "authorized release documentation/notice packaging",
+      "modifications": [],
+      "path": "LICENSES/README.md",
+      "bytes": 2137,
+      "sha256": "867482113f0d685da4144bc295f476f5529e10a47379fa89de6163f1436b3136",
+      "component": "Verbatim existing grant, vendor notice or license-scope documentation",
+      "existing_grant": "Evidence/notice retained under its own terms; no new grant over third-party code",
+      "applicable_notices": [
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "LICENSE",
+      "source_sha256": "40dbec3baa43e4c3c0cf7708b1f11ed6d83ae80cd08e93acb08b553c8eb05c40",
+      "modifications": [],
+      "path": "LICENSES/upstream-MatterDoor-LICENSE.txt",
+      "bytes": 8965,
+      "sha256": "40dbec3baa43e4c3c0cf7708b1f11ed6d83ae80cd08e93acb08b553c8eb05c40",
+      "component": "Verbatim existing grant, vendor notice or license-scope documentation",
+      "existing_grant": "Evidence/notice retained under its own terms; no new grant over third-party code",
+      "applicable_notices": [
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "83b4003b1cc31eda6e4ba1d229f8597f75ef75cd\tSubhransu S. Bhattacharjee (Rudra)\t2025-08-06T00:43:35+10:00\tInitial commit",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": [
+          "Copyright (c) 2025 Subhransu S. Bhattacharjee",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER",
+          "2. Grant of Copyright License. Subject to the terms and conditions of this License, each Contributor hereby grants to You a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare Derivative Works of, publicly display, publicly perform, sublicense, and distribute the Work and such Derivative Works in Source or Object form.",
+          "   (c) You must retain, in the Source form of any Derivative Works that You distribute, all copyright, patent, trademark, and attribution notices from the Source form of the Work, excluding those notices that do not pertain to any part of the Derivative Works; and"
+        ]
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "origin": "authorized release documentation/notice packaging",
+      "modifications": [],
+      "path": "LICENSES_ACKNOWLEDGMENTS.md",
+      "bytes": 1857,
+      "sha256": "797edda09b842be2ddf9b61d468b1a672d90410499aa5f6249e17357665339f8",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included."
+      ],
+      "path": "MODELS.md",
+      "bytes": 2616,
+      "sha256": "9fcc161ff8f3f8e7ea953a392b3f61ed7ebd5a87da72cbd36c5efade00a42653",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "authorized release documentation/notice packaging",
+      "modifications": [],
+      "path": "NOTICE.md",
+      "bytes": 1051,
+      "sha256": "c653f5fd1a1211115c3bc6398b3c56bf00e84b7a044c230a2717374cd0c712d6",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
+        "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included.",
+        "Citation wrapper: retain only main MatterDoor article/preprint, omit archive fields and distinguish the separately linked workshop paper; grants/exclusions unchanged."
+      ],
+      "path": "README.md",
+      "bytes": 3592,
+      "sha256": "64366eb70d639d2d8362d556792986d5d0823ebec650fc1bbd2e4a3526c5fbf8",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
+        "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included."
+      ],
+      "path": "RELEASE_SCOPE.md",
+      "bytes": 1271,
+      "sha256": "17e008e4daadd5c2b2c64ac6fafb39df2c1cbaf7bc09c3be6c0aa02c3b7898f4",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change."
+      ],
+      "path": "VALIDATION.md",
+      "bytes": 1719,
+      "sha256": "90b93e28828ddfe62dd28303665bd275954a08deff9e7bd7d383ece5e2670024",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
+        "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included."
+      ],
+      "path": "dataset/README.md",
+      "bytes": 1444,
+      "sha256": "9c05eea086a73234206392fdf6183ebfc4f3fce721aecc21bf529c7b74a9438a",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included."
+      ],
+      "path": "dataset/RIGHTS.md",
+      "bytes": 5771,
+      "sha256": "6d5dfa68dcb84550c147a030a09778d72c4761fc21809510b09fd25736b94591",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [],
+      "path": "dataset/versions.json",
+      "bytes": 1458,
+      "sha256": "4b75cfe365f495451f9ed5cc09362559309a5ae6f9f5cce859ecda52994fec85",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/LICENSE",
+      "source_sha256": "e9cf4adde6e3910df3ceed20f14df2b3975d6b7988d85210580bb8557c2e21db",
+      "modifications": [],
+      "path": "dataset_utils/LICENSE",
+      "bytes": 1091,
+      "sha256": "e9cf4adde6e3910df3ceed20f14df2b3975d6b7988d85210580bb8557c2e21db",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": [
+          "Copyright (c) 2026: Subhransu S. Bhattacharjee @1ssb",
+          "The above copyright notice and this permission notice shall be included in all",
+          "AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+        ]
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/crop_annotator_tool/annotator.html",
+      "source_sha256": "068a2a11fd962e2d0ddfc82b79492b7e5b25d2c513bb34171137763b604dc9cd",
+      "modifications": [],
+      "path": "dataset_utils/crop_annotator_tool/annotator.html",
+      "bytes": 35822,
+      "sha256": "068a2a11fd962e2d0ddfc82b79492b7e5b25d2c513bb34171137763b604dc9cd",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/crop_annotator_tool/index.html",
+      "source_sha256": "245f6745255f1f7a7f013f7c339f1f9c3751e54a76baaadf8b2e9c530975e6e2",
+      "modifications": [],
+      "path": "dataset_utils/crop_annotator_tool/index.html",
+      "bytes": 382,
+      "sha256": "245f6745255f1f7a7f013f7c339f1f9c3751e54a76baaadf8b2e9c530975e6e2",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/crop_annotator_tool/main.js",
+      "source_sha256": "c87f5369b45678b0f2600a3a3c5cc58f49d96f109332cdb8a5a2ec9605c6f44e",
+      "modifications": [],
+      "path": "dataset_utils/crop_annotator_tool/main.js",
+      "bytes": 2574,
+      "sha256": "c87f5369b45678b0f2600a3a3c5cc58f49d96f109332cdb8a5a2ec9605c6f44e",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/crop_annotator_tool/preload.js",
+      "source_sha256": "5d44c11e3ad2d4f9c13632409be43e20aed35b74147ef78a42312349b79538a7",
+      "modifications": [],
+      "path": "dataset_utils/crop_annotator_tool/preload.js",
+      "bytes": 745,
+      "sha256": "5d44c11e3ad2d4f9c13632409be43e20aed35b74147ef78a42312349b79538a7",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/crop_annotator_tool/renderer.js",
+      "source_sha256": "678137dd8cd10a978e6c8ef243fe6c84ce02e892fd818ef950fb6562769878a6",
+      "modifications": [],
+      "path": "dataset_utils/crop_annotator_tool/renderer.js",
+      "bytes": 364,
+      "sha256": "678137dd8cd10a978e6c8ef243fe6c84ce02e892fd818ef950fb6562769878a6",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/crop_annotator_tool/server.py",
+      "source_sha256": "48dac9f42e83d994f7adcfc2f06c157c0ea266445dcf15e2832f762d91e7592b",
+      "modifications": [],
+      "path": "dataset_utils/crop_annotator_tool/server.py",
+      "bytes": 5725,
+      "sha256": "48dac9f42e83d994f7adcfc2f06c157c0ea266445dcf15e2832f762d91e7592b",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/crop_annotator_tool/src/CropAnnotator.css",
+      "source_sha256": "8690e4d3a3f37c175314b828b2b61401a4b3e9202900f05514b8bae7f48bf9f2",
+      "modifications": [],
+      "path": "dataset_utils/crop_annotator_tool/src/CropAnnotator.css",
+      "bytes": 6283,
+      "sha256": "8690e4d3a3f37c175314b828b2b61401a4b3e9202900f05514b8bae7f48bf9f2",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/crop_annotator_tool/src/CropAnnotator.js",
+      "source_sha256": "bec7af2483031a9f5c844c969d96351e0a3ab584715a7f641a270e7cb875dcb1",
+      "modifications": [],
+      "path": "dataset_utils/crop_annotator_tool/src/CropAnnotator.js",
+      "bytes": 23855,
+      "sha256": "bec7af2483031a9f5c844c969d96351e0a3ab584715a7f641a270e7cb875dcb1",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/crop_annotator_tool/webpack.config.js",
+      "source_sha256": "25442ed42eab0c8c922e01ca3b2a70d1b80233db9503478b376fec14d8656d64",
+      "modifications": [],
+      "path": "dataset_utils/crop_annotator_tool/webpack.config.js",
+      "bytes": 734,
+      "sha256": "25442ed42eab0c8c922e01ca3b2a70d1b80233db9503478b376fec14d8656d64",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/pyproject.toml",
+      "source_sha256": "ab9225bb8997a4a7968387b1defa1cdfd85bf5d9f5dc866d510d894ac49e807f",
+      "modifications": [],
+      "path": "dataset_utils/pyproject.toml",
+      "bytes": 800,
+      "sha256": "ab9225bb8997a4a7968387b1defa1cdfd85bf5d9f5dc866d510d894ac49e807f",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "7c5d8e9833b21d2a7fb5ad52116be3730c665859\tSubhransu S. Bhatt\t2026-05-07T20:24:10+10:00\tUpdate PyTorch security pins",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/add_semantic_floor.py",
+      "source_sha256": "4bdc6a1f7980cad4f13f619e46e26f8b8f9febd5678a8aab1c817129f77bbfd8",
+      "modifications": [],
+      "path": "dataset_utils/scripts/add_semantic_floor.py",
+      "bytes": 14051,
+      "sha256": "4bdc6a1f7980cad4f13f619e46e26f8b8f9febd5678a8aab1c817129f77bbfd8",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/assemble_triaged_dataset.py",
+      "source_sha256": "f912d2e8583e295e0cd95f0a312302eb8289e6dc235163597bd2cfb4d207958b",
+      "modifications": [],
+      "path": "dataset_utils/scripts/assemble_triaged_dataset.py",
+      "bytes": 7870,
+      "sha256": "f912d2e8583e295e0cd95f0a312302eb8289e6dc235163597bd2cfb4d207958b",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/build_gt_package.py",
+      "source_sha256": "24c8dd8391367ebfa6b85217150c0e5cc025b87ef944863a6a87390a3e854539",
+      "modifications": [],
+      "path": "dataset_utils/scripts/build_gt_package.py",
+      "bytes": 39998,
+      "sha256": "24c8dd8391367ebfa6b85217150c0e5cc025b87ef944863a6a87390a3e854539",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/build_manifests.py",
+      "source_sha256": "8d3d8e37973f0ae0dad4814e2774b0a9685a5726649e9dacade74c28a92a68bc",
+      "modifications": [],
+      "path": "dataset_utils/scripts/build_manifests.py",
+      "bytes": 11795,
+      "sha256": "8d3d8e37973f0ae0dad4814e2774b0a9685a5726649e9dacade74c28a92a68bc",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/build_target_room_benchmark.py",
+      "source_sha256": "70459048aff97dad6c5fe10a434276cf759670e1ede910e2b3b1a5f29cae76c2",
+      "modifications": [],
+      "path": "dataset_utils/scripts/build_target_room_benchmark.py",
+      "bytes": 35934,
+      "sha256": "70459048aff97dad6c5fe10a434276cf759670e1ede910e2b3b1a5f29cae76c2",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/dedup_viewpoints.py",
+      "source_sha256": "1b9ecc4a5c194a0809506b8ea633d4bebe9cd7919df7c017ffd9162446fa7fba",
+      "modifications": [],
+      "path": "dataset_utils/scripts/dedup_viewpoints.py",
+      "bytes": 5428,
+      "sha256": "1b9ecc4a5c194a0809506b8ea633d4bebe9cd7919df7c017ffd9162446fa7fba",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/enrich_floor_traversability.py",
+      "source_sha256": "357823a4564ad1c0b2b16d2bff2ef2ceaee5613ba4301b4e1d00324852b93965",
+      "modifications": [],
+      "path": "dataset_utils/scripts/enrich_floor_traversability.py",
+      "bytes": 8073,
+      "sha256": "357823a4564ad1c0b2b16d2bff2ef2ceaee5613ba4301b4e1d00324852b93965",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/fast_glass_filter.py",
+      "source_sha256": "9ec3f37702af6352a096dae313ac3bd03aac25d9f70fb8249ac4bb6a1ac67cb0",
+      "modifications": [],
+      "path": "dataset_utils/scripts/fast_glass_filter.py",
+      "bytes": 15400,
+      "sha256": "9ec3f37702af6352a096dae313ac3bd03aac25d9f70fb8249ac4bb6a1ac67cb0",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/finalize_dataset.py",
+      "source_sha256": "b1ebc43f2dbfb2228af707a1ffcb8270a0af86b3bba69ce0ff8db93b12a970a4",
+      "modifications": [],
+      "path": "dataset_utils/scripts/finalize_dataset.py",
+      "bytes": 18179,
+      "sha256": "b1ebc43f2dbfb2228af707a1ffcb8270a0af86b3bba69ce0ff8db93b12a970a4",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/post_annotation_finalize.py",
+      "source_sha256": "fda0d6c37e07d8a0f03bd48d4bf4bab596a92f846d52bff1ca0ba65f27710427",
+      "modifications": [],
+      "path": "dataset_utils/scripts/post_annotation_finalize.py",
+      "bytes": 13379,
+      "sha256": "fda0d6c37e07d8a0f03bd48d4bf4bab596a92f846d52bff1ca0ba65f27710427",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/scripts/vlm_triage_filter.py",
+      "source_sha256": "b6912ee8abde8f2f65abf1fc787f3830f5d4c9ff65055d27eeb3271fd6ecc41b",
+      "modifications": [],
+      "path": "dataset_utils/scripts/vlm_triage_filter.py",
+      "bytes": 14650,
+      "sha256": "b6912ee8abde8f2f65abf1fc787f3830f5d4c9ff65055d27eeb3271fd6ecc41b",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/src/crop_selector/__init__.py",
+      "source_sha256": "58fbb1094dc38da3e730f820f9898e06a7f16f0b1e2b4fe1e551b85cbd364d7d",
+      "modifications": [],
+      "path": "dataset_utils/src/crop_selector/__init__.py",
+      "bytes": 103,
+      "sha256": "58fbb1094dc38da3e730f820f9898e06a7f16f0b1e2b4fe1e551b85cbd364d7d",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/src/crop_selector/config.py",
+      "source_sha256": "86d679454adf5416a80bb762d09a453e9ea291399b7e39cb7d793a4776ece62b",
+      "modifications": [],
+      "path": "dataset_utils/src/crop_selector/config.py",
+      "bytes": 3171,
+      "sha256": "86d679454adf5416a80bb762d09a453e9ea291399b7e39cb7d793a4776ece62b",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/src/crop_selector/hypernym_targets.py",
+      "source_sha256": "7bd8fb9d93fb4a74f1520367d31873a98aacb4ce12778e939b4906ca5eead8b9",
+      "modifications": [],
+      "path": "dataset_utils/src/crop_selector/hypernym_targets.py",
+      "bytes": 7532,
+      "sha256": "7bd8fb9d93fb4a74f1520367d31873a98aacb4ce12778e939b4906ca5eead8b9",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "dataset_utils/src/crop_selector/logging_utils.py",
+      "source_sha256": "e05d0f185d232d4f73bd08eeb8cf3c279c2c0b4b4831207303999761b0706455",
+      "modifications": [],
+      "path": "dataset_utils/src/crop_selector/logging_utils.py",
+      "bytes": 875,
+      "sha256": "e05d0f185d232d4f73bd08eeb8cf3c279c2c0b4b4831207303999761b0706455",
+      "component": "Dataset curation and annotation tools",
+      "existing_grant": "Existing scoped MIT grant",
+      "applicable_notices": [
+        "dataset_utils/LICENSE"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [],
+      "path": "docs/.nojekyll",
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [
+        "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
+        "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included.",
+        "Citation wrapper: retain only main MatterDoor article/preprint, omit archive fields and distinguish the separately linked workshop paper; grants/exclusions unchanged."
+      ],
+      "path": "docs/index.html",
+      "bytes": 6492,
+      "sha256": "3a8f22334ea69fcf115802f7b359bb782cd17d9ecf11b05ed7f83c86533648ad",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/pyproject.toml",
+      "source_sha256": "ea5c22b59dcec235a11002bd0fd027a64d0b76a79fcf8e090ee9781522a6771c",
+      "modifications": [],
+      "path": "doorway_miner/pyproject.toml",
+      "bytes": 400,
+      "sha256": "ea5c22b59dcec235a11002bd0fd027a64d0b76a79fcf8e090ee9781522a6771c",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/__init__.py",
+      "source_sha256": "903a52ca736121d379c8a49fba2fd8357efb865f7c96c41a7bea9d87807864a2",
+      "modifications": [],
+      "path": "doorway_miner/src/doorway_miner/__init__.py",
+      "bytes": 75,
+      "sha256": "903a52ca736121d379c8a49fba2fd8357efb865f7c96c41a7bea9d87807864a2",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/aperture_pilot.py",
+      "source_sha256": "1111bcf7889281b1ebc4fd0d3e058f04e51e7f0ba7106f9e272cb5099d953f2a",
+      "modifications": [],
+      "path": "doorway_miner/src/doorway_miner/aperture_pilot.py",
+      "bytes": 36051,
+      "sha256": "1111bcf7889281b1ebc4fd0d3e058f04e51e7f0ba7106f9e272cb5099d953f2a",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/assemble.py",
+      "source_sha256": "2d162c001f62b043f585553d335a81c29d34acdb3041360055e8dc804266c4f3",
+      "modifications": [
+        "Replace cluster-specific root defaults with MATTERDOOR_PROJECT_ROOT / MATTERDOOR_SOURCE_ROOT; keep Slurm guards."
+      ],
+      "path": "doorway_miner/src/doorway_miner/assemble.py",
+      "bytes": 26100,
+      "sha256": "9f3b9a525a5d1fdd7786e62f71e5e96f3417ef4a01f4e0de777b4e05b9b138f9",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/cli.py",
+      "source_sha256": "a64656fb7fc94b0cc63e671fa50a7b364aa96cf2088fffb20cf57fe27a7c9b72",
+      "modifications": [],
+      "path": "doorway_miner/src/doorway_miner/cli.py",
+      "bytes": 2458,
+      "sha256": "a64656fb7fc94b0cc63e671fa50a7b364aa96cf2088fffb20cf57fe27a7c9b72",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/compatibility_probe.py",
+      "source_sha256": "d42785b696a20d27b0531e7f8492d03d7b55ff626a128f8b57ffdb9fade1edca",
+      "modifications": [
+        "Replace cluster-specific root defaults with MATTERDOOR_PROJECT_ROOT / MATTERDOOR_SOURCE_ROOT; keep Slurm guards."
+      ],
+      "path": "doorway_miner/src/doorway_miner/compatibility_probe.py",
+      "bytes": 5352,
+      "sha256": "fa3d976da15d5a3cef200d7ed8ebf557d0556b2f266acaa47cfdf5cd6eee9a2d",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/full_benchmark.py",
+      "source_sha256": "265deaa222596f7cf6ebfae9833c5e5a2bc55c7e0ab076396dd77bbc692e0df7",
+      "modifications": [
+        "Replace cluster-specific root defaults with MATTERDOOR_PROJECT_ROOT / MATTERDOOR_SOURCE_ROOT; keep Slurm guards."
+      ],
+      "path": "doorway_miner/src/doorway_miner/full_benchmark.py",
+      "bytes": 62194,
+      "sha256": "92b288944373152d16b53e4a073fb9f49948bc108937deefe954d1a913e9425e",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/geometry.py",
+      "source_sha256": "48134d3c9b5ff0c01b49c7a5ab0ffdc27bb065610e2483cb2c0208a6cacd4eb1",
+      "modifications": [],
+      "path": "doorway_miner/src/doorway_miner/geometry.py",
+      "bytes": 7876,
+      "sha256": "48134d3c9b5ff0c01b49c7a5ab0ffdc27bb065610e2483cb2c0208a6cacd4eb1",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/labels.py",
+      "source_sha256": "543b4ef6162b5d2a65781edb034dd4ca18b9bc6eece02d12563f08512085169d",
+      "modifications": [],
+      "path": "doorway_miner/src/doorway_miner/labels.py",
+      "bytes": 2318,
+      "sha256": "543b4ef6162b5d2a65781edb034dd4ca18b9bc6eece02d12563f08512085169d",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/matterdoor_recovery.py",
+      "source_sha256": "ef68e4c42b7e5566bb1cdb8e8b7dcb0fa3cc527382b4daabebe0914e32d236d2",
+      "modifications": [
+        "Replace cluster-specific root defaults with MATTERDOOR_PROJECT_ROOT / MATTERDOOR_SOURCE_ROOT; keep Slurm guards."
+      ],
+      "path": "doorway_miner/src/doorway_miner/matterdoor_recovery.py",
+      "bytes": 28742,
+      "sha256": "4ce3c13f6b14975edcc6887fabb97cd1004807ce1aff58e9fbe11e3138586498",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/probe.py",
+      "source_sha256": "68998889f6348ccfb7eb1ef363783eaf5f3a053259f200e1ae9f712c41d14ffa",
+      "modifications": [
+        "Replace cluster-specific root defaults with MATTERDOOR_PROJECT_ROOT / MATTERDOOR_SOURCE_ROOT; keep Slurm guards."
+      ],
+      "path": "doorway_miner/src/doorway_miner/probe.py",
+      "bytes": 8349,
+      "sha256": "216756ed63fbe4620c4aae4630b9893c073efca558ff51de7287bfc29909625d",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/r3_diagnostic.py",
+      "source_sha256": "7d2b2147b7b8ce8e1caf9bc3bc57272625e706f79a3fa7a4c4279061672e4bfd",
+      "modifications": [],
+      "path": "doorway_miner/src/doorway_miner/r3_diagnostic.py",
+      "bytes": 5167,
+      "sha256": "7d2b2147b7b8ce8e1caf9bc3bc57272625e706f79a3fa7a4c4279061672e4bfd",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/r3_stats.py",
+      "source_sha256": "7869ad2335c8a170c89088eca936600af104ba2754117ac994a3c7407aaa2b5a",
+      "modifications": [],
+      "path": "doorway_miner/src/doorway_miner/r3_stats.py",
+      "bytes": 2418,
+      "sha256": "7869ad2335c8a170c89088eca936600af104ba2754117ac994a3c7407aaa2b5a",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/structured3d.py",
+      "source_sha256": "49d4189154c735b39dfb621da3519e16c13b2f1f7d4ba1f63ce4459590259b88",
+      "modifications": [
+        "Replace cluster-specific root defaults with MATTERDOOR_PROJECT_ROOT / MATTERDOOR_SOURCE_ROOT; keep Slurm guards."
+      ],
+      "path": "doorway_miner/src/doorway_miner/structured3d.py",
+      "bytes": 29760,
+      "sha256": "c74d9a25237681fe4f494ff1b6127b11704e08ca52ec602d0271b042cfd43a9c",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/three_r_scan.py",
+      "source_sha256": "1d27a22fe9fb0145d93e8727c77ba86192f8ad9a96119b29e395b941038af080",
+      "modifications": [
+        "Replace cluster-specific root defaults with MATTERDOOR_PROJECT_ROOT / MATTERDOOR_SOURCE_ROOT; keep Slurm guards."
+      ],
+      "path": "doorway_miner/src/doorway_miner/three_r_scan.py",
+      "bytes": 28530,
+      "sha256": "0c8a2b95c8a9b6ac563dea732427ad569cf7feea6eb60b4b17b6b2d78ebc851d",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "doorway_miner/src/doorway_miner/validate.py",
+      "source_sha256": "19200ab155724203f32189682ed753f76bfc998ba3c9c114d99eb1490c60cdbd",
+      "modifications": [],
+      "path": "doorway_miner/src/doorway_miner/validate.py",
+      "bytes": 9638,
+      "sha256": "19200ab155724203f32189682ed753f76bfc998ba3c9c114d99eb1490c60cdbd",
+      "component": "Separate later dataset-construction source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "last_record": "734a55acd301b5529d71072989029c00a511d326\tSubhransu S. Bhatt\t2026-10-08T17:46:19+11:00\tSweep in three small untracked work folders, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "cluster/requirements.txt",
+      "source_sha256": "b68d8b07a7d7e1d08051e63074415a28af01ed63a657ba7de54f1fc5ecc2644f",
+      "modifications": [],
+      "path": "environments/requirements-historical.txt",
+      "bytes": 2174,
+      "sha256": "b68d8b07a7d7e1d08051e63074415a28af01ed63a657ba7de54f1fc5ecc2644f",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "0e2ca20ff487423ff6cbeff82673da0aec026aff\tSubhransu S. Bhatt\t2026-05-07T20:27:49+10:00\tUpdate diffusers security pin",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/__init__.py",
+      "source_sha256": "f83d74aee2a02dfa7ce60c9f67a613b2b11c81eb06cf0bf2d0a7dfdcfab2a378",
+      "modifications": [],
+      "path": "pipeline/__init__.py",
+      "bytes": 66,
+      "sha256": "f83d74aee2a02dfa7ce60c9f67a613b2b11c81eb06cf0bf2d0a7dfdcfab2a378",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/config/runtime.yaml",
+      "source_sha256": "a11d39eee63993a1486d7b3ddf0dad8e4b7af30c8ddc494fc4f57fc65d8d4579",
+      "modifications": [],
+      "path": "pipeline/config/runtime.yaml",
+      "bytes": 552,
+      "sha256": "a11d39eee63993a1486d7b3ddf0dad8e4b7af30c8ddc494fc4f57fc65d8d4579",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/internal/flux_runtime.py",
+      "source_sha256": "ac29c2a86f3d910f181eaa38febc48035cdf31ecc568712365af67a7f7c41ee3",
+      "modifications": [],
+      "path": "pipeline/internal/flux_runtime.py",
+      "bytes": 26576,
+      "sha256": "ac29c2a86f3d910f181eaa38febc48035cdf31ecc568712365af67a7f7c41ee3",
+      "component": "Generation, segmentation and depth orchestration",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "b324c5e93259b282a9ad937d9c3bd25a1864169d\tSubhransu S. Bhatt\t2026-05-16T00:49:42+10:00\tFinalize MatterDoor workspace state",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/internal/generate_samples.py",
+      "source_sha256": "b750ebad76844c503630e877fe600d4b1af99a6a4a41666ee1a1f21ff757e636",
+      "modifications": [],
+      "path": "pipeline/internal/generate_samples.py",
+      "bytes": 37008,
+      "sha256": "b750ebad76844c503630e877fe600d4b1af99a6a4a41666ee1a1f21ff757e636",
+      "component": "Generation, segmentation and depth orchestration",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "47aa8d0134024d2bd0a4b4a50a89033aa103c1e5\tSubhransu S. Bhatt\t2026-05-11T18:08:35+10:00\tAdd VLM plausible GT-free scoring workflow",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/metrics/__init__.py",
+      "source_sha256": "5d93c97669af6129d761c02fe0602e0aef0bf7284851896df578e2241eaa002b",
+      "modifications": [],
+      "path": "pipeline/metrics/__init__.py",
+      "bytes": 202,
+      "sha256": "5d93c97669af6129d761c02fe0602e0aef0bf7284851896df578e2241eaa002b",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "0ea0a3761a12ab43b93cb7d664afa607130ae2e4\tSubhransu S. Bhatt\t2026-04-29T11:24:03+10:00\tProductionize smoke-test pipeline contract and workspace tooling.",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/metrics/build_canonical_csv.py",
+      "source_sha256": "696475493d6e8c9ee5c5a0b966661150755b8929c3a21740958e91a7b5e0c318",
+      "modifications": [],
+      "path": "pipeline/metrics/build_canonical_csv.py",
+      "bytes": 5553,
+      "sha256": "696475493d6e8c9ee5c5a0b966661150755b8929c3a21740958e91a7b5e0c318",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "0ea0a3761a12ab43b93cb7d664afa607130ae2e4\tSubhransu S. Bhatt\t2026-04-29T11:24:03+10:00\tProductionize smoke-test pipeline contract and workspace tooling.",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/metrics/build_room_semantics_csv.py",
+      "source_sha256": "2234e62ac92f97c47b3156e56623e6ade880d3c6e69d179d948ef1cee92c8859",
+      "modifications": [],
+      "path": "pipeline/metrics/build_room_semantics_csv.py",
+      "bytes": 15502,
+      "sha256": "2234e62ac92f97c47b3156e56623e6ade880d3c6e69d179d948ef1cee92c8859",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "0ea0a3761a12ab43b93cb7d664afa607130ae2e4\tSubhransu S. Bhatt\t2026-04-29T11:24:03+10:00\tProductionize smoke-test pipeline contract and workspace tooling.",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/metrics/energy_score.py",
+      "source_sha256": "7492a60b298e8475be6b39b8daf38d0651005865bd2b24303ce52f5148ad85b4",
+      "modifications": [],
+      "path": "pipeline/metrics/energy_score.py",
+      "bytes": 9597,
+      "sha256": "7492a60b298e8475be6b39b8daf38d0651005865bd2b24303ce52f5148ad85b4",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "9667de46a4e5871c403beaadb86760450dfabff8\tSubhransu S. Bhatt\t2026-05-15T01:19:04+10:00\tAdd support-overlap retry probe",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/metrics/geometry.py",
+      "source_sha256": "4f765e1253ef4e3ec8828fbc67033d1ea7eae37dbcad7fc412bf25eb8ca4e3ff",
+      "modifications": [],
+      "path": "pipeline/metrics/geometry.py",
+      "bytes": 13742,
+      "sha256": "4f765e1253ef4e3ec8828fbc67033d1ea7eae37dbcad7fc412bf25eb8ca4e3ff",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "0ea0a3761a12ab43b93cb7d664afa607130ae2e4\tSubhransu S. Bhatt\t2026-04-29T11:24:03+10:00\tProductionize smoke-test pipeline contract and workspace tooling.",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/metrics/kl_div.py",
+      "source_sha256": "7be4f6556e802f18ee53f6c24a8a86f98468b0402d79b6355a27fdf7b99a512e",
+      "modifications": [],
+      "path": "pipeline/metrics/kl_div.py",
+      "bytes": 10565,
+      "sha256": "7be4f6556e802f18ee53f6c24a8a86f98468b0402d79b6355a27fdf7b99a512e",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "fd208461b318f6c5a07b587d864c573d47827e8e\tSubhransu S. Bhatt\t2026-05-07T12:34:06+10:00\tReframe stage gate; speed up RANSAC ~25x; remove dead code",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/metrics/uod_belief.py",
+      "source_sha256": "a8463c430f9d3c5c50e20b541020927d6b6d00481b1cb1779b2c4c1d262c9c65",
+      "modifications": [],
+      "path": "pipeline/metrics/uod_belief.py",
+      "bytes": 5716,
+      "sha256": "a8463c430f9d3c5c50e20b541020927d6b6d00481b1cb1779b2c4c1d262c9c65",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "fdf71870d1d4dc31e26e1baf14ab6014e996ce1a\tSubhransu S. Bhatt\t2026-05-06T23:37:16+10:00\tBuild benchmark recovery and metrics infrastructure",
+        "last_record": "fd208461b318f6c5a07b587d864c573d47827e8e\tSubhransu S. Bhatt\t2026-05-07T12:34:06+10:00\tReframe stage gate; speed up RANSAC ~25x; remove dead code",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/__init__.py",
+      "source_sha256": "4fa7315bf67a6c50f04ba5694e076faa2d9e88aa1e79668b96e29556fc9b7130",
+      "modifications": [],
+      "path": "pipeline/src/__init__.py",
+      "bytes": 69,
+      "sha256": "4fa7315bf67a6c50f04ba5694e076faa2d9e88aa1e79668b96e29556fc9b7130",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/depth_pro/__init__.py",
+      "source_sha256": "8a03680207c9b8808866554412f69887d07fc8941051241c1deba68a29f8f12e",
+      "modifications": [],
+      "path": "pipeline/src/depth_pro/__init__.py",
+      "bytes": 82,
+      "sha256": "8a03680207c9b8808866554412f69887d07fc8941051241c1deba68a29f8f12e",
+      "component": "DepthPro vendor implementation / project adapter",
+      "existing_grant": "Apple source license for Apple-origin portions; timm Apache-2.0; existing project MIT for integration changes only",
+      "applicable_notices": [
+        "LICENSES/Apple-DepthPro-LICENSE.txt",
+        "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/depth_pro/get_depth.py",
+      "source_sha256": "63685dbd20bc184e6c29246f6b8bfefaf2a9b43a9e042babc00bc9c8c133e0e2",
+      "modifications": [],
+      "path": "pipeline/src/depth_pro/get_depth.py",
+      "bytes": 6971,
+      "sha256": "63685dbd20bc184e6c29246f6b8bfefaf2a9b43a9e042babc00bc9c8c133e0e2",
+      "component": "DepthPro vendor implementation / project adapter",
+      "existing_grant": "Apple source license for Apple-origin portions; timm Apache-2.0; existing project MIT for integration changes only",
+      "applicable_notices": [
+        "LICENSES/Apple-DepthPro-LICENSE.txt",
+        "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/depth_pro/src/core.py",
+      "source_sha256": "7307f1eccd619a648baad2f5309c6dca49754084895ab76596f63eeea9a27dca",
+      "modifications": [],
+      "path": "pipeline/src/depth_pro/src/core.py",
+      "bytes": 10404,
+      "sha256": "7307f1eccd619a648baad2f5309c6dca49754084895ab76596f63eeea9a27dca",
+      "component": "DepthPro vendor implementation / project adapter",
+      "existing_grant": "Apple source license for Apple-origin portions; timm Apache-2.0; existing project MIT for integration changes only",
+      "applicable_notices": [
+        "LICENSES/Apple-DepthPro-LICENSE.txt",
+        "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": [
+          "# Copyright (C) 2024 Apple Inc. All Rights Reserved."
+        ]
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/depth_pro/src/downloader.py",
+      "source_sha256": "23f0f898b9069fd9090f7cd2a8730ab41b5a978bdfdde3a74765fadd8965afef",
+      "modifications": [
+        "Replace implicit network downloader with an explicit missing-checkpoint error; preserve checkpoint location."
+      ],
+      "path": "pipeline/src/depth_pro/src/downloader.py",
+      "bytes": 583,
+      "sha256": "fc4d01fbc98a39b90e2eaff391e46e6724ba36daef259c1c56d7577f55cf5d24",
+      "component": "DepthPro vendor implementation / project adapter",
+      "existing_grant": "Apple source license for Apple-origin portions; timm Apache-2.0; existing project MIT for integration changes only",
+      "applicable_notices": [
+        "LICENSES/Apple-DepthPro-LICENSE.txt",
+        "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/depth_pro/src/network/decoder.py",
+      "source_sha256": "e38fed384660a8c059e11b3fbfd024a4ef2e2b4b134259653c3051c43a853405",
+      "modifications": [],
+      "path": "pipeline/src/depth_pro/src/network/decoder.py",
+      "bytes": 6196,
+      "sha256": "e38fed384660a8c059e11b3fbfd024a4ef2e2b4b134259653c3051c43a853405",
+      "component": "DepthPro vendor implementation / project adapter",
+      "existing_grant": "Apple source license for Apple-origin portions; timm Apache-2.0; existing project MIT for integration changes only",
+      "applicable_notices": [
+        "LICENSES/Apple-DepthPro-LICENSE.txt",
+        "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": [
+          "\"\"\"Copyright (C) 2024 Apple Inc. All Rights Reserved."
+        ]
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/depth_pro/src/network/encoder.py",
+      "source_sha256": "eb0947eb70dc94e02f479304537635631e00d3f6910b6d39c442cf385c7a5c68",
+      "modifications": [],
+      "path": "pipeline/src/depth_pro/src/network/encoder.py",
+      "bytes": 11383,
+      "sha256": "eb0947eb70dc94e02f479304537635631e00d3f6910b6d39c442cf385c7a5c68",
+      "component": "DepthPro vendor implementation / project adapter",
+      "existing_grant": "Apple source license for Apple-origin portions; timm Apache-2.0; existing project MIT for integration changes only",
+      "applicable_notices": [
+        "LICENSES/Apple-DepthPro-LICENSE.txt",
+        "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": [
+          "# Copyright (C) 2024 Apple Inc. All Rights Reserved."
+        ]
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/depth_pro/src/network/fov.py",
+      "source_sha256": "70bdb2f14583c65b61224a7b3f9372b090c75cda3ceeb6956e294f62b1a5faca",
+      "modifications": [],
+      "path": "pipeline/src/depth_pro/src/network/fov.py",
+      "bytes": 4142,
+      "sha256": "70bdb2f14583c65b61224a7b3f9372b090c75cda3ceeb6956e294f62b1a5faca",
+      "component": "DepthPro vendor implementation / project adapter",
+      "existing_grant": "Apple source license for Apple-origin portions; timm Apache-2.0; existing project MIT for integration changes only",
+      "applicable_notices": [
+        "LICENSES/Apple-DepthPro-LICENSE.txt",
+        "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": [
+          "# Copyright (C) 2024 Apple Inc. All Rights Reserved."
+        ]
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/depth_pro/src/network/vit.py",
+      "source_sha256": "e69f6455a62aa9599f2c0ac24cf2a3a09c23c3c4a090139b131dc532d72f39e7",
+      "modifications": [],
+      "path": "pipeline/src/depth_pro/src/network/vit.py",
+      "bytes": 5248,
+      "sha256": "e69f6455a62aa9599f2c0ac24cf2a3a09c23c3c4a090139b131dc532d72f39e7",
+      "component": "DepthPro vendor implementation / project adapter",
+      "existing_grant": "Apple source license for Apple-origin portions; timm Apache-2.0; existing project MIT for integration changes only",
+      "applicable_notices": [
+        "LICENSES/Apple-DepthPro-LICENSE.txt",
+        "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": [
+          "# Copyright (C) 2024 Apple Inc. All Rights Reserved."
+        ]
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/depth_pro/src/network/vit_factory.py",
+      "source_sha256": "a694d9067549339a6073a2208fa26e30eb19a8190ece12a36a9f7f411b4bf992",
+      "modifications": [],
+      "path": "pipeline/src/depth_pro/src/network/vit_factory.py",
+      "bytes": 4122,
+      "sha256": "a694d9067549339a6073a2208fa26e30eb19a8190ece12a36a9f7f411b4bf992",
+      "component": "DepthPro vendor implementation / project adapter",
+      "existing_grant": "Apple source license for Apple-origin portions; timm Apache-2.0; existing project MIT for integration changes only",
+      "applicable_notices": [
+        "LICENSES/Apple-DepthPro-LICENSE.txt",
+        "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": [
+          "# Copyright (C) 2024 Apple Inc. All Rights Reserved."
+        ]
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/depth_pro/src/utils.py",
+      "source_sha256": "fbf677c7aa78f88064b2150c6d5d774f581c8a3df53c7eb45b76076b3bd49f64",
+      "modifications": [],
+      "path": "pipeline/src/depth_pro/src/utils.py",
+      "bytes": 3487,
+      "sha256": "fbf677c7aa78f88064b2150c6d5d774f581c8a3df53c7eb45b76076b3bd49f64",
+      "component": "DepthPro vendor implementation / project adapter",
+      "existing_grant": "Apple source license for Apple-origin portions; timm Apache-2.0; existing project MIT for integration changes only",
+      "applicable_notices": [
+        "LICENSES/Apple-DepthPro-LICENSE.txt",
+        "LICENSES/Apple-DepthPro-ACKNOWLEDGEMENTS.md",
+        "LICENSE",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": [
+          "# Copyright (C) 2024 Apple Inc. All Rights Reserved."
+        ]
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/gate_policy.py",
+      "source_sha256": "81bb474d777d56fe9dc7f6d599fdb6006bc16aca769189da882b7d2f88415b6f",
+      "modifications": [],
+      "path": "pipeline/src/gate_policy.py",
+      "bytes": 7169,
+      "sha256": "81bb474d777d56fe9dc7f6d599fdb6006bc16aca769189da882b7d2f88415b6f",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "53d0c0f852af8d2abe8510d9f469e34a555c53f2\tSubhransu S. Bhatt\t2026-05-16T01:12:23+10:00\tClean lint and archive obsolete scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/hypernym_targets.py",
+      "source_sha256": "d0cd2d9fca4363af94c68a9a654a4725cafee764f36e4ce746b0ec5c2e02ab71",
+      "modifications": [],
+      "path": "pipeline/src/hypernym_targets.py",
+      "bytes": 7158,
+      "sha256": "d0cd2d9fca4363af94c68a9a654a4725cafee764f36e4ce746b0ec5c2e02ab71",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "0ea0a3761a12ab43b93cb7d664afa607130ae2e4\tSubhransu S. Bhatt\t2026-04-29T11:24:03+10:00\tProductionize smoke-test pipeline contract and workspace tooling.",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/model_surgery.py",
+      "source_sha256": "4bba4470239af3d42acb9bf7df5d7b9a238d2c29195ac4c9b94272b405673ae2",
+      "modifications": [],
+      "path": "pipeline/src/model_surgery.py",
+      "bytes": 3522,
+      "sha256": "4bba4470239af3d42acb9bf7df5d7b9a238d2c29195ac4c9b94272b405673ae2",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "0ea0a3761a12ab43b93cb7d664afa607130ae2e4\tSubhransu S. Bhatt\t2026-04-29T11:24:03+10:00\tProductionize smoke-test pipeline contract and workspace tooling.",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/task_filter.py",
+      "source_sha256": "979d98c88ca7cc5634fbd7270282f913d1e71d40aba934b5ad58621a421b6749",
+      "modifications": [],
+      "path": "pipeline/src/task_filter.py",
+      "bytes": 1462,
+      "sha256": "979d98c88ca7cc5634fbd7270282f913d1e71d40aba934b5ad58621a421b6749",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/taxonomy.py",
+      "source_sha256": "12514a8a7dbb95a352283c6d67356e2fd17d049a3e17a4286f43663a9d7bace3",
+      "modifications": [],
+      "path": "pipeline/src/taxonomy.py",
+      "bytes": 21744,
+      "sha256": "12514a8a7dbb95a352283c6d67356e2fd17d049a3e17a4286f43663a9d7bace3",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/utils/__init__.py",
+      "source_sha256": "8cb53cc9a53efccb2a237d36def441bf3030f7e33703d461ddcdafd4519dcc2c",
+      "modifications": [],
+      "path": "pipeline/src/utils/__init__.py",
+      "bytes": 79,
+      "sha256": "8cb53cc9a53efccb2a237d36def441bf3030f7e33703d461ddcdafd4519dcc2c",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/utils/ioutils.py",
+      "source_sha256": "bbedcd01af64aaa199a96ab7e77b27fe03fda896a8ea95466211723f7ca87ce5",
+      "modifications": [],
+      "path": "pipeline/src/utils/ioutils.py",
+      "bytes": 204,
+      "sha256": "bbedcd01af64aaa199a96ab7e77b27fe03fda896a8ea95466211723f7ca87ce5",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/src/vlm_single_pass.py",
+      "source_sha256": "080535c3cee69941f1e27e79a75b9cceca494e57228c5bc35cb56ab5a16b6613",
+      "modifications": [],
+      "path": "pipeline/src/vlm_single_pass.py",
+      "bytes": 11784,
+      "sha256": "080535c3cee69941f1e27e79a75b9cceca494e57228c5bc35cb56ab5a16b6613",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "0ea0a3761a12ab43b93cb7d664afa607130ae2e4\tSubhransu S. Bhatt\t2026-04-29T11:24:03+10:00\tProductionize smoke-test pipeline contract and workspace tooling.",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/align_shared_package_depth_to_room.py",
+      "source_sha256": "7bd4f0082f41b16d6c871d883f324a9357786c7fbfb2d3d3f104efff332d5d71",
+      "modifications": [],
+      "path": "pipeline/tools/align_shared_package_depth_to_room.py",
+      "bytes": 41783,
+      "sha256": "7bd4f0082f41b16d6c871d883f324a9357786c7fbfb2d3d3f104efff332d5d71",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "last_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/assemble_planner_package.py",
+      "source_sha256": "53e5bca1d32c20cb64b55e8214b165ee682c8c0cc7239cf7758aede2daf85457",
+      "modifications": [],
+      "path": "pipeline/tools/assemble_planner_package.py",
+      "bytes": 23282,
+      "sha256": "53e5bca1d32c20cb64b55e8214b165ee682c8c0cc7239cf7758aede2daf85457",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "fdf71870d1d4dc31e26e1baf14ab6014e996ce1a\tSubhransu S. Bhatt\t2026-05-06T23:37:16+10:00\tBuild benchmark recovery and metrics infrastructure",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/audit_stage_outputs.py",
+      "source_sha256": "b3c12ffe032f6fade259787a722bdbedbfa709e5e3d7d0aea6be5fbd61def4f1",
+      "modifications": [],
+      "path": "pipeline/tools/audit_stage_outputs.py",
+      "bytes": 9661,
+      "sha256": "b3c12ffe032f6fade259787a722bdbedbfa709e5e3d7d0aea6be5fbd61def4f1",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "81f2f620e5373da1942381ddb9b8e618d090a06d\tSubhransu S. Bhatt\t2026-05-01T23:41:49+10:00\tHarden staged with-object experiment infrastructure and launch scripts.",
+        "last_record": "fdf71870d1d4dc31e26e1baf14ab6014e996ce1a\tSubhransu S. Bhatt\t2026-05-06T23:37:16+10:00\tBuild benchmark recovery and metrics infrastructure",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/audit_workbook_contract.py",
+      "source_sha256": "aac06ae277d2f11e7f4f1cc927b20db51ddbd560c5807b957f6123a2c05e15e1",
+      "modifications": [],
+      "path": "pipeline/tools/audit_workbook_contract.py",
+      "bytes": 11071,
+      "sha256": "aac06ae277d2f11e7f4f1cc927b20db51ddbd560c5807b957f6123a2c05e15e1",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "c81939401ad59e7a9f1b7d9c2fdd064c7e68766e\tSubhransu S. Bhatt\t2026-05-03T09:39:22+10:00\tAlign descriptor benchmark floor packages.",
+        "last_record": "c83ae694997f0c467974b0cf450d4cfd493bfb0b\tSubhransu S. Bhatt\t2026-05-04T02:15:45+10:00\tSimplify search volume prism overlay.",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/build_clean_3d_only_aligned_bundle.py",
+      "source_sha256": "deb56ac19207400ec5f77d257a8e1dc714a31fe5f206c4055ae2bae38826668b",
+      "modifications": [],
+      "path": "pipeline/tools/build_clean_3d_only_aligned_bundle.py",
+      "bytes": 17407,
+      "sha256": "deb56ac19207400ec5f77d257a8e1dc714a31fe5f206c4055ae2bae38826668b",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "45177ab8a11d393ff24506f7cfb6ce257866cb3c\tSubhransu S. Bhatt\t2026-05-22T23:50:21+10:00\tAdd final planner package alignment tooling",
+        "last_record": "eca4660c4466de962732e7b95d16b3d5b8108537\tSubhransu S. Bhatt\t2026-10-08T17:45:12+11:00\tSweep in the other sessions' changes to tracked files, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/build_final318_baseline_packet.py",
+      "source_sha256": "c4638fdc6d31d98f34897683682d5ef9c540496fe1e8b88769351fc71f1b462e",
+      "modifications": [],
+      "path": "pipeline/tools/build_final318_baseline_packet.py",
+      "bytes": 47312,
+      "sha256": "c4638fdc6d31d98f34897683682d5ef9c540496fe1e8b88769351fc71f1b462e",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "43b480f2c1f2719bff2e9100283aa4949f505d5a\tSubhransu S. Bhatt\t2026-05-13T18:11:40+10:00\tAdd final318 baseline packet and task mining docs",
+        "last_record": "d801095a9d6d18b839006b88aadd4b8db82f62f6\tSubhransu S. Bhatt\t2026-05-21T17:19:13+10:00\tAdd baseline energy-score accounting",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/build_final318_results_report.py",
+      "source_sha256": "63bba928319eeba699bdeddb1fa861b09cc8f749c6f9d214c4162b8fc5d6ca7f",
+      "modifications": [],
+      "path": "pipeline/tools/build_final318_results_report.py",
+      "bytes": 150549,
+      "sha256": "63bba928319eeba699bdeddb1fa861b09cc8f749c6f9d214c4162b8fc5d6ca7f",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "bf1cafd25e0d1dc93709e6360b1467b7f09943e3\tSubhransu S. Bhatt\t2026-05-09T12:56:56+10:00\tUpdating all the metrics phase 1",
+        "last_record": "53d0c0f852af8d2abe8510d9f469e34a555c53f2\tSubhransu S. Bhatt\t2026-05-16T01:12:23+10:00\tClean lint and archive obsolete scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/build_final_validation_packages.py",
+      "source_sha256": "d5087ae595d91a8a163e0e3a8667f6f36f4e5543391921ed016aa5fe453dfde2",
+      "modifications": [],
+      "path": "pipeline/tools/build_final_validation_packages.py",
+      "bytes": 24991,
+      "sha256": "d5087ae595d91a8a163e0e3a8667f6f36f4e5543391921ed016aa5fe453dfde2",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "8316fc5b4d32fc9b9fdc0839d40412c4b04c17f0\tSubhransu S. Bhatt\t2026-04-29T21:53:50+10:00\tBLup",
+        "last_record": "47aa8d0134024d2bd0a4b4a50a89033aa103c1e5\tSubhransu S. Bhatt\t2026-05-11T18:08:35+10:00\tAdd VLM plausible GT-free scoring workflow",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/build_metric_tables.py",
+      "source_sha256": "b71be21754b98b6873ebed535f72717423a49fb5539095f4b3496f5e1a40d52a",
+      "modifications": [],
+      "path": "pipeline/tools/build_metric_tables.py",
+      "bytes": 36252,
+      "sha256": "b71be21754b98b6873ebed535f72717423a49fb5539095f4b3496f5e1a40d52a",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6a59a140d0e0323c38c157b8bade48db04d27a23\tSubhransu S. Bhatt\t2026-04-30T00:42:13+10:00\tTable metrics",
+        "last_record": "9667de46a4e5871c403beaadb86760450dfabff8\tSubhransu S. Bhatt\t2026-05-15T01:19:04+10:00\tAdd support-overlap retry probe",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/build_one_package_depth_aligned_sidecar.py",
+      "source_sha256": "2b64f9ddddc1780856ef62211aa9a62cafedbe708de7a4b4107c04c49af35033",
+      "modifications": [],
+      "path": "pipeline/tools/build_one_package_depth_aligned_sidecar.py",
+      "bytes": 45280,
+      "sha256": "2b64f9ddddc1780856ef62211aa9a62cafedbe708de7a4b4107c04c49af35033",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "45177ab8a11d393ff24506f7cfb6ce257866cb3c\tSubhransu S. Bhatt\t2026-05-22T23:50:21+10:00\tAdd final planner package alignment tooling",
+        "last_record": "eca4660c4466de962732e7b95d16b3d5b8108537\tSubhransu S. Bhatt\t2026-10-08T17:45:12+11:00\tSweep in the other sessions' changes to tracked files, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/build_projection2d_metrics.py",
+      "source_sha256": "2eb6b4596436579df181a7e20131cba7258cb39cf28317566431c1f953131d7b",
+      "modifications": [],
+      "path": "pipeline/tools/build_projection2d_metrics.py",
+      "bytes": 22476,
+      "sha256": "2eb6b4596436579df181a7e20131cba7258cb39cf28317566431c1f953131d7b",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6ed445960851385544eea11e03d4fe82edd0440a\tSubhransu S. Bhatt\t2026-05-08T18:02:57+10:00\tresults",
+        "last_record": "6ed445960851385544eea11e03d4fe82edd0440a\tSubhransu S. Bhatt\t2026-05-08T18:02:57+10:00\tresults",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/build_strict_meshcut_with_gt_packages.py",
+      "source_sha256": "79da4ed5f05ed1933af64a6698847f5cc88fd1aa3e4c1825dc27f2544ff49f62",
+      "modifications": [],
+      "path": "pipeline/tools/build_strict_meshcut_with_gt_packages.py",
+      "bytes": 22529,
+      "sha256": "79da4ed5f05ed1933af64a6698847f5cc88fd1aa3e4c1825dc27f2544ff49f62",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "last_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/build_strict_with_gt_package_set.py",
+      "source_sha256": "5acd0eba0a05b83fefd28905b92186df6ce7b88849fea1d87493004a73384ef0",
+      "modifications": [],
+      "path": "pipeline/tools/build_strict_with_gt_package_set.py",
+      "bytes": 5518,
+      "sha256": "5acd0eba0a05b83fefd28905b92186df6ce7b88849fea1d87493004a73384ef0",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "last_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/build_with_gt_region_segmentation_packages.py",
+      "source_sha256": "f5d9acf86c9ad5d6f9c6c7816e08fe4b813df0979631c756529f4bdf9411da70",
+      "modifications": [],
+      "path": "pipeline/tools/build_with_gt_region_segmentation_packages.py",
+      "bytes": 29028,
+      "sha256": "f5d9acf86c9ad5d6f9c6c7816e08fe4b813df0979631c756529f4bdf9411da70",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "last_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/e2e_3d_pipeline.py",
+      "source_sha256": "90b0aa0a1b8fabaafe552c867327de9ab57c80a17368f49a32731156d0ca6c83",
+      "modifications": [],
+      "path": "pipeline/tools/e2e_3d_pipeline.py",
+      "bytes": 60015,
+      "sha256": "90b0aa0a1b8fabaafe552c867327de9ab57c80a17368f49a32731156d0ca6c83",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "6e23607768fd99efb3aef88ddc7d3a0f3e7fc0a1\tSubhransu S. Bhatt\t2026-04-14T19:55:22+10:00\tRestructure: flatten repo, add full codebase, remove submodules",
+        "last_record": "fd208461b318f6c5a07b587d864c573d47827e8e\tSubhransu S. Bhatt\t2026-05-07T12:34:06+10:00\tReframe stage gate; speed up RANSAC ~25x; remove dead code",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/export_sample_rgb_point_cloud.py",
+      "source_sha256": "1590b01dcb5923d9d8c805e82266bfd0102d57144d5b6d92d48bd21608c7e3eb",
+      "modifications": [],
+      "path": "pipeline/tools/export_sample_rgb_point_cloud.py",
+      "bytes": 18935,
+      "sha256": "1590b01dcb5923d9d8c805e82266bfd0102d57144d5b6d92d48bd21608c7e3eb",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "c4078c4b96f470f6d02b025a2623ab58abb500fe\tSubhransu S. Bhatt\t2026-05-09T14:24:42+10:00\tAdd text-gated RGB point cloud exporter",
+        "last_record": "bf1430db539c64aec6f741ebdc597168bb0a0fd5\tSubhransu S. Bhatt\t2026-05-14T01:30:46+10:00\tRefresh MatterDoor benchmark figures",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/export_smoke_test_contract.py",
+      "source_sha256": "9e33eecb361af0cbfc70f6cfab98839b4cbd0fdeb8a92da217f45e8e807c7a70",
+      "modifications": [],
+      "path": "pipeline/tools/export_smoke_test_contract.py",
+      "bytes": 95048,
+      "sha256": "9e33eecb361af0cbfc70f6cfab98839b4cbd0fdeb8a92da217f45e8e807c7a70",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "af790314c6e4217b19d1914fe422d18236178d08\tSubhransu S. Bhatt\t2026-04-29T10:26:31+10:00\tTO check",
+        "last_record": "eca4660c4466de962732e7b95d16b3d5b8108537\tSubhransu S. Bhatt\t2026-10-08T17:45:12+11:00\tSweep in the other sessions' changes to tracked files, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/regenerate_dilated_gt_observation_clouds.py",
+      "source_sha256": "bb0c7d086336929f3a47ff3710979952938b24b5890be69c0f2f3c7827805521",
+      "modifications": [],
+      "path": "pipeline/tools/regenerate_dilated_gt_observation_clouds.py",
+      "bytes": 35366,
+      "sha256": "bb0c7d086336929f3a47ff3710979952938b24b5890be69c0f2f3c7827805521",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "last_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/render_topdown_bev_heatmaps.py",
+      "source_sha256": "a10665a020ca2032eccc086d61cfe859748b2d6a2f61e19164e12c9f80749adc",
+      "modifications": [],
+      "path": "pipeline/tools/render_topdown_bev_heatmaps.py",
+      "bytes": 18140,
+      "sha256": "a10665a020ca2032eccc086d61cfe859748b2d6a2f61e19164e12c9f80749adc",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "45177ab8a11d393ff24506f7cfb6ce257866cb3c\tSubhransu S. Bhatt\t2026-05-22T23:50:21+10:00\tAdd final planner package alignment tooling",
+        "last_record": "45177ab8a11d393ff24506f7cfb6ce257866cb3c\tSubhransu S. Bhatt\t2026-05-22T23:50:21+10:00\tAdd final planner package alignment tooling",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/run_representative_study_multigpu.py",
+      "source_sha256": "02b302c230af8b66afdad967a6ddf08c41f429faae8a78558c009360e084929e",
+      "modifications": [],
+      "path": "pipeline/tools/run_representative_study_multigpu.py",
+      "bytes": 21192,
+      "sha256": "02b302c230af8b66afdad967a6ddf08c41f429faae8a78558c009360e084929e",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "611b049999b7633c65f843a05d7111df7993df04\tSubhransu S. Bhatt\t2026-04-30T21:40:57+10:00\tAdd multi-GPU benchmark runner and SLURM scripts for 100-sample study",
+        "last_record": "47aa8d0134024d2bd0a4b4a50a89033aa103c1e5\tSubhransu S. Bhatt\t2026-05-11T18:08:35+10:00\tAdd VLM plausible GT-free scoring workflow",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/strict_sor_clean_ply.py",
+      "source_sha256": "06b60b35b9930566df3f5a2cd4379e1450423aa88e4d51fb2d7a7f276702cfdc",
+      "modifications": [],
+      "path": "pipeline/tools/strict_sor_clean_ply.py",
+      "bytes": 6710,
+      "sha256": "06b60b35b9930566df3f5a2cd4379e1450423aa88e4d51fb2d7a7f276702cfdc",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "last_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/summarize_shared_final_set.py",
+      "source_sha256": "a7b646a8dc9e9efa6b150b07ab6855253c0fee9465ad63365e103cdf905b571c",
+      "modifications": [],
+      "path": "pipeline/tools/summarize_shared_final_set.py",
+      "bytes": 11167,
+      "sha256": "a7b646a8dc9e9efa6b150b07ab6855253c0fee9465ad63365e103cdf905b571c",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "last_record": "7acb43f83681d63eaa5cd876bd043cd872bd522d\tSubhransu S. Bhatt\t2026-10-08T17:45:44+11:00\tSweep in the other sessions' untracked scripts and sources, at the author's word",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/verify_final_gt318_subset.py",
+      "source_sha256": "626126d9ca7ac68f837742de7253c6923028e34209f4ac6b869cf2981f8b5e66",
+      "modifications": [],
+      "path": "pipeline/tools/verify_final_gt318_subset.py",
+      "bytes": 13895,
+      "sha256": "626126d9ca7ac68f837742de7253c6923028e34209f4ac6b869cf2981f8b5e66",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "723c9a45e3f9daf99768690dfbe173e4eb87abbf\tSubhransu S. Bhatt\t2026-05-07T20:11:26+10:00\tFinalize GT-nonempty benchmark verification",
+        "last_record": "6ed445960851385544eea11e03d4fe82edd0440a\tSubhransu S. Bhatt\t2026-05-08T18:02:57+10:00\tresults",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/verify_full_benchmark_contract.py",
+      "source_sha256": "685e0fff5cf098c826bf0500752e6d8fd34bf6aba1a85a607028752f195f7783",
+      "modifications": [],
+      "path": "pipeline/tools/verify_full_benchmark_contract.py",
+      "bytes": 7053,
+      "sha256": "685e0fff5cf098c826bf0500752e6d8fd34bf6aba1a85a607028752f195f7783",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "fdf71870d1d4dc31e26e1baf14ab6014e996ce1a\tSubhransu S. Bhatt\t2026-05-06T23:37:16+10:00\tBuild benchmark recovery and metrics infrastructure",
+        "last_record": "fdf71870d1d4dc31e26e1baf14ab6014e996ce1a\tSubhransu S. Bhatt\t2026-05-06T23:37:16+10:00\tBuild benchmark recovery and metrics infrastructure",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "source_repository": "into_the_unknown",
+      "source_commit": "35722ca42ffe3859633a01c8d3c0ae5e7d5b6048",
+      "source_path": "pipeline/tools/vlm_stage_metrics.py",
+      "source_sha256": "e9be312d4824975e5ec92a7515a243c955dbf0c26d874754e0d60784f6c51f78",
+      "modifications": [],
+      "path": "pipeline/tools/vlm_stage_metrics.py",
+      "bytes": 5230,
+      "sha256": "e9be312d4824975e5ec92a7515a243c955dbf0c26d874754e0d60784f6c51f78",
+      "component": "3D lifting, export, metrics, audits and supporting source",
+      "existing_grant": "Existing root complete leading MIT grant introduced 6e23607; historical Apache grants/attributions retained for inherited portions; no vendor relicensing",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/Apache-2.0-historical-complete.txt",
+        "LICENSES/Apache-historical-joint-attribution.txt",
+        "NOTICE.md"
+      ],
+      "git_attribution_evidence": {
+        "first_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "last_record": "466be9de471591e93fab167e4be1542b650747ec\tSubhransu S. Bhatt\t2026-04-28T19:22:14+10:00\tUpdate .gitignore and expand functionality in multiple scripts",
+        "copyright_lines": []
+      },
+      "attribution_limit": "Commit authorship does not establish exclusive title or relicense vendor portions."
+    },
+    {
+      "origin": "authorized release documentation/notice packaging",
+      "modifications": [
+        "Neutral public source/results/access scope and unresolved provenance/terms/access wording; no private evidence or annotation payload included."
+      ],
+      "path": "results/README.md",
+      "bytes": 1855,
+      "sha256": "935a0de6593d6799b3a9cb7d49843a4d31ef8aeae4eae9bc61abc8fe67e412e3",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "images/ablations/distance_budget_curve.pdf",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "91ff896975d0b8aa06efc904641a59c35480b22c01c095bf7d603c28bfdc8367",
+      "modifications": [],
+      "path": "results/arxiv-v2/images/ablations/distance_budget_curve.pdf",
+      "bytes": 16006,
+      "sha256": "91ff896975d0b8aa06efc904641a59c35480b22c01c095bf7d603c28bfdc8367",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "images/ablations/opr_budget_baselines.pdf",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "63e602a5560aaa2c2a2e256ae02a74f007b7a052fc6e96ca64d38eb736e5afd5",
+      "modifications": [],
+      "path": "results/arxiv-v2/images/ablations/opr_budget_baselines.pdf",
+      "bytes": 33603,
+      "sha256": "63e602a5560aaa2c2a2e256ae02a74f007b7a052fc6e96ca64d38eb736e5afd5",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "images/ablations/opr_budget_by_object_heatmap.pdf",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "437f487c85f597877f842cf096a64e9cea3ff555565b6b2eb186683dbc519792",
+      "modifications": [],
+      "path": "results/arxiv-v2/images/ablations/opr_budget_by_object_heatmap.pdf",
+      "bytes": 17554,
+      "sha256": "437f487c85f597877f842cf096a64e9cea3ff555565b6b2eb186683dbc519792",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "images/ablations/opr_budget_by_scene.pdf",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "7d64e2e9339a293ea6ed32d2db05951dce205bbfe20da2f26e9459329591cca2",
+      "modifications": [],
+      "path": "results/arxiv-v2/images/ablations/opr_budget_by_scene.pdf",
+      "bytes": 14798,
+      "sha256": "7d64e2e9339a293ea6ed32d2db05951dce205bbfe20da2f26e9459329591cca2",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "images/ablations/opr_budget_by_task.pdf",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "8e0c900510dc92df56e84f61cb5d042bb82ef768e3e5df9d55d696ca6c50d5b8",
+      "modifications": [],
+      "path": "results/arxiv-v2/images/ablations/opr_budget_by_task.pdf",
+      "bytes": 12534,
+      "sha256": "8e0c900510dc92df56e84f61cb5d042bb82ef768e3e5df9d55d696ca6c50d5b8",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "images/ablations/opr_budget_thresholds.pdf",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "6b2a6d30e68f87af04ab7fef1b0208f35fae6f28c74b32e86200ea78f28adc44",
+      "modifications": [],
+      "path": "results/arxiv-v2/images/ablations/opr_budget_thresholds.pdf",
+      "bytes": 12222,
+      "sha256": "6b2a6d30e68f87af04ab7fef1b0208f35fae6f28c74b32e86200ea78f28adc44",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "images/ablations/semantic_kl_by_room.pdf",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "ed7ea2da6d2ea9fb8aed808185828a1d48bab28ac830bc0a1b89c0cd76186e45",
+      "modifications": [],
+      "path": "results/arxiv-v2/images/ablations/semantic_kl_by_room.pdf",
+      "bytes": 15696,
+      "sha256": "ed7ea2da6d2ea9fb8aed808185828a1d48bab28ac830bc0a1b89c0cd76186e45",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "images/vlm_study/matterdoor1k_gamma_threshold_study.tikz",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "f857c3204d498a522bb26c070d169ae8a7a8d49798c4ab82c615b1ec362cf3b6",
+      "modifications": [],
+      "path": "results/arxiv-v2/images/vlm_study/matterdoor1k_gamma_threshold_study.tikz",
+      "bytes": 5088,
+      "sha256": "f857c3204d498a522bb26c070d169ae8a7a8d49798c4ab82c615b1ec362cf3b6",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "images/vlm_study/matterdoor1k_vlm_gate_heatmaps.tikz",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "c3014b8fa8846b2b67f63ba294d3fda4ee74b71f4b83010663eb921a01fcac6c",
+      "modifications": [],
+      "path": "results/arxiv-v2/images/vlm_study/matterdoor1k_vlm_gate_heatmaps.tikz",
+      "bytes": 3683,
+      "sha256": "c3014b8fa8846b2b67f63ba294d3fda4ee74b71f4b83010663eb921a01fcac6c",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "main.bib",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "385b89bd492907e5fddaed196cea5599e80cf393520b3f56c8f8d9f86a69a671",
+      "modifications": [],
+      "path": "results/arxiv-v2/main.bib",
+      "bytes": 44754,
+      "sha256": "385b89bd492907e5fddaed196cea5599e80cf393520b3f56c8f8d9f86a69a671",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "notations.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "0240c8a7c10b2bb6e6da6e7031f894a8ecf858898efe8f14b623b3364ab551c2",
+      "modifications": [],
+      "path": "results/arxiv-v2/notations.tex",
+      "bytes": 3232,
+      "sha256": "0240c8a7c10b2bb6e6da6e7031f894a8ecf858898efe8f14b623b3364ab551c2",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "preamble.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "aa419815d553153a7ae4e3fa167eb6caeb7a5a80c66a335daed64e3e904d88db",
+      "modifications": [],
+      "path": "results/arxiv-v2/preamble.tex",
+      "bytes": 1169,
+      "sha256": "aa419815d553153a7ae4e3fa167eb6caeb7a5a80c66a335daed64e3e904d88db",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "sections/baselines.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "6bbe638bd24c0b65903aa7af6ca38faf527472baea3d10e0398bb44157c5d8b5",
+      "modifications": [],
+      "path": "results/arxiv-v2/sections/baselines.tex",
+      "bytes": 1987,
+      "sha256": "6bbe638bd24c0b65903aa7af6ca38faf527472baea3d10e0398bb44157c5d8b5",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "sections/generative-ablations.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "cffcde60043411cf2e6efc3a4624a2dee97f6cba944aaa5e2e94be538b3c3a9c",
+      "modifications": [],
+      "path": "results/arxiv-v2/sections/generative-ablations.tex",
+      "bytes": 3733,
+      "sha256": "cffcde60043411cf2e6efc3a4624a2dee97f6cba944aaa5e2e94be538b3c3a9c",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "sections/metrics.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "31a367960dee5e1d585c00013c6595b30f8f0ed653c0b3dc313aa31da9115598",
+      "modifications": [],
+      "path": "results/arxiv-v2/sections/metrics.tex",
+      "bytes": 2421,
+      "sha256": "31a367960dee5e1d585c00013c6595b30f8f0ed653c0b3dc313aa31da9115598",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "sections/planning_baseline_ablations.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "fbaad9f6ccbc42bb0db1fef7fb1460c0658da3eebb0d895ebb3542f722d4d5ac",
+      "modifications": [],
+      "path": "results/arxiv-v2/sections/planning_baseline_ablations.tex",
+      "bytes": 13915,
+      "sha256": "fbaad9f6ccbc42bb0db1fef7fb1460c0658da3eebb0d895ebb3542f722d4d5ac",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "sections/planning_metrics.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "c596ef2d8c5f1d8720172738c0c7ad35b4e5464627c84803d9d4c4fa03ce556e",
+      "modifications": [],
+      "path": "results/arxiv-v2/sections/planning_metrics.tex",
+      "bytes": 1481,
+      "sha256": "c596ef2d8c5f1d8720172738c0c7ad35b4e5464627c84803d9d4c4fa03ce556e",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "sections/planning_results.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "af895df0505c95775bb92db99434c78af8baa785e6a48dd5cb891b3128d0f4f0",
+      "modifications": [],
+      "path": "results/arxiv-v2/sections/planning_results.tex",
+      "bytes": 981,
+      "sha256": "af895df0505c95775bb92db99434c78af8baa785e6a48dd5cb891b3128d0f4f0",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "sections/result_tables_current.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "c915debda23f8ca0d4acb2df68f1049f44236167a3266f45538c3b69e32fb85c",
+      "modifications": [],
+      "path": "results/arxiv-v2/sections/result_tables_current.tex",
+      "bytes": 2173,
+      "sha256": "c915debda23f8ca0d4acb2df68f1049f44236167a3266f45538c3b69e32fb85c",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "sections/result_tables_support.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "50470994772c9c1a2f5e49c790a49bbe3155d03001f1dbb4348f615e2f471064",
+      "modifications": [],
+      "path": "results/arxiv-v2/sections/result_tables_support.tex",
+      "bytes": 21624,
+      "sha256": "50470994772c9c1a2f5e49c790a49bbe3155d03001f1dbb4348f615e2f471064",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "sections/results.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "dab12e9dd72555a4546ac61bd2c2f4b2761f9f1f711db472c11500f4fc57b4ab",
+      "modifications": [],
+      "path": "results/arxiv-v2/sections/results.tex",
+      "bytes": 2764,
+      "sha256": "dab12e9dd72555a4546ac61bd2c2f4b2761f9f1f711db472c11500f4fc57b4ab",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "source_url": "https://arxiv.org/src/2510.11014v2",
+      "source_path": "sections/vlm_study.tex",
+      "source_archive_sha256": "97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6",
+      "source_sha256": "4d921ebb7625d2f88a0095143375c5fc9e0ec78c2b020895efe7b5fc95a63be4",
+      "modifications": [],
+      "path": "results/arxiv-v2/sections/vlm_study.tex",
+      "bytes": 6192,
+      "sha256": "4d921ebb7625d2f88a0095143375c5fc9e0ec78c2b020895efe7b5fc95a63be4",
+      "component": "Published arXiv v2 results and interpretation sources",
+      "existing_grant": "CC-BY-4.0 paper grant; underlying dataset rights not licensed",
+      "applicable_notices": [
+        "results/README.md",
+        "https://creativecommons.org/licenses/by/4.0/",
+        "https://arxiv.org/abs/2510.11014v2"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [],
+      "path": "tools/check_release.py",
+      "bytes": 3942,
+      "sha256": "c1df3ce20a6b323389372102c70fcee6197f9a69aa742795dd60d91a56c730df",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [],
+      "path": "tools/reconstruct_crops.py",
+      "bytes": 2470,
+      "sha256": "d2a1b68fb9c365f8bac1c99ab338559e5823420d3232d5b684730d4671c161c5",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "authorized release documentation/notice packaging",
+      "modifications": [],
+      "path": "tools/smoke_geometry_export.py",
+      "bytes": 1944,
+      "sha256": "c0e871a7ba317d9fbbf3e26cdb2802b61911adf7f747fad443a1c2ec6f071286",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "release-preparation authoring, 2026-12-20",
+      "modifications": [],
+      "path": "tools/verify_local_dataset.py",
+      "bytes": 2096,
+      "sha256": "e2b531805f1d9214fcacd5ef2be34772697b43d8936d039e0b15ac671ef1b24f",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    }
+  ],
+  "hygiene_policy": "Exclude incidental OS/editor/cache/backup artifacts; all scientific source unchanged."
+}

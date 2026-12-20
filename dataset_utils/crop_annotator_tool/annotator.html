@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crop Annotator</title>
+  <style>
+    /* ── Reset & Base ─────────────────────────── */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box
+    }
+
+    html,
+    body {
+      height: 100%;
+      overflow: hidden
+    }
+
+    body {
+      background: #0f172a;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif
+    }
+
+    #app {
+      display: flex;
+      flex-direction: column;
+      height: 100vh
+    }
+
+    /* ── Topbar ───────────────────────────────── */
+    #topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 16px;
+      background: #1e293b;
+      border-bottom: 1px solid #334155;
+      flex-shrink: 0
+    }
+
+    #topbar h1 {
+      font-size: 16px;
+      font-weight: 700;
+      white-space: nowrap
+    }
+
+    #topbar .info {
+      font-size: 12px;
+      color: #94a3b8;
+      text-align: right;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      max-width: 70%
+    }
+
+    /* ── Toolbar ──────────────────────────────── */
+    #toolbar {
+      display: flex;
+      gap: 6px;
+      padding: 7px 16px;
+      background: #1e293b;
+      border-bottom: 1px solid #334155;
+      flex-shrink: 0;
+      align-items: center;
+      flex-wrap: wrap
+    }
+
+    #toolbar button {
+      background: #334155;
+      color: #e2e8f0;
+      border: 1px solid #475569;
+      padding: 5px 12px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 500;
+      transition: background .15s;
+      white-space: nowrap
+    }
+
+    #toolbar button:hover {
+      background: #475569
+    }
+
+    #toolbar button:disabled {
+      opacity: .35;
+      cursor: not-allowed
+    }
+
+    #toolbar button.accept {
+      background: #16a34a;
+      border-color: #16a34a
+    }
+
+    #toolbar button.accept:hover:not(:disabled) {
+      background: #15803d
+    }
+
+    #toolbar button.reject {
+      background: #dc2626;
+      border-color: #dc2626
+    }
+
+    #toolbar button.reject:hover {
+      background: #b91c1c
+    }
+
+    #toolbar button.reset {
+      background: #d97706;
+      border-color: #d97706
+    }
+
+    #toolbar button.reset:hover {
+      background: #b45309
+    }
+
+    #toolbar button.export {
+      background: #2563eb;
+      border-color: #2563eb;
+      font-weight: 600
+    }
+
+    #toolbar button.export:hover:not(:disabled) {
+      background: #1d4ed8
+    }
+
+    .sep {
+      width: 1px;
+      height: 22px;
+      background: #475569;
+      flex-shrink: 0
+    }
+
+    #counter {
+      font-size: 12px;
+      color: #94a3b8;
+      white-space: nowrap
+    }
+
+    #counter {
+      font-weight: 500
+    }
+
+    .status-badge {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+      text-transform: uppercase
+    }
+
+    .status-badge.accepted {
+      background: #16a34a;
+      color: #fff
+    }
+
+    .status-badge.rejected {
+      background: #dc2626;
+      color: #fff
+    }
+
+    .status-badge.pending {
+      background: #475569;
+      color: #cbd5e1
+    }
+
+    /* ── Progress Bar ─────────────────────────── */
+    #progress-wrap {
+      height: 3px;
+      background: #1e293b;
+      flex-shrink: 0
+    }
+
+    #progress-fill {
+      height: 100%;
+      background: #22c55e;
+      transition: width .2s;
+      width: 0
+    }
+
+    /* ── Main Layout ──────────────────────────── */
+    #main {
+      flex: 1;
+      display: flex;
+      overflow: hidden
+    }
+
+    /* ── Sidebar ──────────────────────────────── */
+    #sidebar-container {
+      width: 250px;
+      display: flex;
+      flex-direction: column;
+      flex-shrink: 0;
+      background: #1e293b;
+      border-right: 1px solid #334155
+    }
+
+    #sidebar-filters {
+      display: flex;
+      gap: 2px;
+      padding: 4px;
+      flex-shrink: 0;
+      border-bottom: 1px solid #334155
+    }
+
+    #sidebar-filters button {
+      flex: 1;
+      background: transparent;
+      color: #64748b;
+      border: 1px solid transparent;
+      padding: 3px 2px;
+      font-size: 10px;
+      border-radius: 3px;
+      cursor: pointer;
+      transition: all .15s;
+      white-space: nowrap
+    }
+
+    #sidebar-filters button:hover {
+      background: #334155;
+      color: #e2e8f0
+    }
+
+    #sidebar-filters button.active {
+      background: #334155;
+      color: #e2e8f0;
+      border-color: #475569
+    }
+
+    #sidebar {
+      flex: 1;
+      overflow-y: auto;
+      position: relative
+    }
+
+    #sidebar-inner {
+      position: relative
+    }
+
+    .thumb {
+      padding: 5px 8px;
+      cursor: pointer;
+      border-bottom: 1px solid #1a2332;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      transition: background .1s;
+      position: absolute;
+      left: 0;
+      right: 0
+    }
+
+    .thumb:hover {
+      background: #334155
+    }
+
+    .thumb.active {
+      background: #1e3a5f;
+      border-left: 3px solid #3b82f6
+    }
+
+    .thumb.accepted {
+      color: #4ade80
+    }
+
+    .thumb.rejected {
+      color: #f87171
+    }
+
+    .thumb.pending {
+      color: #94a3b8
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0
+    }
+
+    .dot.none {
+      background: #475569
+    }
+
+    .dot.accepted {
+      background: #22c55e
+    }
+
+    .dot.rejected {
+      background: #ef4444
+    }
+
+    .thumb-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap
+    }
+
+    /* ── Canvas Area ──────────────────────────── */
+    #canvas-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      position: relative;
+      overflow: hidden
+    }
+
+    #canvas {
+      max-width: 100%;
+      max-height: 100%;
+      cursor: crosshair;
+      border: 1px solid #334155;
+      border-radius: 4px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, .3);
+      object-fit: contain
+    }
+
+    .placeholder {
+      color: #64748b;
+      font-size: 18px;
+      text-align: center
+    }
+
+    /* ── Jump Input ───────────────────────────── */
+    #jump-input {
+      width: 60px;
+      background: #0f172a;
+      border: 1px solid #475569;
+      color: #e2e8f0;
+      padding: 3px 6px;
+      border-radius: 4px;
+      font-size: 12px;
+      text-align: center
+    }
+
+    #jump-input:focus {
+      outline: none;
+      border-color: #3b82f6
+    }
+
+    /* ── Overlays ─────────────────────────────── */
+    #crop-info {
+      position: absolute;
+      bottom: 16px;
+      right: 16px;
+      background: #1e293bdd;
+      padding: 7px 12px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-family: 'JetBrains Mono', monospace;
+      color: #94a3b8;
+      pointer-events: none
+    }
+
+    #crop-info .val {
+      color: #38bdf8;
+      font-weight: 600
+    }
+
+    #help-bar {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      background: #1e293bdd;
+      padding: 5px 10px;
+      border-radius: 6px;
+      font-size: 11px;
+      color: #64748b;
+      pointer-events: none
+    }
+
+    #help-bar kbd {
+      background: #334155;
+      padding: 1px 5px;
+      border-radius: 3px;
+      font-size: 10px;
+      color: #e2e8f0
+    }
+
+    #save-indicator {
+      position: absolute;
+      top: 8px;
+      right: 16px;
+      font-size: 11px;
+      color: #94a3b8;
+      opacity: 0;
+      transition: opacity .3s
+    }
+
+    #save-indicator.show {
+      opacity: 1
+    }
+  </style>
+</head>
+
+<body>
+  <div id="app">
+    <!-- Topbar -->
+    <div id="topbar">
+      <h1>Crop Annotator</h1>
+      <span class="info" id="topbar-info">Loading…</span>
+    </div>
+
+    <!-- Toolbar -->
+    <div id="toolbar">
+      <button id="btn-prev" title="Previous (← or A)">◀ Prev</button>
+      <button id="btn-next" title="Next (→ or D)">Next ▶</button>
+      <button id="btn-pending" title="Next pending (N)">⏭ Pending</button>
+      <span class="sep"></span>
+      <input id="jump-input" type="text" placeholder="#" title="Jump to image number (Enter to go)">
+      <span class="sep"></span>
+      <button id="btn-accept" class="accept" title="Accept crop (Enter)" disabled>✓ Accept</button>
+      <button id="btn-reject" class="reject" title="Reject image (R)">✗ Reject</button>
+      <button id="btn-reset" class="reset" title="Reset annotation (Backspace)">↺ Reset</button>
+      <button id="btn-clear" title="Clear crop (C)" disabled>Clear</button>
+      <span class="sep"></span>
+      <button id="btn-export" class="export" title="Export accepted annotations" disabled>⬇ Export (0)</button>
+      <span class="sep"></span>
+      <span id="counter"></span>
+      <span id="status-badge" class="status-badge pending">pending</span>
+    </div>
+
+    <!-- Progress bar -->
+    <div id="progress-wrap">
+      <div id="progress-fill"></div>
+    </div>
+
+    <!-- Main area -->
+    <div id="main">
+      <!-- Sidebar -->
+      <div id="sidebar-container">
+        <div id="sidebar-filters"></div>
+        <div id="sidebar">
+          <div id="sidebar-inner"></div>
+        </div>
+      </div>
+      <!-- Canvas -->
+      <div id="canvas-area">
+        <canvas id="canvas"></canvas>
+        <div id="crop-info">xyxy: <span class="val" id="crop-val">—</span></div>
+        <div id="help-bar">
+          <kbd>←</kbd><kbd>→</kbd> navigate · <kbd>N</kbd> next pending · Draw → <kbd>Enter</kbd> accept · <kbd>R</kbd>
+          reject · <kbd>C</kbd> clear · <kbd>Backspace</kbd> reset
+        </div>
+        <div id="save-indicator">saved ✓</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ═══════════════════════════════════════════════════════════════
+       CONSTANTS
+       ═══════════════════════════════════════════════════════════════ */
+    // No target cap — accept as many as pass quality review
+    const ITEM_H = 28;
+    const SIDEBAR_BUF = 30;
+    const CACHE_MAX = 50;
+
+    /* ═══════════════════════════════════════════════════════════════
+       STATE
+       ═══════════════════════════════════════════════════════════════ */
+    let files = [];
+    let curIdx = 0;
+    let annotations = {};   // { fname: { status, crop_xyxy, img_w, img_h } }
+    let cropArea = null;     // { x, y, w, h } in image coords
+    let imgW = 0, imgH = 0;
+    let isDragging = false;
+    let dragMode = 'create'; // 'create' | 'move' | 'resize-tl' | 'resize-tr' | 'resize-bl' | 'resize-br' | 'resize-t' | 'resize-b' | 'resize-l' | 'resize-r'
+    let dragStart = { x: 0, y: 0 };
+    let dragCropSnap = null;  // snapshot of cropArea at drag start
+    let sideFilter = 'all';
+    let filteredIdx = [];
+    let idxToFilteredPos = new Map();
+    let currentImg = new Image();
+
+    // Image cache (LRU)
+    const imgCache = {};
+    const cacheOrder = [];
+
+    // Auto-save
+    let saveTimer = null;
+    let dirty = false;
+
+    // Cached stats (recomputed on annotation change)
+    let cachedAcc = 0, cachedRej = 0, cachedPen = 0, cachedBldgs = 0;
+    function recomputeStats() {
+      let acc = 0, rej = 0;
+      const bldgs = new Set();
+      for (const f of files) {
+        const a = annotations[f];
+        if (!a) continue;
+        if (a.status === 'accepted') { acc++; const s = f.indexOf('_'); bldgs.add(s > 0 ? f.substring(0, s) : f); }
+        else if (a.status === 'rejected') rej++;
+      }
+      cachedAcc = acc; cachedRej = rej; cachedPen = files.length - acc - rej; cachedBldgs = bldgs.size;
+    }
+
+    /* ═══════════════════════════════════════════════════════════════
+       DOM REFS
+       ═══════════════════════════════════════════════════════════════ */
+    const $ = id => document.getElementById(id);
+    const canvas = $('canvas');
+    const ctx = canvas.getContext('2d');
+    const sidebar = $('sidebar');
+    const sideInner = $('sidebar-inner');
+
+    /* ═══════════════════════════════════════════════════════════════
+       API
+       ═══════════════════════════════════════════════════════════════ */
+    async function apiGet(url) {
+      const r = await fetch(url);
+      return r.json();
+    }
+    async function apiPost(url, data) {
+      const r = await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+      });
+      return r.json();
+    }
+
+    /* ═══════════════════════════════════════════════════════════════
+       IMAGE LOADING
+       ═══════════════════════════════════════════════════════════════ */
+    function cacheImg(fname, img) {
+      if (imgCache[fname]) return;
+      imgCache[fname] = img;
+      cacheOrder.push(fname);
+      while (cacheOrder.length > CACHE_MAX) {
+        delete imgCache[cacheOrder.shift()];
+      }
+    }
+
+    function fetchImg(fname) {
+      return new Promise(resolve => {
+        if (imgCache[fname]) { resolve(imgCache[fname]); return; }
+        const img = new Image();
+        img.onload = () => { cacheImg(fname, img); resolve(img); };
+        img.onerror = () => resolve(null);
+        img.src = '/api/image/' + encodeURIComponent(fname);
+      });
+    }
+
+    async function loadImage(idx) {
+      if (!files.length) return;
+      const fname = files[idx];
+
+      // Restore crop
+      const ann = annotations[fname];
+      if (ann && ann.crop_xyxy) {
+        const [x1, y1, x2, y2] = ann.crop_xyxy;
+        cropArea = { x: x1, y: y1, w: x2 - x1, h: y2 - y1 };
+      } else {
+        cropArea = null;
+      }
+
+      const img = await fetchImg(fname);
+      if (!img || curIdx !== idx) return;  // stale
+      currentImg = img;
+      imgW = img.naturalWidth;
+      imgH = img.naturalHeight;
+      canvas.width = imgW;
+      canvas.height = imgH;
+      draw();
+      updateUI();
+
+      // Prefetch next 3
+      for (let d = 1; d <= 3; d++) {
+        const ni = idx + d;
+        if (ni < files.length && !imgCache[files[ni]]) fetchImg(files[ni]);
+      }
+    }
+
+    /* ═══════════════════════════════════════════════════════════════
+       CANVAS DRAWING
+       ═══════════════════════════════════════════════════════════════ */
+    function draw() {
+      if (!currentImg.complete || !imgW) return;
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      ctx.drawImage(currentImg, 0, 0);
+
+      if (cropArea && cropArea.w > 2 && cropArea.h > 2) {
+        // Dark overlay
+        ctx.fillStyle = 'rgba(0,0,0,0.45)';
+        ctx.fillRect(0, 0, imgW, imgH);
+        // Bright crop region
+        ctx.drawImage(currentImg, cropArea.x, cropArea.y, cropArea.w, cropArea.h,
+          cropArea.x, cropArea.y, cropArea.w, cropArea.h);
+        // Dashed border
+        ctx.save();
+        ctx.strokeStyle = '#00c6ff';
+        ctx.lineWidth = 2.5;
+        ctx.setLineDash([6, 4]);
+        ctx.strokeRect(cropArea.x, cropArea.y, cropArea.w, cropArea.h);
+        ctx.setLineDash([]);
+        // Corner handles
+        const hs = 6;
+        ctx.fillStyle = '#00c6ff';
+        [[cropArea.x, cropArea.y],
+        [cropArea.x + cropArea.w, cropArea.y],
+        [cropArea.x, cropArea.y + cropArea.h],
+        [cropArea.x + cropArea.w, cropArea.y + cropArea.h]].forEach(([cx, cy]) => {
+          ctx.fillRect(cx - hs / 2, cy - hs / 2, hs, hs);
+        });
+        ctx.restore();
+      }
+    }
+
+    /* ═══════════════════════════════════════════════════════════════
+       MOUSE HANDLERS
+       ═══════════════════════════════════════════════════════════════ */
+    const HANDLE = 10; // resize handle hit zone in image pixels
+
+    function mousePos(e) {
+      const r = canvas.getBoundingClientRect();
+      return {
+        x: (e.clientX - r.left) * (canvas.width / r.width),
+        y: (e.clientY - r.top) * (canvas.height / r.height),
+      };
+    }
+
+    function insideCrop(p) {
+      return cropArea && p.x >= cropArea.x && p.x <= cropArea.x + cropArea.w &&
+        p.y >= cropArea.y && p.y <= cropArea.y + cropArea.h;
+    }
+
+    function hitTestHandle(p) {
+      if (!cropArea || cropArea.w < 10 || cropArea.h < 10) return null;
+      const c = cropArea;
+      const atL = Math.abs(p.x - c.x) < HANDLE;
+      const atR = Math.abs(p.x - (c.x + c.w)) < HANDLE;
+      const atT = Math.abs(p.y - c.y) < HANDLE;
+      const atB = Math.abs(p.y - (c.y + c.h)) < HANDLE;
+      // Corners first
+      if (atT && atL) return 'resize-tl';
+      if (atT && atR) return 'resize-tr';
+      if (atB && atL) return 'resize-bl';
+      if (atB && atR) return 'resize-br';
+      // Edges (must be within crop bounds on the other axis)
+      const inX = p.x >= c.x - HANDLE && p.x <= c.x + c.w + HANDLE;
+      const inY = p.y >= c.y - HANDLE && p.y <= c.y + c.h + HANDLE;
+      if (atT && inX) return 'resize-t';
+      if (atB && inX) return 'resize-b';
+      if (atL && inY) return 'resize-l';
+      if (atR && inY) return 'resize-r';
+      return null;
+    }
+
+    const CURSOR_MAP = {
+      'resize-tl': 'nwse-resize', 'resize-br': 'nwse-resize',
+      'resize-tr': 'nesw-resize', 'resize-bl': 'nesw-resize',
+      'resize-t': 'ns-resize', 'resize-b': 'ns-resize',
+      'resize-l': 'ew-resize', 'resize-r': 'ew-resize',
+      'move': 'move', 'create': 'crosshair',
+    };
+
+    canvas.addEventListener('mousedown', e => {
+      if (!imgW) return;
+      const p = mousePos(e);
+      isDragging = true;
+
+      // Check resize handles first
+      const handle = hitTestHandle(p);
+      if (handle) {
+        dragMode = handle;
+        dragStart = p;
+        dragCropSnap = { ...cropArea };
+        return;
+      }
+      if (cropArea && insideCrop(p)) {
+        dragMode = 'move';
+        dragStart = { x: p.x - cropArea.x, y: p.y - cropArea.y };
+        dragCropSnap = { ...cropArea };
+      } else {
+        dragMode = 'create';
+        dragStart = p;
+        cropArea = { x: p.x, y: p.y, w: 0, h: 0 };
+        dragCropSnap = null;
+      }
+    });
+
+    canvas.addEventListener('mousemove', e => {
+      if (!imgW) return;
+      const p = mousePos(e);
+
+      // Cursor
+      if (!isDragging) {
+        const h = hitTestHandle(p);
+        canvas.style.cursor = h ? CURSOR_MAP[h] : (insideCrop(p) ? 'move' : 'crosshair');
+      } else {
+        canvas.style.cursor = CURSOR_MAP[dragMode] || 'crosshair';
+      }
+      if (!isDragging) return;
+
+      const dx = p.x - dragStart.x;
+      const dy = p.y - dragStart.y;
+
+      if (dragMode === 'move' && cropArea) {
+        cropArea.x = Math.max(0, Math.min(p.x - dragStart.x, imgW - cropArea.w));
+        cropArea.y = Math.max(0, Math.min(p.y - dragStart.y, imgH - cropArea.h));
+      } else if (dragMode === 'create') {
+        const x0 = Math.max(0, Math.min(dragStart.x, p.x));
+        const y0 = Math.max(0, Math.min(dragStart.y, p.y));
+        cropArea = {
+          x: x0, y: y0,
+          w: Math.min(Math.abs(p.x - dragStart.x), imgW - x0),
+          h: Math.min(Math.abs(p.y - dragStart.y), imgH - y0),
+        };
+      } else if (dragMode.startsWith('resize-') && dragCropSnap) {
+        // Edge/corner resize
+        const s = dragCropSnap;
+        let nx = s.x, ny = s.y, nw = s.w, nh = s.h;
+        if (dragMode.includes('l')) { nx = Math.max(0, Math.min(s.x + dx, s.x + s.w - 20)); nw = s.w - (nx - s.x); }
+        if (dragMode.includes('r')) { nw = Math.max(20, Math.min(s.w + dx, imgW - s.x)); }
+        if (dragMode.includes('t')) { ny = Math.max(0, Math.min(s.y + dy, s.y + s.h - 20)); nh = s.h - (ny - s.y); }
+        if (dragMode.includes('b')) { nh = Math.max(20, Math.min(s.h + dy, imgH - s.y)); }
+        cropArea = { x: nx, y: ny, w: nw, h: nh };
+      }
+      draw();
+      updateCropInfo();
+    });
+
+    canvas.addEventListener('mouseup', () => { isDragging = false; dragCropSnap = null; updateUI(); });
+    canvas.addEventListener('mouseleave', () => { isDragging = false; dragCropSnap = null; });
+
+    /* ═══════════════════════════════════════════════════════════════
+       ACTIONS
+       ═══════════════════════════════════════════════════════════════ */
+    function acceptCurrent() {
+      if (!cropArea || cropArea.w < 5 || cropArea.h < 5) return;
+      const fname = files[curIdx];
+      const x1 = Math.round(Math.max(0, cropArea.x));
+      const y1 = Math.round(Math.max(0, cropArea.y));
+      const x2 = Math.round(Math.min(cropArea.x + cropArea.w, imgW));
+      const y2 = Math.round(Math.min(cropArea.y + cropArea.h, imgH));
+      annotations[fname] = { status: 'accepted', crop_xyxy: [x1, y1, x2, y2], img_w: imgW, img_h: imgH };
+      recomputeStats();
+      scheduleSave();
+      goNext();
+    }
+
+    function rejectCurrent() {
+      const fname = files[curIdx];
+      annotations[fname] = { status: 'rejected', crop_xyxy: null };
+      cropArea = null;
+      recomputeStats();
+      scheduleSave();
+      goNext();
+    }
+
+    function resetCurrent() {
+      const fname = files[curIdx];
+      delete annotations[fname];
+      cropArea = null;
+      recomputeStats();
+      scheduleSave();
+      draw();
+      updateUI();
+    }
+
+    function clearCrop() {
+      cropArea = null;
+      isDragging = false;
+      draw();
+      updateUI();
+    }
+
+    /* ═══════════════════════════════════════════════════════════════
+       NAVIGATION
+       ═══════════════════════════════════════════════════════════════ */
+    function goNext() { if (curIdx < files.length - 1) { curIdx++; loadImage(curIdx); } }
+    function goPrev() { if (curIdx > 0) { curIdx--; loadImage(curIdx); } }
+    function jumpTo(i) { if (i >= 0 && i < files.length && i !== curIdx) { curIdx = i; loadImage(curIdx); } }
+
+    function goNextPending() {
+      for (let i = curIdx + 1; i < files.length; i++) {
+        if (!annotations[files[i]]) { jumpTo(i); return; }
+      }
+      for (let i = 0; i < curIdx; i++) {
+        if (!annotations[files[i]]) { jumpTo(i); return; }
+      }
+    }
+
+    /* ═══════════════════════════════════════════════════════════════
+       AUTO-SAVE
+       ═══════════════════════════════════════════════════════════════ */
+    function scheduleSave() {
+      dirty = true;
+      if (saveTimer) clearTimeout(saveTimer);
+      saveTimer = setTimeout(doSave, 800);
+    }
+
+    async function doSave() {
+      if (!dirty) return;
+      dirty = false;
+      await apiPost('/api/progress', annotations);
+      const el = $('save-indicator');
+      el.classList.add('show');
+      setTimeout(() => el.classList.remove('show'), 1200);
+    }
+
+    /* ═══════════════════════════════════════════════════════════════
+       EXPORT
+       ═══════════════════════════════════════════════════════════════ */
+    async function doExport() {
+      const out = [];
+      for (const fname of files) {
+        const ann = annotations[fname];
+        if (!ann || ann.status !== 'accepted' || !ann.crop_xyxy) continue;
+        const [x1, y1, x2, y2] = ann.crop_xyxy;
+        const stem = fname.replace(/\.png$/i, '');
+        const sep = stem.indexOf('_');
+        out.push({
+          image_id: stem,
+          file: fname,
+          building_id: sep > 0 ? stem.substring(0, sep) : stem,
+          panorama_id: sep > 0 ? stem.substring(sep + 1) : '',
+          crop_xyxy: [x1, y1, x2, y2],
+          crop_xywh: [x1, y1, x2 - x1, y2 - y1],
+          image_width: ann.img_w || null,
+          image_height: ann.img_h || null,
+        });
+      }
+      const res = await apiPost('/api/export', out);
+      alert('Exported ' + out.length + ' annotations to:\n' + res.saved);
+    }
+
+    /* ═══════════════════════════════════════════════════════════════
+       SIDEBAR
+       ═══════════════════════════════════════════════════════════════ */
+    function computeFilteredIdx() {
+      if (sideFilter === 'all') {
+        filteredIdx = files.map((_, i) => i);
+      } else {
+        filteredIdx = [];
+        for (let i = 0; i < files.length; i++) {
+          const ann = annotations[files[i]];
+          const st = ann ? ann.status : 'pending';
+          if (st === sideFilter || (sideFilter === 'pending' && !ann)) filteredIdx.push(i);
+        }
+      }
+      // Build reverse index for O(1) lookup
+      idxToFilteredPos = new Map();
+      for (let vi = 0; vi < filteredIdx.length; vi++) idxToFilteredPos.set(filteredIdx[vi], vi);
+    }
+
+    let sidebarRaf = null;
+    function renderSidebar() {
+      if (sidebarRaf) return;
+      sidebarRaf = requestAnimationFrame(() => {
+        sidebarRaf = null;
+        _renderSidebar();
+      });
+    }
+
+    function _renderSidebar() {
+      const total = filteredIdx.length;
+      sideInner.style.height = total * ITEM_H + 'px';
+
+      const scrollTop = sidebar.scrollTop;
+      const viewH = sidebar.clientHeight;
+      const startVis = Math.max(0, Math.floor(scrollTop / ITEM_H) - SIDEBAR_BUF);
+      const endVis = Math.min(total, Math.ceil((scrollTop + viewH) / ITEM_H) + SIDEBAR_BUF);
+
+      // Build HTML string for speed
+      let html = '';
+      for (let vi = startVis; vi < endVis; vi++) {
+        const i = filteredIdx[vi];
+        const fname = files[i];
+        const ann = annotations[fname];
+        const st = ann ? ann.status : 'pending';
+        const active = i === curIdx ? ' active' : '';
+        html += `<div class="thumb${active} ${st}" style="top:${vi * ITEM_H}px;height:${ITEM_H}px" data-idx="${i}">` +
+          `<span class="dot ${ann ? st : 'none'}"></span>` +
+          `<span class="thumb-name">${i + 1}. ${fname.length > 28 ? fname.substring(0, 28) + '…' : fname}</span></div>`;
+      }
+      sideInner.innerHTML = html;
+
+      // Ensure active item is visible
+      const activeVi = idxToFilteredPos.get(curIdx);
+      if (activeVi !== undefined) {
+        const top = activeVi * ITEM_H;
+        if (top < scrollTop || top + ITEM_H > scrollTop + viewH) {
+          sidebar.scrollTop = Math.max(0, top - viewH / 2);
+        }
+      }
+    }
+
+    // Sidebar click delegation
+    sideInner.addEventListener('click', e => {
+      const el = e.target.closest('.thumb');
+      if (el) jumpTo(parseInt(el.dataset.idx, 10));
+    });
+
+    sidebar.addEventListener('scroll', renderSidebar);
+
+    // Sidebar filter buttons
+    function renderFilterButtons() {
+      const btns = [
+        ['all', 'All (' + files.length + ')'],
+        ['pending', '⏳ ' + cachedPen],
+        ['accepted', '✅ ' + cachedAcc],
+        ['rejected', '❌ ' + cachedRej],
+      ];
+      const container = $('sidebar-filters');
+      container.innerHTML = btns.map(([key, label]) =>
+        `<button data-filter="${key}" class="${sideFilter === key ? 'active' : ''}">${label}</button>`
+      ).join('');
+    }
+
+    $('sidebar-filters').addEventListener('click', e => {
+      const btn = e.target.closest('button');
+      if (!btn) return;
+      sideFilter = btn.dataset.filter;
+      computeFilteredIdx();
+      renderFilterButtons();
+      renderSidebar();
+    });
+
+    /* ═══════════════════════════════════════════════════════════════
+       UI UPDATE
+       ═══════════════════════════════════════════════════════════════ */
+    function updateUI() {
+      const fname = files[curIdx] || '';
+      const ann = annotations[fname];
+      const status = ann ? ann.status : 'pending';
+
+      // Topbar
+      const stem = fname.replace(/\.png$/i, '');
+      const sep = stem.indexOf('_');
+      const bldg = sep > 0 ? stem.substring(0, sep) : stem;
+      $('topbar-info').textContent = files.length
+        ? `${curIdx + 1}/${files.length}  —  ${fname}  (${imgW}×${imgH})  —  Building: ${bldg}`
+        : 'No images loaded';
+
+      // Status badge
+      const badge = $('status-badge');
+      badge.textContent = status;
+      badge.className = 'status-badge ' + status;
+
+      // Counter (use cached stats)
+      $('counter').innerHTML = `✅ ${cachedAcc} accepted · ❌ ${cachedRej} rejected · ⏳ ${cachedPen} pending · 🏢 ${cachedBldgs} buildings`;
+
+      // Progress bar
+      const pct = files.length > 0 ? ((cachedAcc + cachedRej) / files.length * 100) : 0;
+      $('progress-fill').style.width = pct + '%';
+      $('progress-fill').style.background = '#22c55e';
+
+      // Buttons
+      const hasCrop = cropArea && cropArea.w >= 5 && cropArea.h >= 5;
+      $('btn-accept').disabled = !hasCrop;
+      $('btn-clear').disabled = !cropArea;
+      $('btn-prev').disabled = curIdx === 0;
+      $('btn-next').disabled = curIdx >= files.length - 1;
+      $('btn-export').disabled = cachedAcc === 0;
+      $('btn-export').textContent = '⬇ Export (' + cachedAcc + ')';
+
+      // Crop info
+      updateCropInfo();
+
+      // Sidebar
+      computeFilteredIdx();
+      renderFilterButtons();
+      renderSidebar();
+    }
+
+    function updateCropInfo() {
+      if (cropArea && cropArea.w > 2 && cropArea.h > 2) {
+        const x1 = Math.round(cropArea.x), y1 = Math.round(cropArea.y);
+        const x2 = Math.round(cropArea.x + cropArea.w), y2 = Math.round(cropArea.y + cropArea.h);
+        $('crop-val').textContent = `[${x1}, ${y1}, ${x2}, ${y2}]  (${x2 - x1}×${y2 - y1})`;
+      } else {
+        $('crop-val').textContent = '—';
+      }
+    }
+
+    /* ═══════════════════════════════════════════════════════════════
+       KEYBOARD
+       ═══════════════════════════════════════════════════════════════ */
+    document.addEventListener('keydown', e => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.tagName === 'SELECT') return;
+      if (['ArrowLeft', 'ArrowRight', 'Enter', 'Backspace'].includes(e.key)) e.preventDefault();
+
+      switch (e.key) {
+        case 'ArrowRight': case 'd': goNext(); break;
+        case 'ArrowLeft': case 'a': goPrev(); break;
+        case 'Enter': acceptCurrent(); break;
+        case 'r': case 'R': rejectCurrent(); break;
+        case 'c': case 'C': clearCrop(); break;
+        case 'Backspace': resetCurrent(); break;
+        case 'n': case 'N': goNextPending(); break;
+      }
+    });
+
+    /* ═══════════════════════════════════════════════════════════════
+       TOOLBAR BUTTONS
+       ═══════════════════════════════════════════════════════════════ */
+    $('btn-prev').onclick = goPrev;
+    $('btn-next').onclick = goNext;
+    $('btn-pending').onclick = goNextPending;
+    $('btn-accept').onclick = acceptCurrent;
+    $('btn-reject').onclick = rejectCurrent;
+    $('btn-reset').onclick = resetCurrent;
+    $('btn-clear').onclick = clearCrop;
+    $('btn-export').onclick = doExport;
+
+    // Jump-to input
+    const jumpInput = $('jump-input');
+    jumpInput.addEventListener('keydown', e => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        const n = parseInt(jumpInput.value, 10);
+        if (n >= 1 && n <= files.length) jumpTo(n - 1);
+        jumpInput.value = '';
+        jumpInput.blur();
+      }
+      e.stopPropagation(); // Don't trigger global shortcuts
+    });
+
+    /* ═══════════════════════════════════════════════════════════════
+       INIT
+       ═══════════════════════════════════════════════════════════════ */
+    (async () => {
+      // Load file list
+      files = await apiGet('/api/files');
+      if (!files.length) {
+        $('topbar-info').textContent = 'No images found';
+        return;
+      }
+
+      // Load progress
+      annotations = await apiGet('/api/progress');
+      recomputeStats();
+
+      // Jump to first un-annotated
+      const firstPending = files.findIndex(f => !annotations[f]);
+      curIdx = firstPending >= 0 ? firstPending : 0;
+
+      await loadImage(curIdx);
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{0.92}
+\caption{\textbf{Generative priors evaluation.}
+$D_s{=}D_{\rm sem}$, $p_d{=}p_{\rm det}$, m/bOPR are mean/best OPR@1m,
+CD is symmetric Chamfer, and $\mathcal{E}$ is placement energy in meters.
+Dashes denote inapplicability.}
+\label{tab:gen_overall}
+\begin{tabularx}{\linewidth}{
+@{}
+>{\arraybackslash}p{1.55cm}
+*{6}{>{\centering\arraybackslash}X}
+@{}
+}
+\toprule
+Method
+& $D_s{\downarrow}$
+& $p_d{\uparrow}$
+& mOPR${\uparrow}$
+& bOPR${\uparrow}$
+& CD${\downarrow}$
+& $\mathcal{E}{\downarrow}$ \\
+\midrule
+Unif. obj. prior & 0.642 & --    & --    & --    & --   & --    \\
+No generation    & --    & 0.000 & 0.000 & 0.000 & --   & --    \\
+Unif. random     & --    & --    & 0.001 & 0.039 & --   & 3.42  \\
+Centroid         & --    & --    & 0.006 & 0.006 & --   & 5.04  \\
+Frontier         & --    & --    & 0.003 & 0.003 & --   & 10.07 \\
+\textbf{Ours}    & \textbf{0.144} & \textbf{0.903} & \textbf{0.901}
+                 & \textbf{0.925} & \textbf{1.81} & \textbf{2.26} \\
+GT oracle        & 0.000 & 1.000 & 1.000 & 1.000 & 0.00 & 0.00 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table*}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\renewcommand{\arraystretch}{0.92}
+\caption{\textbf{Planning evaluation.}
+Metrics are computed over 173 cases.
+Here $d_{\mathrm{tgt}}=\|\pi(1),o_{\rm GT}\|$ and
+$d_{\mathrm{traj}}=\|\pi,\pi_{\rm GT}\|$.
+Bold indicates the best deployable method.}
+\label{tab:planning_main}
+\begin{tabularx}{\textwidth}{
+@{}
+>{\arraybackslash}p{1.25cm}
+*{6}{>{\centering\arraybackslash}X}
+@{}
+}
+\toprule
+Method
+& $p^{\rm GT}_{\rm tgt}{\uparrow}$
+& $p^{\rm GT}_{\rm coll}{\downarrow}$
+& $d_{\rm tgt}{\downarrow}$
+& $d_{\rm traj}{\downarrow}$
+& $\gtprior{\uparrow}$
+& $C_f{\uparrow}$ \\
+\midrule
+Uniform
+& 0.069 & 0.815 & 5.050 & 6.175 & 0.316 & 0.291 \\
+1-sample
+& 0.041 & 0.971 & 6.034 & 6.695 & 0.049 & 0.043 \\
+\textbf{Ours}
+& \textbf{0.231} & \textbf{0.428} & \textbf{2.693}
+& \textbf{5.928} & \textbf{0.884} & \textbf{0.849} \\
+GT oracle
+& 1.000 & 0.075 & 1.098 & 0.000 & 0.925 & 0.925 \\
+\bottomrule
+\end{tabularx}
+\end{table*}

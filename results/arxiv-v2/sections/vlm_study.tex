@@ -1,0 +1,121 @@
+\section{VLM Gate and Threshold Selection}
+\label{app:vlm_study}
+
+We use the VLM as a commonsense gate for allocating generation, not as an object
+detector or source of ground truth.  The gate is evaluated on the 1000
+crop-side/object queries in MatterDoor-1k.  Ground-truth-present queries are
+always retained so that instance-level 3D evaluation remains measurable.  For
+ground-truth-absent queries, generation runs only when the VLM score exceeds a
+threshold; otherwise the query is skipped.  The policy skips many
+room-unlikely queries while preserving plausible absent cases for auditing
+hidden-object generation.
+For each crop-side/object query, the benchmark stores the scanned-room object
+presence, the room-object plausibility prior, the crop-conditioned VLM score,
+and the resulting generation/fallback decision.  \Cref{fig:object_scene_heatmaps}
+summarizes these quantities as aligned object--room heatmaps.  Panel A shows the
+Matterport-derived room-object prior $\rho_{c,o}$, Panel B shows the mean
+crop-conditioned VLM score $s_{c,o}$, and Panel C shows the final active
+generation/fallback rate under the selected threshold $\gamma=0.40$.
+
+\begin{figure*}[!tp]
+\centering
+\resizebox{0.98\textwidth}{!}{\input{images/vlm_study/matterdoor1k_vlm_gate_heatmaps.tikz}}
+\caption{Object-by-room VLM gate accounting for MatterDoor-1k.  Panel A shows
+the room-object prior $\rho_{c,o}$; Panel B shows the mean crop-conditioned VLM
+score $s_{c,o}$; Panel C shows the active generation/fallback rate at
+$\gamma=0.40$.  Ground-truth-present queries are counted as active because they
+are always retained, while ground-truth-absent queries are active only when they
+pass the VLM gate.
+All panels use a shared 0--1 scale.}
+\label{fig:object_scene_heatmaps}
+\end{figure*}
+
+\textbf{Room-conditioned scoring.}
+Doorway crops are often too narrow to consistently support a binary
+object-presence decision.  We therefore score object plausibility through room context.  Given a
+crop $c$, the VLM provides soft support over candidate room classes
+$\mathcal R$.  The queried object $o$ is then scored by marginalizing over the
+room posterior:
+\begin{equation}
+\label{eq:vlm_room_conditioned_gate}
+s_{\rm vlm}(c,o)
+=
+\sum_{r\in\mathcal R}
+p_\eta(r\mid c)\,\pi(o\mid r),
+\end{equation}
+where $p_\eta(r\mid c)$ is the crop-conditioned room posterior and
+$\pi(o\mid r)$ is an offline calibrated room-object plausibility table.  The
+score increases when the crop supports room hypotheses in which the queried
+object is plausible.  This preserves room ambiguity while avoiding an unconditional
+object prior that ignores the visual crop.
+
+\textbf{Gate policy.}
+For a threshold $\gamma$, a ground-truth-absent query receives generation when
+$s_{\rm vlm}(c,o)\ge\gamma$ and is skipped otherwise.  A
+ground-truth-present query is never discarded: if it falls below threshold, it
+enters the ground-truth-present fallback path.  The fallback path prevents VLM
+misses from removing real targets from the evaluation denominator.  The
+threshold therefore controls only generation allocation, not whether a real
+target remains part of the benchmark.
+\Cref{fig:gamma_threshold_study} shows the threshold sweep.  The active count is
+the number of retained ground-truth-present queries plus ground-truth-absent
+queries that pass the gate.  The remaining curves separate skipped absent
+queries, plausible generated absent queries, room-unlikely generated absent
+queries, and ground-truth-present fallback cases.
+
+\begin{figure*}[tbp]
+\centering
+\resizebox{0.98\textwidth}{!}{\input{images/vlm_study/matterdoor1k_gamma_threshold_study.tikz}}
+\caption{Threshold sweep for the VLM gate on the 1000-query MatterDoor-1k table.
+The selected operating point is $\gamma=0.40$.}
+\label{fig:gamma_threshold_study}
+\end{figure*}
+
+\begin{table*}[tbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Breakpoint accounting for the VLM gate. ``Active'' counts all
+ground-truth-present queries plus generated ground-truth-absent queries. ``GT
+fallback'' is the subset of ground-truth-present queries below threshold.}
+\label{tab:gamma_threshold_breakpoints}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+$\gamma$ & Active & Skipped absent & GT fallback & Plausible gen. & Unlikely gen. \\
+\midrule
+0.00 & 1000 & 0   & 0  & 663 & 193 \\
+0.20 & 659  & 341 & 8  & 498 & 17  \\
+0.30 & 553  & 447 & 16 & 401 & 8   \\
+0.40 & 435  & 565 & 37 & 283 & 8   \\
+0.50 & 345  & 655 & 63 & 194 & 7   \\
+0.60 & 279  & 721 & 88 & 132 & 3   \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\textbf{Threshold choice.}
+The threshold is chosen relative to the five-room scoring structure of the
+gate.  With five target-room bins, a maximally ambiguous crop induces a
+room-confusion floor of approximately $1/5=0.20$: scores near this level are
+consistent with diffuse room uncertainty rather than object-specific support
+behind the doorway.  We therefore treat
+$\gamma=0.20$ as a permissive lower reference point, not as a suitable operating
+threshold.  The selected threshold $\gamma=0.40$ requires support above this
+confusion floor, so generation is reserved for queries whose
+room-conditioned object plausibility is stronger than what would arise from
+near-uniform room ambiguity.
+The breakpoint counts show the tradeoff behind this choice
+(\cref{fig:gamma_threshold_study}).
+At $\gamma=0.20$, the policy keeps 659 active queries and still generates 17
+room-unlikely absent cases, so many weakly supported absent queries remain
+active.  Raising the threshold to $\gamma=0.40$ reduces the active set to 435,
+skips 565 ground-truth-absent queries, and limits room-unlikely absent
+generation to 8 cases, while preserving 283 plausible absent generations for
+auditing hidden-object synthesis.  Moving higher to $\gamma=0.50$ is more
+restrictive for this benchmark: it reduces plausible absent probes from 283 to
+194 and increases ground-truth-present fallback from 37 to 63.  Thus
+$\gamma=0.40$ is the selected operating point: it stays above the five-room
+confusion floor, avoids generation for low-scoring room-ambiguous queries, and
+retains plausible absent cases for evaluating commonsense hidden-object
+generation.

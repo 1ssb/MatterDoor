@@ -1,0 +1,99 @@
+\begingroup
+\definecolor{mdBlue}{RGB}{42,111,151}
+\definecolor{mdSlate}{RGB}{84,96,111}
+\definecolor{mdGreen}{RGB}{47,133,90}
+\definecolor{mdOrange}{RGB}{217,119,6}
+\definecolor{mdRed}{RGB}{190,64,62}
+\definecolor{mdAxis}{RGB}{80,88,96}
+\definecolor{mdGrid}{RGB}{226,230,236}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\tikzset{mdaxis/.style={draw=mdAxis, line width=0.35pt}, mdgrid/.style={draw=mdGrid, line width=0.2pt}, mdlabel/.style={font=\scriptsize}, mdsmall/.style={font=\tiny}}
+\draw[mdgrid] (0,0) -- (6.2,0);
+\draw[mdaxis] (-0.05,0) -- (0,0);
+\node[mdsmall, anchor=east] at (-0.12,0) {0};
+\draw[mdgrid] (0,1) -- (6.2,1);
+\draw[mdaxis] (-0.05,1) -- (0,1);
+\node[mdsmall, anchor=east] at (-0.12,1) {200};
+\draw[mdgrid] (0,2) -- (6.2,2);
+\draw[mdaxis] (-0.05,2) -- (0,2);
+\node[mdsmall, anchor=east] at (-0.12,2) {400};
+\draw[mdgrid] (0,3) -- (6.2,3);
+\draw[mdaxis] (-0.05,3) -- (0,3);
+\node[mdsmall, anchor=east] at (-0.12,3) {600};
+\draw[mdgrid] (0,4) -- (6.2,4);
+\draw[mdaxis] (-0.05,4) -- (0,4);
+\node[mdsmall, anchor=east] at (-0.12,4) {800};
+\draw[mdgrid] (0,5) -- (6.2,5);
+\draw[mdaxis] (-0.05,5) -- (0,5);
+\node[mdsmall, anchor=east] at (-0.12,5) {1000};
+\draw[mdaxis] (0.0,-0.05) -- (0.0,0);
+\node[mdsmall, anchor=north] at (0.0,-0.16) {0.0};
+\draw[mdaxis] (2.0,-0.05) -- (2.0,0);
+\node[mdsmall, anchor=north] at (2.0,-0.16) {0.2};
+\draw[mdaxis] (3.0,-0.05) -- (3.0,0);
+\node[mdsmall, anchor=north] at (3.0,-0.16) {0.3};
+\draw[mdaxis] (4.0,-0.05) -- (4.0,0);
+\node[mdsmall, anchor=north] at (4.0,-0.16) {0.4};
+\draw[mdaxis] (5.0,-0.05) -- (5.0,0);
+\node[mdsmall, anchor=north] at (5.0,-0.16) {0.5};
+\draw[mdaxis] (6.0,-0.05) -- (6.0,0);
+\node[mdsmall, anchor=north] at (6.0,-0.16) {0.6};
+\draw[mdaxis] (0,0) -- (6.25,0);
+\draw[mdaxis] (0,0) -- (0,5.15);
+\node[mdlabel, anchor=north] at (3.1,-0.48) {VLM threshold $\gamma$};
+\node[mdlabel, rotate=90, anchor=south] at (-0.68,2.55) {query count};
+\draw[mdAxis, dashed, line width=0.3pt] (4.0,0) -- (4.0,5.05);
+\node[mdsmall, anchor=south] at (4.0,5.05) {$\gamma=0.40$};
+\draw[mdBlue, line width=0.85pt] (0.00,5.000) -- (2.00,3.295) -- (3.00,2.765) -- (4.00,2.175) -- (5.00,1.725) -- (6.00,1.395);
+\fill[mdBlue] (0.00,5.000) circle (1.45pt);
+\fill[mdBlue] (2.00,3.295) circle (1.45pt);
+\fill[mdBlue] (3.00,2.765) circle (1.45pt);
+\fill[mdBlue] (4.00,2.175) circle (1.45pt);
+\fill[mdBlue] (5.00,1.725) circle (1.45pt);
+\fill[mdBlue] (6.00,1.395) circle (1.45pt);
+\draw[mdSlate, line width=0.65pt] (0.00,0.000) -- (2.00,1.705) -- (3.00,2.235) -- (4.00,2.825) -- (5.00,3.275) -- (6.00,3.605);
+\fill[mdSlate] (0.00,0.000) circle (1.15pt);
+\fill[mdSlate] (2.00,1.705) circle (1.15pt);
+\fill[mdSlate] (3.00,2.235) circle (1.15pt);
+\fill[mdSlate] (4.00,2.825) circle (1.15pt);
+\fill[mdSlate] (5.00,3.275) circle (1.15pt);
+\fill[mdSlate] (6.00,3.605) circle (1.15pt);
+\draw[mdGreen, line width=0.65pt] (0.00,3.315) -- (2.00,2.490) -- (3.00,2.005) -- (4.00,1.415) -- (5.00,0.970) -- (6.00,0.660);
+\fill[mdGreen] (0.00,3.315) circle (1.15pt);
+\fill[mdGreen] (2.00,2.490) circle (1.15pt);
+\fill[mdGreen] (3.00,2.005) circle (1.15pt);
+\fill[mdGreen] (4.00,1.415) circle (1.15pt);
+\fill[mdGreen] (5.00,0.970) circle (1.15pt);
+\fill[mdGreen] (6.00,0.660) circle (1.15pt);
+\draw[mdOrange, line width=0.65pt] (0.00,0.000) -- (2.00,0.040) -- (3.00,0.080) -- (4.00,0.185) -- (5.00,0.315) -- (6.00,0.440);
+\fill[mdOrange] (0.00,0.000) circle (1.15pt);
+\fill[mdOrange] (2.00,0.040) circle (1.15pt);
+\fill[mdOrange] (3.00,0.080) circle (1.15pt);
+\fill[mdOrange] (4.00,0.185) circle (1.15pt);
+\fill[mdOrange] (5.00,0.315) circle (1.15pt);
+\fill[mdOrange] (6.00,0.440) circle (1.15pt);
+\draw[mdRed, line width=0.65pt] (0.00,0.965) -- (2.00,0.085) -- (3.00,0.040) -- (4.00,0.040) -- (5.00,0.035) -- (6.00,0.015);
+\fill[mdRed] (0.00,0.965) circle (1.15pt);
+\fill[mdRed] (2.00,0.085) circle (1.15pt);
+\fill[mdRed] (3.00,0.040) circle (1.15pt);
+\fill[mdRed] (4.00,0.040) circle (1.15pt);
+\fill[mdRed] (5.00,0.035) circle (1.15pt);
+\fill[mdRed] (6.00,0.015) circle (1.15pt);
+\draw[mdBlue, line width=0.85pt] (6.55,4.80) -- ++(0.36,0);
+\fill[mdBlue] (6.73,4.80) circle (1.15pt);
+\node[mdsmall, anchor=west] at (7.00,4.80) {Active (gen. or fallback)};
+\draw[mdSlate, line width=0.65pt] (6.55,4.38) -- ++(0.36,0);
+\fill[mdSlate] (6.73,4.38) circle (1.15pt);
+\node[mdsmall, anchor=west] at (7.00,4.38) {Skipped GT-absent};
+\draw[mdGreen, line width=0.65pt] (6.55,3.96) -- ++(0.36,0);
+\fill[mdGreen] (6.73,3.96) circle (1.15pt);
+\node[mdsmall, anchor=west] at (7.00,3.96) {Plausible absent generated};
+\draw[mdOrange, line width=0.65pt] (6.55,3.54) -- ++(0.36,0);
+\fill[mdOrange] (6.73,3.54) circle (1.15pt);
+\node[mdsmall, anchor=west] at (7.00,3.54) {GT-present fallback};
+\draw[mdRed, line width=0.65pt] (6.55,3.12) -- ++(0.36,0);
+\fill[mdRed] (6.73,3.12) circle (1.15pt);
+\node[mdsmall, anchor=west] at (7.00,3.12) {Unlikely absent generated};
+\node[mdsmall, align=left, anchor=north west] at (6.55,2.35) {$\gamma=0.40$ keeps all 144\\{}GT-present queries, skips 565\\{}GT-absent queries, and leaves\\{}8 unlikely absent generations.};
+\end{tikzpicture}
+\endgroup

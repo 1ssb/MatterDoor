@@ -1,0 +1,86 @@
+\section{Generative Ablations and Sensitivity Analysis}
+\label{app:generative_ablations}
+
+This section reports the ablations behind the fixed-budget generative results in
+\cref{tab:gen_overall}.  Gate-threshold diagnostics use all 1000 queries and
+are reported with the dataset-construction analysis in \cref{app:vlm_study}.
+
+\textbf{Sample budget and placement tolerance.}
+\Cref{fig:app_opr_budget_thresholds,fig:app_opr_budget_baselines} show how
+OPR changes with sample budget.  We score the same samples at
+three tolerances and compare OPR@1m against the geometry-only baselines from the
+main paper.  \Cref{tab:app_bbox_budget_current} gives the numbers;
+\cref{fig:app_distance_budget_curve} gives target-distance sensitivity.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.62\textwidth]{images/ablations/opr_budget_thresholds.pdf}
+\caption{Sample-budget ablation for object placement recall.  The x-axis is the
+number of generated samples $K$ and the three curves vary only the placement
+tolerance used by OPR.}
+\label{fig:app_opr_budget_thresholds}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.62\textwidth]{images/ablations/opr_budget_baselines.pdf}
+\caption{OPR@1m against simple placement baselines.  MatterDoor's OPR increases with
+sample budget, while the no-generation, uniform search-volume box,
+search-volume centroid, and doorway-side frontier baselines remain low.}
+\label{fig:app_opr_budget_baselines}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.62\textwidth]{images/ablations/distance_budget_curve.pdf}
+\caption{Target-distance sensitivity for the sample-budget ablation.  The curve
+tracks how the generated target-box distance to the GT box decreases as the
+number of sampled hypotheses increases.}
+\label{fig:app_distance_budget_curve}
+\end{figure}
+
+\textbf{Semantic calibration.}
+\Cref{fig:app_semantic_kl_by_room} breaks down the room-wise contribution to the
+semantic distribution score in \cref{tab:gen_overall}.  This is a generated
+room--object ablation, not a dataset-construction diagnostic.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.62\textwidth]{images/ablations/semantic_kl_by_room.pdf}
+\caption{Room-wise semantic calibration for the generated object distribution.
+Lower KL indicates closer agreement with the Matterport3D room--object prior
+used for MatterDoor scoring.}
+\label{fig:app_semantic_kl_by_room}
+\end{figure}
+
+\textbf{Grouped sensitivity.}
+Grouped sensitivities appear in
+\cref{fig:app_opr_budget_by_scene,fig:app_opr_budget_by_object,fig:app_opr_budget_by_task}
+and
+\cref{tab:app_bbox_scene_current,tab:app_bbox_object_current,tab:app_bbox_task_current}.
+Not-in-crop and farther targets generally need more samples, while visible or
+nearby targets tend to hit earlier.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.72\textwidth]{images/ablations/opr_budget_by_scene.pdf}
+\caption{Sample-budget OPR sensitivity by target room.  Each room uses the same
+object-placement audit and OPR@1m scoring protocol.}
+\label{fig:app_opr_budget_by_scene}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.82\textwidth]{images/ablations/opr_budget_by_object_heatmap.pdf}
+\caption{Sample-budget OPR sensitivity by queried object.  Object categories
+are shown vertically and generated-sample budgets horizontally.}
+\label{fig:app_opr_budget_by_object}
+\end{figure}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.62\textwidth]{images/ablations/opr_budget_by_task.pdf}
+\caption{Sample-budget OPR sensitivity by task type.  Out-of-crop targets need
+more samples on average, while partially visible targets typically hit earlier.}
+\label{fig:app_opr_budget_by_task}
+\end{figure}

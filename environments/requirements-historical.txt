@@ -1,0 +1,53 @@
+# MatterDoor-505 benchmark — cluster requirements
+# Python 3.11, CUDA 12.8, Linux x86_64
+#
+# Install order matters.  Use:
+#   pip install --no-cache-dir -r cluster/requirements.txt
+#
+# PyTorch must be installed first from the CUDA 12.8 index.
+# Keep torch >= 2.8.0 so the tracked environment stays clear of the
+# torch<=2.5.1 RCE advisory and later PyTorch DoS advisories.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+# ── Core: PyTorch + CUDA ─────────────────────────────────────────────
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
+torchaudio==2.8.0+cu128
+
+# ── Diffusion / generation ───────────────────────────────────────────
+diffusers==0.38.0
+accelerate==1.10.0
+safetensors==0.6.2
+transformers==5.0.0rc3
+huggingface-hub==0.34.4
+
+# ── Nunchaku INT4 quantisation (pre-built wheel, CUDA 12.8 / torch 2.8 / cp311) ──
+nunchaku @ https://github.com/nunchaku-ai/nunchaku/releases/download/v1.2.1/nunchaku-1.2.1%2Bcu12.8torch2.8-cp311-cp311-linux_x86_64.whl
+
+# ── Vision / geometry ────────────────────────────────────────────────
+numpy==2.0.2
+scipy==1.14.1
+Pillow==12.2.0
+matplotlib==3.10.6
+open3d==0.19.0
+trimesh==4.7.4
+plyfile==1.1.2
+einops==0.8.1
+
+# ── Depth / segmentation model deps ─────────────────────────────────
+onnx==1.21.0
+onnxruntime==1.22.1
+coloredlogs==15.0.1
+bitsandbytes==0.47.0
+
+# ── PyG (optional — for graph-based analysis only) ───────────────────
+# torch-geometric==2.6.1
+# torch-scatter==2.1.2+pt28cu128
+# torch-sparse==0.6.18+pt28cu128
+# torch-cluster==1.6.3+pt28cu128
+
+# ── Misc ─────────────────────────────────────────────────────────────
+pyyaml==6.0.2
+tqdm==4.67.1
+filelock==3.20.3
+fsspec==2025.3.0

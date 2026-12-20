@@ -1,0 +1,9 @@
+# Results: exact arXiv v2 publication sources
+
+`arxiv-v2/` contains unchanged table/discussion source and seven ablation-figure PDFs from the official `2510.11014v2` source download. Source-archive identity: `97b2caed26419deee91445fc21c0e34bc975e6927c48139cd70af1c2e3ac8de6`. These are **as-published** results, not rerun or newly certified measurements. The main table and discussion are `sections/result_tables_current.tex`; the companion sources give support tables, planning results, planning controls, generative ablations and VLM analyses. The files depend on the original paper macros and bibliography for standalone compilation.
+
+The corresponding code release includes the original generation/geometry/export stages and metric-table/report builders. It does not contain the workshop planner implementation or its raw run receipts. Bitwise reproduction of the paper’s planning table is therefore not established.
+
+Known pre-existing caveat: the paper’s reported mean OPR number differs from a later formula-correct audit; original and later metric definitions must not be silently mixed. The historical side-conditioned input protocol is preserved, not recertified as label-free. These caveats already existed in the v2 upload. No paper value was changed by this link-only revision. The newer BeliefMapNav-style experiments, transfer table, CVPR fork-benchmark work and their results are excluded.
+
+Attribution: Subhransu S. Bhattacharjee, Hao Lu, Dylan Campbell and Rahul Shome, MatterDoor, arXiv:2510.11014v2, 2026. [Paper](https://arxiv.org/abs/2510.11014v2), [CC BY 4.0 paper license](https://creativecommons.org/licenses/by/4.0/). The paper’s license is not a blanket license for underlying Matterport3D data. See [dataset rights](../dataset/RIGHTS.md) and the [Matterport agreement](https://kaldir.vc.in.tum.de/matterport/MP_TOS.pdf).

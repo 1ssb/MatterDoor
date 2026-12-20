@@ -1,0 +1,285 @@
+\textbf{Planning-prior isolation.}
+These ablations isolate the effect of the planning prior while keeping the
+robot, trajectory parameterization, optimization procedure, and ground-truth
+replay evaluation fixed across all 173 NavMesh-verified MatterDoor planning
+tasks. \emph{Uniform} plans from the observed scene and a target sampled
+uniformly in the hidden search region, giving the planner no learned hidden-room
+occupancy or placement prior. \emph{1-sample} collapses the generated belief to
+the first completion, testing whether a single plausible world is sufficient.
+The sampled-belief planner, labeled \emph{Ours} in the tables, estimates joint
+task-success probability from all 100 sampled environment--target hypotheses.
+The \emph{GT oracle} is an oracle-only ceiling using the revealed Matterport
+geometry and target location.
+
+\textbf{Ablations.}
+\label{subsec:planning_ablations}
+\Cref{tab:planning_ablation_overall} reports how the sampled-belief planner changes both
+where the robot tries to go and its ground-truth collision outcome. Relative to
+Uniform, the sampled-belief planner raises final target reach from 0.069 to 0.231, lowers collision
+from 0.815 to 0.428, lowers terminal target distance from 5.05 m to 2.69 m, and
+raises the trajectory-length collision-free and prefix fractions from
+0.316/0.291 to 0.884/0.849. The 1-sample prior performs worse than Uniform on
+target reach, collision, distance, and collision-free fractions, indicating that
+a single generated completion is less effective than a belief over completions
+in this evaluation.
+\textit{No collision}, defined as final target reach with no ground-truth
+collision, is reported as a stricter combined outcome.
+\Cref{tab:planning_ablation_paired_counts} reports paired task counts, which
+help check whether the aggregate gains are concentrated in a few outliers.
+Against Uniform, the sampled-belief planner lowers terminal target distance on 146 of 173
+tasks, improves
+$\chi_{\rm GT}$ on 135 tasks, and improves $C_f$ on 133 tasks. It turns 75
+Uniform-colliding trajectories into collision-free trajectories while adding
+only 8 new collisions. Against 1-sample, the sampled-belief planner improves distance,
+$\chi_{\rm GT}$, and $C_f$ on 166 tasks and introduces no new collisions. These
+paired counts are consistent with a deterministic-completion risk: one plausible
+hypothesis can place hidden geometry or target evidence in regions that matter
+for collision and target reach.
+
+\begin{table*}[!thp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Planning replay summary on the 173 NavMesh-verified tasks. Safe reach denotes final target reach without a ground-truth collision.}
+\label{tab:planning_ablation_overall}
+\begin{tabularx}{\textwidth}{@{}l *{6}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Method & Final tgt. $\uparrow$ & Coll. $\downarrow$ & $d_{\rm tgt}\downarrow$ & $\chi_{\rm GT}\uparrow$ & $C_f \uparrow$ & No collision $\uparrow$ \\
+\midrule
+Uniform & 0.069 & 0.815 & 5.05 & 0.316 & 0.291 & 0.017 \\
+1-sample & 0.040 & 0.971 & 6.03 & 0.049 & 0.043 & 0.017 \\
+\textbf{Ours} & 0.231 & 0.428 & 2.69 & 0.884 & 0.849 & 0.098 \\
+GT oracle & 0.925 & 0.075 & 1.10 & 0.925 & 0.925 & 0.925 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[thp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Paired task counts comparing the sampled-belief planner with each non-oracle
+baseline on the same 173 tasks.}
+\label{tab:planning_ablation_paired_counts}
+\begin{tabularx}{\textwidth}{@{}l *{9}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Comparison & Lower $d_{\rm tgt}$ & Higher $\chi_{\rm GT}$ & Higher $C_f$ & Avoid coll. & New coll. & Gain tgt. & Lose tgt. & Gain safe & Lose safe \\
+\midrule
+Ours vs. Uniform & 146/173 & 135/173 & 133/173 & 75 & 8 & 34 & 6 & 16 & 2 \\
+Ours vs. 1-sample & 166/173 & 166/173 & 166/173 & 94 & 0 & 35 & 2 & 15 & 1 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\textbf{Bootstrap experiments.}
+The paired bootstrap intervals in \cref{tab:planning_ablation_paired_bootstrap}
+show the same direction at the mean-delta level. The sampled-belief planner
+improves final target reach by 0.162 over Uniform and 0.191 over 1-sample, while
+reducing collision by 0.387 and 0.543 respectively. The distance,
+$\chi_{\rm GT}$, and $C_f$ intervals all point in the same direction, so the
+measured gain does not come from trading target reach against collision; the
+sampled-belief planner improves both objective alignment and ground-truth replay
+feasibility in this protocol.
+\Cref{tab:planning_ablation_visibility} separates fully outside-crop targets
+from partially visible targets. The outside-crop split directly tests
+planning beyond the field of view: the sampled-belief planner reaches 0.178
+final target success with 0.389 collision, whereas Uniform reaches 0.011 with
+0.822 collision
+and 1-sample reaches no outside-crop targets. On partially in-crop targets, the
+sampled-belief planner again improves target reach while reducing collision.
+The measured effect is largest on outside-crop targets, and the same direction
+appears when the doorway crop contains partial target evidence.
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Paired mean deltas with task-level bootstrap intervals. Positive is
+better for final target reach, $\chi_{\rm GT}$, and $C_f$; negative is better
+for collision and $d_{\rm tgt}$.}
+\label{tab:planning_ablation_paired_bootstrap}
+\begin{tabularx}{\textwidth}{@{}l l c >{\centering\arraybackslash}X >{\centering\arraybackslash}X@{}}
+\toprule
+Comparison & Metric & Better & Mean delta & 95\% bootstrap interval \\
+\midrule
+Ours $-$ Uniform & Final target reach & + & +0.162 & [+0.092, +0.231] \\
+Ours $-$ Uniform & Collision rate & - & -0.387 & [-0.474, -0.301] \\
+Ours $-$ Uniform & $d_{\rm tgt}$ & - & -2.36 & [-2.72, -2.00] \\
+Ours $-$ Uniform & $\chi_{\rm GT}$ & + & +0.568 & [+0.503, +0.631] \\
+Ours $-$ Uniform & $C_f$ & + & +0.558 & [+0.490, +0.622] \\
+Ours $-$ 1-sample & Final target reach & + & +0.191 & [+0.127, +0.254] \\
+Ours $-$ 1-sample & Collision rate & - & -0.543 & [-0.618, -0.468] \\
+Ours $-$ 1-sample & $d_{\rm tgt}$ & - & -3.34 & [-3.65, -3.04] \\
+Ours $-$ 1-sample & $\chi_{\rm GT}$ & + & +0.835 & [+0.797, +0.870] \\
+Ours $-$ 1-sample & $C_f$ & + & +0.806 & [+0.762, +0.847] \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Planning replay split by target visibility in the doorway crop.}
+\label{tab:planning_ablation_visibility}
+\begin{tabularx}{\textwidth}{@{}l l *{6}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Visibility split & Method & Final tgt. $\uparrow$ & Coll. $\downarrow$ &
+$d_{\rm tgt}\downarrow$ & $\chi_{\rm GT}\uparrow$ & $C_f \uparrow$ &
+No collision $\uparrow$ \\
+\midrule
+Outside crop (90) & Uniform & 0.011 & 0.822 & 5.49 & 0.259 & 0.252 & 0.000 \\
+ & 1-sample & 0.000 & 0.978 & 6.31 & 0.025 & 0.025 & 0.000 \\
+ & \textbf{Ours} & 0.178 & 0.389 & 3.18 & 0.886 & 0.851 & 0.089 \\
+ & GT oracle & 0.911 & 0.089 & 1.22 & 0.911 & 0.911 & 0.911 \\
+\midrule
+Partially in crop (83) & Uniform & 0.133 & 0.807 & 4.58 & 0.378 & 0.334 & 0.036 \\
+ & 1-sample & 0.084 & 0.964 & 5.74 & 0.075 & 0.063 & 0.036 \\
+ & \textbf{Ours} & 0.289 & 0.470 & 2.16 & 0.882 & 0.847 & 0.108 \\
+ & GT oracle & 0.940 & 0.060 & 0.97 & 0.940 & 0.940 & 0.940 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Room-level planning ablation. Columns labeled Ours report absolute
+replay metrics for the sampled-belief planner; $\Delta$ columns are Ours minus
+Uniform.}
+\label{tab:planning_ablation_room_delta}
+\begin{tabularx}{\textwidth}{@{}l r *{8}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Room & $n$ & Ours tgt. & Ours coll. & Ours $d_{\rm tgt}$ & Ours $C_f$ & $\Delta$ tgt. & $\Delta$ coll. & $\Delta d_{\rm tgt}$ & $\Delta C_f$ \\
+\midrule
+Bathroom & 4 & 0.000 & 0.250 & 4.71 & 0.898 & +0.000 & -0.750 & -0.90 & +0.681 \\
+Bedroom & 33 & 0.273 & 0.576 & 1.96 & 0.762 & +0.091 & -0.333 & -1.69 & +0.468 \\
+Kitchen & 51 & 0.255 & 0.471 & 3.21 & 0.825 & +0.196 & -0.392 & -2.06 & +0.580 \\
+Living room & 55 & 0.236 & 0.400 & 2.46 & 0.869 & +0.182 & -0.291 & -2.90 & +0.501 \\
+Office & 30 & 0.167 & 0.267 & 2.79 & 0.943 & +0.167 & -0.567 & -2.80 & +0.706 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\textbf{Semantic structure.}
+\Cref{tab:planning_ablation_room_delta} gives room-level deltas for checking
+whether the aggregate improvement is tied to one room type. The sampled-belief planner reduces collision and terminal
+target distance relative to Uniform in bathroom, bedroom, kitchen, living room,
+and office tasks, and improves $C_f$ in all five groups. The small bathroom
+group should be interpreted with its sample size in mind, but the larger
+bedroom, kitchen, living-room, and office groups all follow the same direction
+as the overall result.
+\Cref{tab:planning_ablation_object_delta} gives the corresponding queried-object
+breakdown. The sampled-belief planner moves the terminal configuration closer to the target,
+reduces collisions, and increases the collision-free prefix fraction relative to
+Uniform.
+\Cref{tab:planning_ablation_gate_split} separates VLM-pass planning tasks from
+the retained GT-present VLM misses.  The split shows that the fallback path keeps
+missed real targets in the analysis, while the aggregate planning gains are
+primarily carried by the larger VLM-pass group.
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{2.3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Object-level planning ablation. \textit{Ours} columns report absolute
+replay metrics for the sampled-belief planner; $\Delta$ columns are Ours minus
+Uniform.}
+\label{tab:planning_ablation_object_delta}
+\begin{tabularx}{\textwidth}{@{}l r *{8}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Object & $n$ & Ours tgt. & Ours coll. & Ours $d_{\rm tgt}$ & Ours $C_f$ & $\Delta$ tgt. & $\Delta$ coll. & $\Delta d_{\rm tgt}$ & $\Delta C_f$ \\
+\midrule
+bed & 7 & 0.429 & 0.857 & 0.88 & 0.646 & +0.143 & -0.143 & -3.62 & +0.465 \\
+cabinet & 24 & 0.250 & 0.583 & 2.96 & 0.780 & +0.250 & -0.292 & -2.62 & +0.575 \\
+chair & 41 & 0.268 & 0.439 & 2.17 & 0.849 & +0.195 & -0.415 & -2.48 & +0.550 \\
+microwave & 3 & 0.333 & 0.000 & 2.94 & 1.000 & +0.333 & -1.000 & -0.88 & +0.835 \\
+plant & 16 & 0.062 & 0.188 & 3.32 & 0.926 & -0.125 & -0.250 & -0.71 & +0.300 \\
+fridge & 3 & 0.333 & 0.333 & 2.49 & 0.891 & +0.333 & -0.667 & -2.47 & +0.891 \\
+shelf & 13 & 0.154 & 0.231 & 3.50 & 0.918 & +0.154 & -0.538 & -2.39 & +0.636 \\
+sink & 10 & 0.200 & 0.400 & 4.27 & 0.828 & +0.100 & -0.400 & -2.22 & +0.555 \\
+table & 44 & 0.273 & 0.432 & 2.37 & 0.873 & +0.227 & -0.386 & -2.87 & +0.574 \\
+TV & 12 & 0.083 & 0.500 & 3.16 & 0.809 & +0.000 & -0.417 & -1.40 & +0.651 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Planning replay split by VLM gate outcome for GT-present tasks.  The
+fallback group contains real targets missed by the VLM gate but retained in the
+strict evaluation.}
+\label{tab:planning_ablation_gate_split}
+\begin{tabularx}{\textwidth}{@{}l l *{5}{>{\centering\arraybackslash}X}@{}}
+\toprule
+Gate group & Method & Final tgt. $\uparrow$ & Coll. $\downarrow$ & $d_{\rm tgt}\downarrow$ & $C_f \uparrow$ & Safe reach $\uparrow$ \\
+\midrule
+VLM pass (165) & Uniform & 0.061 & 0.806 & 5.07 & 0.296 & 0.018 \\
+ & 1-sample & 0.042 & 0.970 & 5.99 & 0.045 & 0.018 \\
+ & \textbf{Ours} & 0.236 & 0.418 & 2.67 & 0.853 & 0.103 \\
+\midrule
+GT fallback (VLM miss) (8) & Uniform & 0.250 & 1.000 & 4.74 & 0.196 & 0.000 \\
+ & 1-sample & 0.000 & 1.000 & 6.96 & 0.000 & 0.000 \\
+ & \textbf{Ours} & 0.125 & 0.625 & 3.22 & 0.756 & 0.000 \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\textbf{Outcome transitions.}
+\Cref{tab:planning_ablation_outcome_transitions} summarizes how replay outcomes
+change after replacing each deterministic prior with the sampled-belief prior.
+Replacing Uniform with the sampled-belief prior converts many
+miss-and-collide cases into collision-free misses or target-reaching outcomes,
+while only a small number of previously collision-free Uniform outcomes become colliding. The
+1-sample comparison is sharper: most 1-sample miss-and-collide cases become
+collision-free misses or reaches, and no new collisions are introduced in the
+paired count summary. These transitions are consistent with the metric tables:
+sampling multiple plausible completions gives the planner a more stable
+estimate of hidden obstacles and target evidence than a single deterministic completion,
+which has worse aggregate replay metrics than Uniform in this setup.
+
+\begin{table*}[tbp]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.04}
+\caption{Outcome transitions after replacing each non-oracle baseline prior
+with Ours. Categories cross final target reach or miss with collision or safety:
+MC=miss+collision, MS=miss+safe, RC=reach+collision, RS=reach+safe.}
+\label{tab:planning_ablation_outcome_transitions}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{A. Uniform $\rightarrow$ Ours}} \\
+\midrule
+Uniform category & Ours MC & Ours MS & Ours RC & Ours RS \\
+\midrule
+MC & 42 & 61 & 18 & 11 \\
+MS & 5 & 19 & 1 & 4 \\
+RC & 2 & 2 & 4 & 1 \\
+RS & 2 & 0 & 0 & 1 \\
+\bottomrule
+\end{tabular}
+\hfill
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+\multicolumn{5}{@{}l}{\textbf{B. 1-sample $\rightarrow$ Ours}} \\
+\midrule
+1-sample category & Ours MC & Ours MS & Ours RC & Ours RS \\
+\midrule
+MC & 50 & 79 & 22 & 13 \\
+MS & 0 & 2 & 0 & 0 \\
+RC & 1 & 0 & 1 & 2 \\
+RS & 0 & 1 & 0 & 2 \\
+\bottomrule
+\end{tabular}
+\end{table*}

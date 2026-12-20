@@ -1,0 +1,21 @@
+\label{subsec:baselines}
+
+\textbf{Generative Baselines.}
+We separate discrete-label and 3D baselines because their outputs differ.  The
+\emph{uniform object prior} assigns equal probability to every benchmark object
+in every room and is evaluated only by $D_{\mathrm{sem}}$.  \emph{No generation}
+emits no object or geometry, fixing the zero point for $p_{\mathrm{det}}$ and
+OPR.  The \emph{uniform random search-volume} baseline samples target locations
+uniformly in the valid hidden-room volume without RGB or object cues, reported
+at $K=100$ and averaged over seeds.  Two deterministic one-hypothesis controls
+place a target-sized box at the search-volume centroid or doorway-side
+frontier~\cite{yamauchi1997frontier};
+repeated copies are not counted as independent samples.  The \emph{GT oracle} is
+a non-deployable ceiling using Matterport3D target boxes and scene geometry.
+Degenerate sanity checks are omitted from the main table and reported in
+\cref{app:additional_result_breakdowns}; direct-generation pilot alternatives
+are discussed separately in \cref{app:other_pipe}.
+
+\textbf{Planning Baselines.}
+We compare four planning settings with the same robot, task, trajectory parameterization, and ground-truth replay evaluation, differing only in the planning prior. \emph{Uniform} plans from the observed scene and one target location sampled uniformly in the hidden search region, providing no learned occupancy or placement prior. \emph{1-sample} uses the observed scene plus the first generated completion and target hypothesis, collapsing the belief to one deterministic world. \emph{Ours} uses all 100 generated environment--target hypotheses to estimate joint task-success probability and select trajectories robust to hidden free-space and target-location uncertainty. \emph{GT oracle} is a non-deployable upper bound using ground-truth geometry and target location. 
+All trajectories are evaluated against the same ground-truth scene and target with the metrics above.
