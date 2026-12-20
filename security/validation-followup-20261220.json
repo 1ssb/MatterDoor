@@ -1,0 +1,221 @@
+{
+  "source_commit": "a83b7d2a9cb01724a221a2bbbc53bab6f31ccafac704a3178ba631482b972294",
+  "run_id": "20261220-171747-cluster-security-cpu-validation",
+  "local": {
+    "python": "3.12.15",
+    "system": "Darwin",
+    "machine": "arm64",
+    "packages": {
+      "Pillow": "13.0.0",
+      "accelerate": null,
+      "diffusers": null,
+      "filelock": null,
+      "fsspec": null,
+      "huggingface-hub": null,
+      "numpy": "2.0.2",
+      "nunchaku": null,
+      "ollama": null,
+      "onnx": null,
+      "pillow-heif": null,
+      "requests": null,
+      "safetensors": null,
+      "timm": null,
+      "torch": null,
+      "torchaudio": null,
+      "torchvision": null,
+      "transformers": null
+    },
+    "checks": {
+      "crop_overwrite_corruption": "pass",
+      "geometry_export": "pass"
+    },
+    "cpu_versions_match_selected_pins": true
+  },
+  "cluster": {
+    "allocation": {
+      "cpus": 1,
+      "memory": "2G",
+      "gpu_count": 0,
+      "time_limit": "00:05:00",
+      "actual_wall_time": "00:00:12",
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "runtimes": [
+      {
+        "python": "3.12.3",
+        "system": "Linux",
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": null,
+          "accelerate": null,
+          "diffusers": null,
+          "filelock": null,
+          "fsspec": null,
+          "huggingface-hub": null,
+          "numpy": "1.26.4",
+          "nunchaku": null,
+          "ollama": null,
+          "onnx": null,
+          "pillow-heif": null,
+          "requests": null,
+          "safetensors": null,
+          "timm": null,
+          "torch": null,
+          "torchaudio": null,
+          "torchvision": null,
+          "transformers": null
+        },
+        "checks": {
+          "cpu_fixtures": "skipped: Pillow and/or NumPy unavailable"
+        },
+        "cpu_versions_match_selected_pins": false,
+        "recorded_linux_python_target_matches": false
+      },
+      {
+        "python": "3.13.9",
+        "system": "Linux",
+        "machine": "x86_64",
+        "packages": {
+          "Pillow": "12.0.0",
+          "accelerate": "1.13.0",
+          "diffusers": "0.38.0.dev0",
+          "filelock": "3.20.0",
+          "fsspec": "2025.10.0",
+          "huggingface-hub": "0.36.0",
+          "numpy": "2.3.4",
+          "nunchaku": null,
+          "ollama": null,
+          "onnx": null,
+          "pillow-heif": "1.1.1",
+          "requests": "2.32.5",
+          "safetensors": "0.7.0",
+          "timm": null,
+          "torch": "2.9.1",
+          "torchaudio": null,
+          "torchvision": "0.24.1",
+          "transformers": "4.57.2"
+        },
+        "checks": {
+          "crop_overwrite_corruption": "pass",
+          "geometry_export": "pass"
+        },
+        "cpu_versions_match_selected_pins": false,
+        "recorded_linux_python_target_matches": false
+      },
+      {
+        "environment": "previously referenced gpu-dev",
+        "status": "missing"
+      }
+    ],
+    "harvest": {
+      "files": 11,
+      "bytes": 159484,
+      "verified": true
+    },
+    "registry_lease": "registry-security-cpu released promptly on completion",
+    "cleanup": "Slurm allocation ended; temporary fixtures cleaned by their test context; harvested source/receipt copy retained and marked prunable; no deletion performed",
+    "no_downloads": true,
+    "no_installs": true,
+    "no_model_loading": true
+  },
+  "transformers_source_check": {
+    "current_version": "5.10.1",
+    "source_candidate": "5.20.0",
+    "cases": 12,
+    "status": "pass",
+    "conclusion": "5.20.0 captured source checks consent before file download for both local and remote repositories; current 5.10.1 baseline downloads first.",
+    "limitations": "Not a full Transformers installation/integration test; earliest repaired release and dependency compatibility not established; no package changes proposed without further review/approval.",
+    "source_sha256": {
+      "5.10.1": "a60af7100139ce49c4bc1b1b429f35bc1f2716f25aa2fe854de3102bd7e94fc5",
+      "5.20.0": "7944240ff1ee27a7b3acc16571b7a480cc14f16e7222aeb1a79d289ebc96e3ea"
+    },
+    "sources": [
+      "https://github.com/huggingface/transformers/blob/v5.10.1/src/transformers/generation/utils.py",
+      "https://github.com/huggingface/transformers/blob/v5.20.0/src/transformers/generation/utils.py"
+    ]
+  },
+  "approval_boundary": "The two specifically approved Linux PyPI wheels and one bounded CPU job are complete. All further downloads, installations and compute jobs are paused; existing results publication and handoff update alone are authorized.",
+  "approved_linux_py312": {
+    "run_id": "20261220-173222-cluster-linux-py312-cpu",
+    "job_id": "217847",
+    "status": "pass",
+    "allocation": {
+      "cpus": 1,
+      "memory": "2G",
+      "gpu_count": 0,
+      "time_limit": "00:05:00",
+      "actual_wall_time": "00:00:03",
+      "state": "COMPLETED",
+      "exit_code": "0:0"
+    },
+    "diagnostic": {
+      "python": "3.12.3",
+      "system": "Linux",
+      "machine": "x86_64",
+      "packages": {
+        "Pillow": "13.0.0",
+        "accelerate": null,
+        "diffusers": null,
+        "filelock": null,
+        "fsspec": null,
+        "huggingface-hub": null,
+        "numpy": "2.0.2",
+        "nunchaku": null,
+        "ollama": null,
+        "onnx": null,
+        "pillow-heif": null,
+        "requests": null,
+        "safetensors": null,
+        "timm": null,
+        "torch": null,
+        "torchaudio": null,
+        "torchvision": null,
+        "transformers": null
+      },
+      "checks": {
+        "crop_overwrite_corruption": "pass",
+        "geometry_export": "pass"
+      },
+      "cpu_versions_match_selected_pins": true,
+      "cuda_binary_validation": "not attempted; CPU allocation only",
+      "full_transitive_resolution": "not attempted; no downloads or installation permitted",
+      "no_model_loading": true
+    },
+    "wheels": [
+      {
+        "package": "pillow",
+        "version": "13.0.0",
+        "metadata_source": "https://pypi.org/pypi/pillow/13.0.0/json",
+        "url": "https://files.pythonhosted.org/packages/e6/99/fdf65cc539e266ab93546c261bdf98411fe165c6e4e13f9dbf597097192b/pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "filename": "pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl",
+        "sha256": "42d63be3af4f9b951b199b0a9d23365d37ab14687e6d77b74940432c8515c4ca",
+        "bytes": 7144542,
+        "requires_python": ">=3.11",
+        "default_runtime_dependencies": []
+      },
+      {
+        "package": "numpy",
+        "version": "2.0.2",
+        "metadata_source": "https://pypi.org/pypi/numpy/2.0.2/json",
+        "url": "https://files.pythonhosted.org/packages/39/68/e9f1126d757653496dbc096cb429014347a36b228f5a991dae2c6b6cfd40/numpy-2.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "filename": "numpy-2.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "sha256": "0123ffdaa88fa4ab64835dcbde75dcdf89c453c922f18dced6e27c90d1d0ec5a",
+        "bytes": 19236173,
+        "requires_python": ">=3.9",
+        "default_runtime_dependencies": []
+      }
+    ],
+    "installation_method": "Verified wheel contents unpacked by stdlib into isolated venv; no pip/setuptools/tool installation and no generated console entrypoints.",
+    "harvest": {
+      "verified": true,
+      "files": 6,
+      "bytes": 8350
+    },
+    "cleanup": "Allocation ended and validation lease released immediately; staged artifacts, receipt copy and job-created node-local environment retained without deletion.",
+    "no_other_package_installs": true,
+    "no_gpu_compute": true,
+    "no_network_downloads_in_job": true
+  },
+  "full_inference_environment_validated": false
+}

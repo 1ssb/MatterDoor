@@ -275,11 +275,13 @@
       "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
       "modifications": [
         "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction.",
-        "2026-12-20 publication: distinguish maintenance merge from pending target-runtime deployment acceptance gates."
+        "2026-12-20 publication: distinguish maintenance merge from pending target-runtime deployment acceptance gates.",
+        "2026-12-20 bounded validation: report approved Mac CPU checks, existing Linux runtime checks, source-only consent ordering, allocation/lease cleanup and held package proposal.",
+        "2026-12-20 publication: synthesize completed approved Linux Python3.12 pinned CPU checks, allocation/cleanup and outstanding security/runtime gates; keep stop boundary explicit."
       ],
       "path": "SECURITY.md",
-      "bytes": 10011,
-      "sha256": "31ef9f41ff622e5405cc05ee33c8c05b64dc787aca0f4f4afd96b5c867869893",
+      "bytes": 10629,
+      "sha256": "562eedf706ee911727383a9947204a178f7808ce4ac77d92b6b6c6a4dc964bcc",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
@@ -292,11 +294,12 @@
       "origin": "release-preparation authoring, 2026-12-20",
       "modifications": [
         "Publication-ready documentation: coordinated code/page/HF destinations, actual bundle scope and unchanged validation/access limits; no scientific source change.",
-        "2026-12-20 security remediation: document maintained dependency candidate, unresolved advisories and validation limits."
+        "2026-12-20 security remediation: document maintained dependency candidate, unresolved advisories and validation limits.",
+        "2026-12-20 publication: synthesize completed approved Linux Python3.12 pinned CPU checks, allocation/cleanup and outstanding security/runtime gates; keep stop boundary explicit."
       ],
       "path": "VALIDATION.md",
-      "bytes": 3181,
-      "sha256": "39758b2d597ccc3e7c898a414694bef3da5c4e639ddb80f458f6a93a8ec6c5dd",
+      "bytes": 4167,
+      "sha256": "6ce3ceff8c3710dbe22f29ebe27ce380182b03ea7d5ba67a37108320080a90ea",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
@@ -3856,6 +3859,23 @@
       ]
     },
     {
+      "origin": "2026-12-20 bounded defensive validation and sanitized receipt",
+      "modifications": [
+        "Record observed CPU/runtime/source-check evidence and remaining Linux/CUDA acceptance gates.",
+        "2026-12-20 publication: synthesize completed approved Linux Python3.12 pinned CPU checks, allocation/cleanup and outstanding security/runtime gates; keep stop boundary explicit."
+      ],
+      "path": "security/VALIDATION_FOLLOWUP.md",
+      "bytes": 5110,
+      "sha256": "c570dc251b52b2bb3f94ed37ce619baf7bef46d015ae1bad744fa7167daf908e",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
       "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
       "modifications": [
         "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
@@ -3952,6 +3972,23 @@
       ]
     },
     {
+      "origin": "2026-12-20 bounded defensive validation and sanitized receipt",
+      "modifications": [
+        "Record observed CPU/runtime/source-check evidence and remaining Linux/CUDA acceptance gates.",
+        "2026-12-20 publication: synthesize completed approved Linux Python3.12 pinned CPU checks, allocation/cleanup and outstanding security/runtime gates; keep stop boundary explicit."
+      ],
+      "path": "security/validation-followup-20261220.json",
+      "bytes": 7761,
+      "sha256": "c23b2dbd65846953058c510d30e77cd72fae551fdc6769fcdef302258362068c",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
       "origin": "Security remediation authoring or public API metadata capture, 2026-12-20",
       "modifications": [
         "Record dependency alert dispositions, public source evidence or offline validation under the PI security-cleanup instruction."
@@ -4017,6 +4054,22 @@
       "path": "tools/smoke_geometry_export.py",
       "bytes": 1944,
       "sha256": "c0e871a7ba317d9fbbf3e26cdb2802b61911adf7f747fad443a1c2ec6f071286",
+      "component": "Release documentation, generic tools, citation or license evidence",
+      "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
+      "applicable_notices": [
+        "LICENSE",
+        "LICENSES/README.md",
+        "NOTICE.md"
+      ]
+    },
+    {
+      "origin": "2026-12-20 defensive runtime-validation authoring",
+      "modifications": [
+        "Add no-install, no-model CPU diagnostic and synthetic fixture checks for existing runtimes."
+      ],
+      "path": "tools/validate_existing_runtime.py",
+      "bytes": 4458,
+      "sha256": "96066173b08124697b0e50649c34482d7b9780c4939265c8033daa9b5f799092",
       "component": "Release documentation, generic tools, citation or license evidence",
       "existing_grant": "Existing project grant for project-authored release work under owner authorization; quoted licenses/evidence retain their own terms",
       "applicable_notices": [
