@@ -256,17 +256,8 @@ def _run_all_object_segmentations(task_dir: Path, force: bool) -> dict[str, Any]
 
     t_load = time.perf_counter()
     processor = SegformerImageProcessor.from_pretrained(SEGFORMER_NAME)
-    try:
-        model = SegformerForSemanticSegmentation.from_pretrained(SEGFORMER_NAME, torch_dtype=torch.float16)
-    except ValueError:
-        import transformers.modeling_utils as _mu
-
-        saved = _mu.check_torch_load_is_safe
-        try:
-            _mu.check_torch_load_is_safe = lambda: None
-            model = SegformerForSemanticSegmentation.from_pretrained(SEGFORMER_NAME, torch_dtype=torch.float16)
-        finally:
-            _mu.check_torch_load_is_safe = saved
+    # Keep upstream checkpoint safety checks enabled; loading errors must propagate.
+    model = SegformerForSemanticSegmentation.from_pretrained(SEGFORMER_NAME, torch_dtype=torch.float16)
     model = model.to(DEVICE).eval()
     print(f"[final-validation] SegFormer all-object index loaded in {time.perf_counter() - t_load:.1f}s")
 

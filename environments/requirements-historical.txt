@@ -1,33 +1,36 @@
-# MatterDoor-505 benchmark — cluster requirements
+# MatterDoor inference — security remediation candidate (2026-12-20)
 # Python 3.11, CUDA 12.8, Linux x86_64
 #
-# Install order matters.  Use:
-#   pip install --no-cache-dir -r cluster/requirements.txt
-#
-# PyTorch must be installed first from the CUDA 12.8 index.
-# Keep torch >= 2.8.0 so the tracked environment stays clear of the
-# torch<=2.5.1 RCE advisory and later PyTorch DoS advisories.
+# This filename is retained for existing references. Pins below are maintained,
+# NOT an exact historical snapshot and NOT a GPU-validated installation lock.
+# Original snapshot: main c5c852e, recorded in SOURCE_MANIFEST.json provenance.
+# See ../SECURITY.md for unresolved advisories and Linux/CUDA validation gates.
+# Install into a fresh environment only after reviewing those gates; never use
+# --no-deps to force a resolution. No installation was performed for this change.
+# The torch/vision/audio/Nunchaku binary ABI must be upgraded as one unit.
 --extra-index-url https://download.pytorch.org/whl/cu128
 
 # ── Core: PyTorch + CUDA ─────────────────────────────────────────────
-torch==2.8.0+cu128
-torchvision==0.23.0+cu128
-torchaudio==2.8.0+cu128
+torch==2.10.0+cu128
+torchvision==0.25.0+cu128
+torchaudio==2.10.0+cu128
 
 # ── Diffusion / generation ───────────────────────────────────────────
 diffusers==0.38.0
+# No confirmed patch for GHSA-4j2p-28q2-5m79; retain until validated.
 accelerate==1.10.0
-safetensors==0.6.2
-transformers==5.0.0rc3
-huggingface-hub==0.34.4
+safetensors==0.8.0
+# GHSA-x9r9-c232-4q39 remains unverified despite being outside its range.
+transformers==5.10.1
+huggingface-hub==1.7.2
 
-# ── Nunchaku INT4 quantisation (pre-built wheel, CUDA 12.8 / torch 2.8 / cp311) ──
-nunchaku @ https://github.com/nunchaku-ai/nunchaku/releases/download/v1.2.1/nunchaku-1.2.1%2Bcu12.8torch2.8-cp311-cp311-linux_x86_64.whl
+# ── Nunchaku INT4 quantisation (pre-built wheel, CUDA 12.8 / torch 2.10 / cp311) ──
+nunchaku @ https://github.com/nunchaku-ai/nunchaku/releases/download/v1.2.1/nunchaku-1.2.1%2Bcu12.8torch2.10-cp311-cp311-linux_x86_64.whl
 
 # ── Vision / geometry ────────────────────────────────────────────────
 numpy==2.0.2
 scipy==1.14.1
-Pillow==12.2.0
+Pillow==13.0.0
 matplotlib==3.10.6
 open3d==0.19.0
 trimesh==4.7.4
@@ -35,7 +38,7 @@ plyfile==1.1.2
 einops==0.8.1
 
 # ── Depth / segmentation model deps ─────────────────────────────────
-onnx==1.21.0
+onnx==1.22.0
 onnxruntime==1.22.1
 coloredlogs==15.0.1
 bitsandbytes==0.47.0
@@ -49,5 +52,5 @@ bitsandbytes==0.47.0
 # ── Misc ─────────────────────────────────────────────────────────────
 pyyaml==6.0.2
 tqdm==4.67.1
-filelock==3.20.3
-fsspec==2025.3.0
+filelock==4.3.0
+fsspec==2026.6.0
