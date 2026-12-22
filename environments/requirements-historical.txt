@@ -21,7 +21,7 @@ diffusers==0.38.0
 accelerate==1.10.0
 safetensors==0.8.0
 # GHSA-x9r9-c232-4q39 remains unverified despite being outside its range.
-transformers==5.10.1
+transformers==5.25.0
 huggingface-hub==1.7.2
 
 # ── Nunchaku INT4 quantisation (pre-built wheel, CUDA 12.8 / torch 2.10 / cp311) ──
